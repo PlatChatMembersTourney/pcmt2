@@ -1,57 +1,78 @@
 {
   "Abyss": {
-    "mapsPlayed": 2,
-    "recordedComps": 4,
-    "atkPct": 0.786,
-    "defPct": 0.214,
+    "mapsPlayed": 3,
+    "recordedComps": 6,
+    "atkPct": 0.647,
+    "defPct": 0.353,
     "agents": [
       {
         "agent": "Astra",
-        "comps": 4,
+        "comps": 6,
         "pickPct": 1.0
       },
       {
         "agent": "Sova",
-        "comps": 4,
+        "comps": 6,
         "pickPct": 1.0
       },
       {
-        "agent": "Phoenix",
-        "comps": 2,
+        "agent": "Yoru",
+        "comps": 3,
         "pickPct": 0.5
       },
       {
         "agent": "Jett",
-        "comps": 2,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Yoru",
-        "comps": 2,
+        "comps": 3,
         "pickPct": 0.5
       },
       {
         "agent": "Harbor",
-        "comps": 2,
+        "comps": 3,
         "pickPct": 0.5
       },
       {
         "agent": "Neon",
-        "comps": 2,
+        "comps": 3,
         "pickPct": 0.5
+      },
+      {
+        "agent": "Phoenix",
+        "comps": 2,
+        "pickPct": 0.333
+      },
+      {
+        "agent": "Hush",
+        "comps": 1,
+        "pickPct": 0.167
+      },
+      {
+        "agent": "Vyse",
+        "comps": 1,
+        "pickPct": 0.167
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       },
       {
         "agent": "Sage",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       }
     ],
     "teams": {
+      "ATLC": {
+        "team": "ATLC",
+        "teamName": "ATLNTIC Esports",
+        "agents": [
+          "Astra",
+          "Hush",
+          "Neon",
+          "Sova",
+          "Vyse"
+        ]
+      },
       "HOT": {
         "team": "HOT",
         "teamName": "Honestly Outrageous Temperatures",
@@ -99,90 +120,90 @@
     }
   },
   "Ascent": {
-    "mapsPlayed": 14,
-    "recordedComps": 28,
-    "atkPct": 0.523,
-    "defPct": 0.477,
+    "mapsPlayed": 15,
+    "recordedComps": 30,
+    "atkPct": 0.513,
+    "defPct": 0.487,
     "agents": [
       {
         "agent": "Omen",
-        "comps": 27,
-        "pickPct": 0.964
+        "comps": 29,
+        "pickPct": 0.967
       },
       {
         "agent": "Sova",
-        "comps": 25,
-        "pickPct": 0.893
+        "comps": 27,
+        "pickPct": 0.9
       },
       {
         "agent": "Jett",
-        "comps": 20,
-        "pickPct": 0.714
+        "comps": 21,
+        "pickPct": 0.7
       },
       {
         "agent": "Cypher",
-        "comps": 14,
+        "comps": 15,
         "pickPct": 0.5
       },
       {
         "agent": "Phoenix",
         "comps": 12,
-        "pickPct": 0.429
+        "pickPct": 0.4
       },
       {
         "agent": "Neon",
-        "comps": 10,
-        "pickPct": 0.357
+        "comps": 11,
+        "pickPct": 0.367
       },
       {
         "agent": "Chamber",
-        "comps": 8,
-        "pickPct": 0.286
+        "comps": 9,
+        "pickPct": 0.3
+      },
+      {
+        "agent": "Sage",
+        "comps": 6,
+        "pickPct": 0.2
       },
       {
         "agent": "Killjoy",
         "comps": 5,
-        "pickPct": 0.179
-      },
-      {
-        "agent": "Sage",
-        "comps": 5,
-        "pickPct": 0.179
+        "pickPct": 0.167
       },
       {
         "agent": "Vyse",
         "comps": 4,
-        "pickPct": 0.143
+        "pickPct": 0.133
+      },
+      {
+        "agent": "Yoru",
+        "comps": 3,
+        "pickPct": 0.1
       },
       {
         "agent": "Tejo",
         "comps": 3,
-        "pickPct": 0.107
-      },
-      {
-        "agent": "Yoru",
-        "comps": 2,
-        "pickPct": 0.071
+        "pickPct": 0.1
       },
       {
         "agent": "KAY/O",
         "comps": 2,
-        "pickPct": 0.071
+        "pickPct": 0.067
       },
       {
         "agent": "Brimstone",
         "comps": 1,
-        "pickPct": 0.036
+        "pickPct": 0.033
       },
       {
         "agent": "Reyna",
         "comps": 1,
-        "pickPct": 0.036
+        "pickPct": 0.033
       },
       {
         "agent": "Waylay",
         "comps": 1,
-        "pickPct": 0.036
+        "pickPct": 0.033
       }
     ],
     "teams": {
@@ -197,6 +218,7 @@
           "Neon",
           "Omen",
           "Phoenix",
+          "Sage",
           "Sova"
         ]
       },

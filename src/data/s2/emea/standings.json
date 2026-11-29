@@ -53,6 +53,19 @@
       "rndDiff": 0
     },
     {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 2,
+      "matchL": 4,
+      "mapW": 6,
+      "mapL": 8,
+      "rndW": 161,
+      "rndL": 147,
+      "rank": 5,
+      "mapDiff": -2,
+      "rndDiff": 14
+    },
+    {
       "abbr": "NOOT",
       "name": "Penguin Patrol",
       "matchW": 2,
@@ -61,7 +74,7 @@
       "mapL": 8,
       "rndW": 145,
       "rndL": 147,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": -2,
       "rndDiff": -2
     },
@@ -74,7 +87,7 @@
       "mapL": 10,
       "rndW": 162,
       "rndL": 181,
-      "rank": 6,
+      "rank": 7,
       "mapDiff": -3,
       "rndDiff": -19
     },
@@ -82,27 +95,14 @@
       "abbr": "ATLC",
       "name": "ATLNTIC Esports",
       "matchW": 2,
-      "matchL": 3,
+      "matchL": 4,
       "mapW": 5,
-      "mapL": 7,
-      "rndW": 132,
-      "rndL": 142,
-      "rank": 7,
-      "mapDiff": -2,
-      "rndDiff": -10
-    },
-    {
-      "abbr": "LARP",
-      "name": "Larpiat\u00e1n",
-      "matchW": 2,
-      "matchL": 3,
-      "mapW": 5,
-      "mapL": 7,
-      "rndW": 108,
-      "rndL": 137,
+      "mapL": 9,
+      "rndW": 149,
+      "rndL": 168,
       "rank": 8,
-      "mapDiff": -2,
-      "rndDiff": -29
+      "mapDiff": -4,
+      "rndDiff": -19
     },
     {
       "abbr": "FaZe",
@@ -118,17 +118,17 @@
       "rndDiff": -26
     },
     {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
-      "matchW": 1,
-      "matchL": 4,
-      "mapW": 4,
-      "mapL": 8,
-      "rndW": 135,
-      "rndL": 130,
+      "abbr": "LARP",
+      "name": "Larpiat\u00e1n",
+      "matchW": 2,
+      "matchL": 3,
+      "mapW": 5,
+      "mapL": 7,
+      "rndW": 108,
+      "rndL": 137,
       "rank": 10,
-      "mapDiff": -4,
-      "rndDiff": 5
+      "mapDiff": -2,
+      "rndDiff": -29
     }
   ],
   "Group Alpha": [
@@ -280,6 +280,19 @@
       "rndDiff": 40
     },
     {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 2,
+      "matchL": 0,
+      "mapW": 4,
+      "mapL": 0,
+      "rndW": 52,
+      "rndL": 24,
+      "rank": 2,
+      "mapDiff": 4,
+      "rndDiff": 28
+    },
+    {
       "abbr": "SEAL",
       "name": "Stay Seally",
       "matchW": 2,
@@ -288,7 +301,7 @@
       "mapL": 2,
       "rndW": 73,
       "rndL": 53,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": 2,
       "rndDiff": 20
     },
@@ -301,22 +314,9 @@
       "mapL": 2,
       "rndW": 38,
       "rndL": 47,
-      "rank": 3,
+      "rank": 4,
       "mapDiff": 0,
       "rndDiff": -9
-    },
-    {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 7,
-      "rank": 4,
-      "mapDiff": 2,
-      "rndDiff": 19
     },
     {
       "abbr": "NATS",
@@ -345,19 +345,6 @@
       "rndDiff": -5
     },
     {
-      "abbr": "ATLC",
-      "name": "ATLNTIC Esports",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 22,
-      "rndL": 26,
-      "rank": 7,
-      "mapDiff": -2,
-      "rndDiff": -4
-    },
-    {
       "abbr": "SOG",
       "name": "The SOG",
       "matchW": 0,
@@ -366,7 +353,7 @@
       "mapL": 2,
       "rndW": 11,
       "rndL": 26,
-      "rank": 8,
+      "rank": 7,
       "mapDiff": -2,
       "rndDiff": -15
     },
@@ -379,7 +366,7 @@
       "mapL": 2,
       "rndW": 7,
       "rndL": 26,
-      "rank": 9,
+      "rank": 8,
       "mapDiff": -2,
       "rndDiff": -19
     },
@@ -392,9 +379,22 @@
       "mapL": 4,
       "rndW": 41,
       "rndL": 66,
-      "rank": 10,
+      "rank": 9,
       "mapDiff": -3,
       "rndDiff": -25
+    },
+    {
+      "abbr": "ATLC",
+      "name": "ATLNTIC Esports",
+      "matchW": 0,
+      "matchL": 2,
+      "mapW": 0,
+      "mapL": 4,
+      "rndW": 39,
+      "rndL": 52,
+      "rank": 10,
+      "mapDiff": -4,
+      "rndDiff": -13
     }
   ]
 }

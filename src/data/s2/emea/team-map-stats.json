@@ -2,34 +2,34 @@
   "ATLC": {
     "team": "ATLC",
     "teamName": "ATLNTIC Esports",
-    "overallAtkPct": 0.517,
-    "overallDefPct": 0.441,
+    "overallAtkPct": 0.491,
+    "overallDefPct": 0.445,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 23,
+        "roundsWon": 10,
+        "roundPct": 0.435,
+        "atkPct": 0.417,
+        "defPct": 0.455
       },
       {
         "map": "Ascent",
-        "pick": 2,
+        "pick": 3,
         "ban": 1,
-        "played": 4,
+        "played": 5,
         "won": 2,
-        "winPct": 0.5,
-        "rounds": 91,
-        "roundsWon": 47,
-        "roundPct": 0.516,
-        "atkPct": 0.553,
-        "defPct": 0.477
+        "winPct": 0.4,
+        "rounds": 111,
+        "roundsWon": 54,
+        "roundPct": 0.486,
+        "atkPct": 0.492,
+        "defPct": 0.481
       },
       {
         "map": "Bind",
@@ -112,7 +112,7 @@
       {
         "map": "Lotus",
         "pick": 0,
-        "ban": 5,
+        "ban": 6,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -138,7 +138,7 @@
       {
         "map": "Split",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -357,33 +357,33 @@
     "team": "HOT",
     "teamName": "Honestly Outrageous Temperatures",
     "overallAtkPct": 0.532,
-    "overallDefPct": 0.484,
+    "overallDefPct": 0.513,
     "maps": [
       {
         "map": "Abyss",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 13,
-        "roundsWon": 13,
-        "roundPct": 1.0,
-        "atkPct": 1.0,
-        "defPct": 1.0
+        "rounds": 36,
+        "roundsWon": 26,
+        "roundPct": 0.722,
+        "atkPct": 0.783,
+        "defPct": 0.615
       },
       {
         "map": "Ascent",
         "pick": 0,
         "ban": 3,
-        "played": 2,
-        "won": 0,
-        "winPct": 0.0,
-        "rounds": 48,
-        "roundsWon": 22,
-        "roundPct": 0.458,
-        "atkPct": 0.458,
-        "defPct": 0.458
+        "played": 3,
+        "won": 1,
+        "winPct": 0.333,
+        "rounds": 68,
+        "roundsWon": 35,
+        "roundPct": 0.515,
+        "atkPct": 0.469,
+        "defPct": 0.556
       },
       {
         "map": "Bind",
@@ -505,7 +505,7 @@
       {
         "map": "Summit",
         "pick": 1,
-        "ban": 1,
+        "ban": 2,
         "played": 2,
         "won": 0,
         "winPct": 0.0,
@@ -518,7 +518,7 @@
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 3,
+        "ban": 4,
         "played": 0,
         "won": 0,
         "winPct": 0,
