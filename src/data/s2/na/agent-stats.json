@@ -108,12 +108,12 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Brimstone",
+        "agent": "Raze",
         "comps": 5,
         "pickPct": 0.833
       },
       {
-        "agent": "Raze",
+        "agent": "Brimstone",
         "comps": 5,
         "pickPct": 0.833
       },
@@ -233,12 +233,12 @@
         "pickPct": 0.75
       },
       {
-        "agent": "Viper",
+        "agent": "Jett",
         "comps": 2,
         "pickPct": 0.5
       },
       {
-        "agent": "Jett",
+        "agent": "Viper",
         "comps": 2,
         "pickPct": 0.5
       },
@@ -831,12 +831,12 @@
         "pickPct": 0.667
       },
       {
-        "agent": "Viper",
+        "agent": "Fade",
         "comps": 4,
         "pickPct": 0.667
       },
       {
-        "agent": "Fade",
+        "agent": "Viper",
         "comps": 4,
         "pickPct": 0.667
       },
