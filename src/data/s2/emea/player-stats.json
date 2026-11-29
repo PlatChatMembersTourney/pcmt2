@@ -937,8 +937,8 @@
       "KMAX": 20
     },
     {
-      "Player": "syim",
-      "Team": "(sub)",
+      "Player": "sy",
+      "Team": "NATS",
       "MP": 13,
       "Rounds": 287,
       "R1.0": 0.876,
@@ -1202,7 +1202,7 @@
     },
     {
       "Player": "Angel",
-      "Team": "(sub)",
+      "Team": "ATLC",
       "MP": 4,
       "Rounds": 91,
       "R1.0": 0.685,
@@ -1731,30 +1731,6 @@
       "KMAX": 20
     },
     {
-      "Player": "syim",
-      "Team": "(sub)",
-      "MP": 13,
-      "Rounds": 287,
-      "R1.0": 0.876,
-      "ACS": 166,
-      "K": 171,
-      "D": 192,
-      "A": 78,
-      "K/D": 0.89,
-      "PlusMinus": -21,
-      "KPR": 0.6,
-      "DPR": 0.67,
-      "KAST": 0.693,
-      "ADR": 106.5,
-      "HS%": 0.169,
-      "FK": 17,
-      "FD": 19,
-      "FKPR": 0.06,
-      "FDPR": 0.07,
-      "PlusMinus2": -2,
-      "KMAX": 19
-    },
-    {
       "Player": "ria",
       "Team": "ATLC",
       "MP": 7,
@@ -1900,7 +1876,7 @@
     },
     {
       "Player": "Angel",
-      "Team": "(sub)",
+      "Team": "ATLC",
       "MP": 4,
       "Rounds": 91,
       "R1.0": 0.685,
@@ -2405,8 +2381,8 @@
       "KMAX": 18
     },
     {
-      "Player": "syim",
-      "Team": "(sub)",
+      "Player": "sy",
+      "Team": "NATS",
       "MP": 13,
       "Rounds": 287,
       "R1.0": 0.876,
@@ -2523,30 +2499,6 @@
       "FDPR": 0.12,
       "PlusMinus2": -19,
       "KMAX": 16
-    },
-    {
-      "Player": "Angel",
-      "Team": "(sub)",
-      "MP": 4,
-      "Rounds": 91,
-      "R1.0": 0.685,
-      "ACS": 125,
-      "K": 37,
-      "D": 69,
-      "A": 33,
-      "K/D": 0.54,
-      "PlusMinus": -32,
-      "KPR": 0.41,
-      "DPR": 0.76,
-      "KAST": 0.671,
-      "ADR": 81.4,
-      "HS%": 0.224,
-      "FK": 3,
-      "FD": 5,
-      "FKPR": 0.03,
-      "FDPR": 0.05,
-      "PlusMinus2": -2,
-      "KMAX": 11
     },
     {
       "Player": "Charlotte",
@@ -3271,8 +3223,8 @@
       "KMAX": 17
     },
     {
-      "Player": "syim",
-      "Team": "(sub)",
+      "Player": "sy",
+      "Team": "NATS",
       "MP": 4,
       "Rounds": 96,
       "R1.0": 0.952,
@@ -3632,7 +3584,7 @@
     },
     {
       "Player": "Angel",
-      "Team": "(sub)",
+      "Team": "ATLC",
       "MP": 4,
       "Rounds": 91,
       "R1.0": 0.685,

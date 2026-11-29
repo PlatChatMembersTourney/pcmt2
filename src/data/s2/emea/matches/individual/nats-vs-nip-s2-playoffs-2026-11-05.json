@@ -74,7 +74,7 @@
           "PlusMinus2": -1
         },
         {
-          "Player": "syim",
+          "Player": "sy",
           "R1.0": 0.865,
           "ACS": 180,
           "K": 30,
@@ -388,7 +388,7 @@
               "PlusMinus2": 3
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Cypher",
               "R1.0": 0.833,
               "ACS": 154,
@@ -582,7 +582,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.559,
                 "ACS": 116,
@@ -749,7 +749,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 1.139,
                 "ACS": 199,
@@ -1071,7 +1071,7 @@
               "PlusMinus2": 2
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Skye",
               "R1.0": 0.902,
               "ACS": 210,
@@ -1282,7 +1282,7 @@
                 "Rounds": 10
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Skye",
                 "R1.0": 0.584,
                 "ACS": 122,
@@ -1398,7 +1398,7 @@
             "teamName": "Never Available To Scrim",
             "players": [
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Skye",
                 "R1.0": 1.168,
                 "ACS": 283,

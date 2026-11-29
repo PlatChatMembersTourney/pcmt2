@@ -160,7 +160,7 @@
           "PlusMinus2": 0
         },
         {
-          "Player": "syim",
+          "Player": "sy",
           "R1.0": 0.945,
           "ACS": 186,
           "K": 41,
@@ -477,7 +477,7 @@
               "PlusMinus2": -1
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Skye",
               "R1.0": 0.845,
               "ACS": 159,
@@ -796,7 +796,7 @@
               "PlusMinus2": -2
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Neon",
               "R1.0": 0.778,
               "ACS": 157,
@@ -1037,7 +1037,7 @@
           "teamName": "Never Available To Scrim",
           "players": [
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Omen",
               "R1.0": 1.285,
               "ACS": 258,

@@ -59,7 +59,7 @@
           "PlusMinus2": 5
         },
         {
-          "Player": "syim",
+          "Player": "sy",
           "R1.0": 1.039,
           "ACS": 200,
           "K": 37,
@@ -376,7 +376,7 @@
               "PlusMinus2": 4
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Sage",
               "R1.0": 1.061,
               "ACS": 214,
@@ -553,7 +553,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Sage",
                 "R1.0": 1.118,
                 "ACS": 216,
@@ -737,7 +737,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Sage",
                 "R1.0": 1.005,
                 "ACS": 212,
@@ -1071,7 +1071,7 @@
               "PlusMinus2": 1
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Cypher",
               "R1.0": 1.016,
               "ACS": 187,
@@ -1248,7 +1248,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.891,
                 "ACS": 173,
@@ -1432,7 +1432,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 1.142,
                 "ACS": 200,

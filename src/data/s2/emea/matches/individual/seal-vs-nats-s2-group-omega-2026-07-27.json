@@ -175,7 +175,7 @@
           "PlusMinus2": 3
         },
         {
-          "Player": "syim",
+          "Player": "sy",
           "R1.0": 0.657,
           "ACS": 102,
           "K": 23,
@@ -511,7 +511,7 @@
               "PlusMinus2": 4
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Cypher",
               "R1.0": 0.63,
               "ACS": 106,
@@ -824,7 +824,7 @@
               "PlusMinus2": -1
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Cypher",
               "R1.0": 0.642,
               "ACS": 112,
@@ -1113,7 +1113,7 @@
               "PlusMinus2": 1
             },
             {
-              "Player": "syim",
+              "Player": "sy",
               "Agent": "Sage",
               "R1.0": 0.714,
               "ACS": 84,

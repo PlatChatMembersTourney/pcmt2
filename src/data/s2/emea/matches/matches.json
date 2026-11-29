@@ -4679,7 +4679,7 @@
             "PlusMinus2": -1
           },
           {
-            "Player": "syim",
+            "Player": "sy",
             "R1.0": 0.865,
             "ACS": 180,
             "K": 30,
@@ -4993,7 +4993,7 @@
                 "PlusMinus2": 3
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.833,
                 "ACS": 154,
@@ -5187,7 +5187,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Cypher",
                   "R1.0": 0.559,
                   "ACS": 116,
@@ -5354,7 +5354,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Cypher",
                   "R1.0": 1.139,
                   "ACS": 199,
@@ -5676,7 +5676,7 @@
                 "PlusMinus2": 2
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Skye",
                 "R1.0": 0.902,
                 "ACS": 210,
@@ -5887,7 +5887,7 @@
                   "Rounds": 10
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Skye",
                   "R1.0": 0.584,
                   "ACS": 122,
@@ -6003,7 +6003,7 @@
               "teamName": "Never Available To Scrim",
               "players": [
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Skye",
                   "R1.0": 1.168,
                   "ACS": 283,
@@ -8428,7 +8428,7 @@
             "PlusMinus2": 5
           },
           {
-            "Player": "syim",
+            "Player": "sy",
             "R1.0": 1.039,
             "ACS": 200,
             "K": 37,
@@ -8745,7 +8745,7 @@
                 "PlusMinus2": 4
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Sage",
                 "R1.0": 1.061,
                 "ACS": 214,
@@ -8922,7 +8922,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Sage",
                   "R1.0": 1.118,
                   "ACS": 216,
@@ -9106,7 +9106,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Sage",
                   "R1.0": 1.005,
                   "ACS": 212,
@@ -9440,7 +9440,7 @@
                 "PlusMinus2": 1
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 1.016,
                 "ACS": 187,
@@ -9617,7 +9617,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Cypher",
                   "R1.0": 0.891,
                   "ACS": 173,
@@ -9801,7 +9801,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "syim",
+                  "Player": "sy",
                   "Agent": "Cypher",
                   "R1.0": 1.142,
                   "ACS": 200,
@@ -16826,7 +16826,7 @@
             "PlusMinus2": 0
           },
           {
-            "Player": "syim",
+            "Player": "sy",
             "R1.0": 0.945,
             "ACS": 186,
             "K": 41,
@@ -17143,7 +17143,7 @@
                 "PlusMinus2": -1
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Skye",
                 "R1.0": 0.845,
                 "ACS": 159,
@@ -17462,7 +17462,7 @@
                 "PlusMinus2": -2
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Neon",
                 "R1.0": 0.778,
                 "ACS": 157,
@@ -17703,7 +17703,7 @@
             "teamName": "Never Available To Scrim",
             "players": [
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Omen",
                 "R1.0": 1.285,
                 "ACS": 258,
@@ -21815,7 +21815,7 @@
             "PlusMinus2": 4
           },
           {
-            "Player": "syim",
+            "Player": "sy",
             "R1.0": 0.923,
             "ACS": 174,
             "K": 40,
@@ -22091,7 +22091,7 @@
                 "PlusMinus2": 3
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Sage",
                 "R1.0": 0.963,
                 "ACS": 169,
@@ -22428,7 +22428,7 @@
                 "PlusMinus2": -1
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.801,
                 "ACS": 158,
@@ -22721,7 +22721,7 @@
                 "PlusMinus2": 2
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.983,
                 "ACS": 190,
@@ -27305,7 +27305,7 @@
             "PlusMinus2": 3
           },
           {
-            "Player": "syim",
+            "Player": "sy",
             "R1.0": 0.657,
             "ACS": 102,
             "K": 23,
@@ -27641,7 +27641,7 @@
                 "PlusMinus2": 4
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.63,
                 "ACS": 106,
@@ -27954,7 +27954,7 @@
                 "PlusMinus2": -1
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Cypher",
                 "R1.0": 0.642,
                 "ACS": 112,
@@ -28243,7 +28243,7 @@
                 "PlusMinus2": 1
               },
               {
-                "Player": "syim",
+                "Player": "sy",
                 "Agent": "Sage",
                 "R1.0": 0.714,
                 "ACS": 84,
