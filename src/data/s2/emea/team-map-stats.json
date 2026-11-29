@@ -887,13 +887,13 @@
   "NIP": {
     "team": "NIP",
     "teamName": "Name in Progress",
-    "overallAtkPct": 0.558,
-    "overallDefPct": 0.548,
+    "overallAtkPct": 0.535,
+    "overallDefPct": 0.507,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -972,14 +972,14 @@
         "map": "Haven",
         "pick": 1,
         "ban": 2,
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "winPct": 0.5,
-        "rounds": 39,
-        "roundsWon": 18,
-        "roundPct": 0.462,
-        "atkPct": 0.429,
-        "defPct": 0.5
+        "winPct": 0.333,
+        "rounds": 59,
+        "roundsWon": 25,
+        "roundPct": 0.424,
+        "atkPct": 0.424,
+        "defPct": 0.423
       },
       {
         "map": "Icebox",
@@ -1035,21 +1035,21 @@
       },
       {
         "map": "Summit",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "winPct": 0.5,
-        "rounds": 41,
-        "roundsWon": 25,
-        "roundPct": 0.61,
-        "atkPct": 0.708,
-        "defPct": 0.471
+        "winPct": 0.333,
+        "rounds": 58,
+        "roundsWon": 29,
+        "roundPct": 0.5,
+        "atkPct": 0.621,
+        "defPct": 0.379
       },
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 4,
+        "ban": 5,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1595,8 +1595,8 @@
   "XTC": {
     "team": "XTC",
     "teamName": "Xually Terribly Cursed",
-    "overallAtkPct": 0.573,
-    "overallDefPct": 0.576,
+    "overallAtkPct": 0.596,
+    "overallDefPct": 0.582,
     "maps": [
       {
         "map": "Abyss",
@@ -1614,7 +1614,7 @@
       {
         "map": "Ascent",
         "pick": 3,
-        "ban": 0,
+        "ban": 1,
         "played": 4,
         "won": 3,
         "winPct": 0.75,
@@ -1678,16 +1678,16 @@
       },
       {
         "map": "Haven",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 3,
-        "won": 2,
-        "winPct": 0.667,
-        "rounds": 63,
-        "roundsWon": 37,
-        "roundPct": 0.587,
-        "atkPct": 0.407,
-        "defPct": 0.722
+        "played": 4,
+        "won": 3,
+        "winPct": 0.75,
+        "rounds": 83,
+        "roundsWon": 50,
+        "roundPct": 0.602,
+        "atkPct": 0.486,
+        "defPct": 0.688
       },
       {
         "map": "Icebox",
@@ -1731,7 +1731,7 @@
       {
         "map": "Split",
         "pick": 0,
-        "ban": 3,
+        "ban": 4,
         "played": 2,
         "won": 2,
         "winPct": 1.0,
@@ -1745,14 +1745,14 @@
         "map": "Summit",
         "pick": 1,
         "ban": 0,
-        "played": 3,
-        "won": 2,
-        "winPct": 0.667,
-        "rounds": 57,
-        "roundsWon": 28,
-        "roundPct": 0.491,
-        "atkPct": 0.545,
-        "defPct": 0.457
+        "played": 4,
+        "won": 3,
+        "winPct": 0.75,
+        "rounds": 74,
+        "roundsWon": 41,
+        "roundPct": 0.554,
+        "atkPct": 0.618,
+        "defPct": 0.5
       },
       {
         "map": "Sunset",

@@ -39,16 +39,1516 @@
     "team2": "NIP",
     "team1Name": "Xually Terribly Cursed",
     "team2Name": "Name in Progress",
-    "score1": 0,
+    "score1": 2,
     "score2": 0,
-    "completed": false,
+    "completed": true,
     "bestOf": 3,
     "date": "2026-11-29T14:00:00Z",
     "stage": "Playoffs",
-    "winChance": {
-      "team1": 0.584,
-      "team2": 0.416
-    }
+    "veto": "NIP bans Abyss, XTC bans Split, NIP picks Summit, XTC picks Haven, NIP bans Sunset, XTC bans Ascent, Lotus remains",
+    "maps": [
+      {
+        "name": "Summit",
+        "score1": 13,
+        "score2": 4
+      },
+      {
+        "name": "Haven",
+        "score1": 13,
+        "score2": 7
+      }
+    ],
+    "combinedStats": [
+      {
+        "team": "XTC",
+        "teamName": "Xually Terribly Cursed",
+        "players": [
+          {
+            "Player": "k 9",
+            "R1.0": 1.417,
+            "ACS": 270,
+            "K": 36,
+            "D": 21,
+            "A": 16,
+            "PlusMinus": 15,
+            "KAST": 0.865,
+            "ADR": 186.3,
+            "HS%": 0.203,
+            "FK": 7,
+            "FD": 3,
+            "PlusMinus2": 4
+          },
+          {
+            "Player": "ZiDin",
+            "R1.0": 1.378,
+            "ACS": 246,
+            "K": 37,
+            "D": 17,
+            "A": 18,
+            "PlusMinus": 20,
+            "KAST": 0.811,
+            "ADR": 147.9,
+            "HS%": 0.265,
+            "FK": 1,
+            "FD": 3,
+            "PlusMinus2": -2
+          },
+          {
+            "Player": "sinderinho",
+            "R1.0": 1.22,
+            "ACS": 232,
+            "K": 30,
+            "D": 24,
+            "A": 14,
+            "PlusMinus": 6,
+            "KAST": 0.811,
+            "ADR": 168.9,
+            "HS%": 0.298,
+            "FK": 9,
+            "FD": 4,
+            "PlusMinus2": 5
+          },
+          {
+            "Player": "Riyako",
+            "R1.0": 1.05,
+            "ACS": 190,
+            "K": 28,
+            "D": 22,
+            "A": 9,
+            "PlusMinus": 6,
+            "KAST": 0.757,
+            "ADR": 122.2,
+            "HS%": 0.198,
+            "FK": 2,
+            "FD": 0,
+            "PlusMinus2": 2
+          },
+          {
+            "Player": "Yessi",
+            "R1.0": 1.043,
+            "ACS": 208,
+            "K": 26,
+            "D": 28,
+            "A": 14,
+            "PlusMinus": -2,
+            "KAST": 0.811,
+            "ADR": 140.3,
+            "HS%": 0.208,
+            "FK": 5,
+            "FD": 3,
+            "PlusMinus2": 2
+          }
+        ]
+      },
+      {
+        "team": "NIP",
+        "teamName": "Name in Progress",
+        "players": [
+          {
+            "Player": "Kai",
+            "R1.0": 1.26,
+            "ACS": 292,
+            "K": 36,
+            "D": 32,
+            "A": 10,
+            "PlusMinus": 4,
+            "KAST": 0.811,
+            "ADR": 196.7,
+            "HS%": 0.277,
+            "FK": 7,
+            "FD": 4,
+            "PlusMinus2": 3
+          },
+          {
+            "Player": "Pandyro",
+            "R1.0": 0.824,
+            "ACS": 195,
+            "K": 25,
+            "D": 34,
+            "A": 6,
+            "PlusMinus": -9,
+            "KAST": 0.649,
+            "ADR": 126.8,
+            "HS%": 0.374,
+            "FK": 4,
+            "FD": 9,
+            "PlusMinus2": -5
+          },
+          {
+            "Player": "SB",
+            "R1.0": 0.798,
+            "ACS": 174,
+            "K": 21,
+            "D": 32,
+            "A": 11,
+            "PlusMinus": -11,
+            "KAST": 0.649,
+            "ADR": 118.4,
+            "HS%": 0.231,
+            "FK": 0,
+            "FD": 3,
+            "PlusMinus2": -3
+          },
+          {
+            "Player": "jinno",
+            "R1.0": 0.636,
+            "ACS": 128,
+            "K": 13,
+            "D": 29,
+            "A": 11,
+            "PlusMinus": -16,
+            "KAST": 0.567,
+            "ADR": 97.3,
+            "HS%": 0.219,
+            "FK": 2,
+            "FD": 3,
+            "PlusMinus2": -1
+          },
+          {
+            "Player": "goofy",
+            "R1.0": 0.63,
+            "ACS": 122,
+            "K": 17,
+            "D": 30,
+            "A": 7,
+            "PlusMinus": -13,
+            "KAST": 0.54,
+            "ADR": 89.2,
+            "HS%": 0.327,
+            "FK": 0,
+            "FD": 5,
+            "PlusMinus2": -5
+          }
+        ]
+      }
+    ],
+    "mapDetails": [
+      {
+        "name": "Summit",
+        "score1": 13,
+        "score2": 4,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          }
+        ],
+        "stats": [
+          {
+            "team": "XTC",
+            "teamName": "Xually Terribly Cursed",
+            "players": [
+              {
+                "Player": "k 9",
+                "Agent": "Vyse",
+                "R1.0": 1.528,
+                "ACS": 307,
+                "K": 18,
+                "D": 10,
+                "A": 9,
+                "PlusMinus": 8,
+                "KAST": 0.882,
+                "ADR": 204.5,
+                "HS%": 0.192,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "sinderinho",
+                "Agent": "Phoenix",
+                "R1.0": 1.312,
+                "ACS": 263,
+                "K": 15,
+                "D": 10,
+                "A": 6,
+                "PlusMinus": 5,
+                "KAST": 0.765,
+                "ADR": 187.4,
+                "HS%": 0.342,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "ZiDin",
+                "Agent": "Harbor",
+                "R1.0": 1.201,
+                "ACS": 199,
+                "K": 13,
+                "D": 8,
+                "A": 9,
+                "PlusMinus": 5,
+                "KAST": 0.882,
+                "ADR": 117.9,
+                "HS%": 0.37,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Yessi",
+                "Agent": "Jett",
+                "R1.0": 1.07,
+                "ACS": 220,
+                "K": 12,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": -1,
+                "KAST": 0.824,
+                "ADR": 152.6,
+                "HS%": 0.229,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Riyako",
+                "Agent": "Fade",
+                "R1.0": 1.026,
+                "ACS": 189,
+                "K": 14,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": 4,
+                "KAST": 0.647,
+                "ADR": 116.8,
+                "HS%": 0.179,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              }
+            ]
+          },
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Kai",
+                "Agent": "Chamber",
+                "R1.0": 1.502,
+                "ACS": 316,
+                "K": 20,
+                "D": 14,
+                "A": 4,
+                "PlusMinus": 6,
+                "KAST": 1.0,
+                "ADR": 221.2,
+                "HS%": 0.357,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "SB",
+                "Agent": "Sage",
+                "R1.0": 0.952,
+                "ACS": 192,
+                "K": 10,
+                "D": 13,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.765,
+                "ADR": 133.4,
+                "HS%": 0.262,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "Pandyro",
+                "Agent": "Neon",
+                "R1.0": 0.647,
+                "ACS": 177,
+                "K": 10,
+                "D": 17,
+                "A": 1,
+                "PlusMinus": -7,
+                "KAST": 0.588,
+                "ADR": 106.6,
+                "HS%": 0.37,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 0.59,
+                "ACS": 124,
+                "K": 7,
+                "D": 15,
+                "A": 4,
+                "PlusMinus": -8,
+                "KAST": 0.529,
+                "ADR": 93.1,
+                "HS%": 0.32,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Omen",
+                "R1.0": 0.556,
+                "ACS": 99,
+                "K": 4,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": -9,
+                "KAST": 0.529,
+                "ADR": 87.2,
+                "HS%": 0.32,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "XTC",
+              "teamName": "Xually Terribly Cursed",
+              "players": [
+                {
+                  "Player": "k 9",
+                  "Agent": "Vyse",
+                  "R1.0": 1.696,
+                  "ACS": 343,
+                  "K": 15,
+                  "D": 6,
+                  "A": 6,
+                  "PlusMinus": 9,
+                  "KAST": 0.833,
+                  "ADR": 223.5,
+                  "HS%": 0.167,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "ZiDin",
+                  "Agent": "Harbor",
+                  "R1.0": 1.347,
+                  "ACS": 243,
+                  "K": 11,
+                  "D": 7,
+                  "A": 9,
+                  "PlusMinus": 4,
+                  "KAST": 0.917,
+                  "ADR": 137.9,
+                  "HS%": 0.381,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "sinderinho",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.213,
+                  "ACS": 262,
+                  "K": 11,
+                  "D": 9,
+                  "A": 5,
+                  "PlusMinus": 2,
+                  "KAST": 0.667,
+                  "ADR": 174.8,
+                  "HS%": 0.36,
+                  "FK": 2,
+                  "FD": 2,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Yessi",
+                  "Agent": "Jett",
+                  "R1.0": 0.859,
+                  "ACS": 182,
+                  "K": 7,
+                  "D": 10,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.75,
+                  "ADR": 118.3,
+                  "HS%": 0.2,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Riyako",
+                  "Agent": "Fade",
+                  "R1.0": 0.827,
+                  "ACS": 160,
+                  "K": 8,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.583,
+                  "ADR": 101.2,
+                  "HS%": 0.115,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Chamber",
+                  "R1.0": 1.266,
+                  "ACS": 218,
+                  "K": 4,
+                  "D": 3,
+                  "A": 1,
+                  "PlusMinus": 1,
+                  "KAST": 1.0,
+                  "ADR": 173.8,
+                  "HS%": 0.333,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "SB",
+                  "Agent": "Sage",
+                  "R1.0": 0.783,
+                  "ACS": 151,
+                  "K": 2,
+                  "D": 4,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.8,
+                  "ADR": 109.6,
+                  "HS%": 0.214,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.516,
+                  "ACS": 107,
+                  "K": 1,
+                  "D": 3,
+                  "A": 1,
+                  "PlusMinus": -2,
+                  "KAST": 0.4,
+                  "ADR": 80.4,
+                  "HS%": 0.429,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.41,
+                  "ACS": 116,
+                  "K": 2,
+                  "D": 5,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.4,
+                  "ADR": 81.8,
+                  "HS%": 0.167,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "Pandyro",
+                  "Agent": "Neon",
+                  "R1.0": 0.227,
+                  "ACS": 63,
+                  "K": 1,
+                  "D": 5,
+                  "A": 1,
+                  "PlusMinus": -4,
+                  "KAST": 0.4,
+                  "ADR": 34.4,
+                  "HS%": 0.25,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 5
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "XTC",
+              "teamName": "Xually Terribly Cursed",
+              "players": [
+                {
+                  "Player": "Yessi",
+                  "Agent": "Jett",
+                  "R1.0": 1.574,
+                  "ACS": 313,
+                  "K": 5,
+                  "D": 3,
+                  "A": 2,
+                  "PlusMinus": 2,
+                  "KAST": 1.0,
+                  "ADR": 234.8,
+                  "HS%": 0.3,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "sinderinho",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.549,
+                  "ACS": 263,
+                  "K": 4,
+                  "D": 1,
+                  "A": 1,
+                  "PlusMinus": 3,
+                  "KAST": 1.0,
+                  "ADR": 217.6,
+                  "HS%": 0.308,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "Riyako",
+                  "Agent": "Fade",
+                  "R1.0": 1.502,
+                  "ACS": 258,
+                  "K": 6,
+                  "D": 1,
+                  "A": 0,
+                  "PlusMinus": 5,
+                  "KAST": 0.8,
+                  "ADR": 154.4,
+                  "HS%": 0.308,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "k 9",
+                  "Agent": "Vyse",
+                  "R1.0": 1.123,
+                  "ACS": 222,
+                  "K": 3,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 1.0,
+                  "ADR": 158.8,
+                  "HS%": 0.3,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 5
+                },
+                {
+                  "Player": "ZiDin",
+                  "Agent": "Harbor",
+                  "R1.0": 0.852,
+                  "ACS": 92,
+                  "K": 2,
+                  "D": 1,
+                  "A": 0,
+                  "PlusMinus": 1,
+                  "KAST": 0.8,
+                  "ADR": 69.8,
+                  "HS%": 0.333,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 5
+                }
+              ]
+            },
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Chamber",
+                  "R1.0": 1.6,
+                  "ACS": 357,
+                  "K": 16,
+                  "D": 11,
+                  "A": 3,
+                  "PlusMinus": 5,
+                  "KAST": 1.0,
+                  "ADR": 241.0,
+                  "HS%": 0.367,
+                  "FK": 4,
+                  "FD": 1,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "SB",
+                  "Agent": "Sage",
+                  "R1.0": 1.023,
+                  "ACS": 209,
+                  "K": 8,
+                  "D": 9,
+                  "A": 5,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 143.3,
+                  "HS%": 0.286,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Pandyro",
+                  "Agent": "Neon",
+                  "R1.0": 0.823,
+                  "ACS": 224,
+                  "K": 9,
+                  "D": 12,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 136.7,
+                  "HS%": 0.391,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.665,
+                  "ACS": 127,
+                  "K": 5,
+                  "D": 10,
+                  "A": 4,
+                  "PlusMinus": -5,
+                  "KAST": 0.583,
+                  "ADR": 97.8,
+                  "HS%": 0.368,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.573,
+                  "ACS": 96,
+                  "K": 3,
+                  "D": 10,
+                  "A": 5,
+                  "PlusMinus": -7,
+                  "KAST": 0.583,
+                  "ADR": 90.1,
+                  "HS%": 0.278,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Haven",
+        "score1": 13,
+        "score2": 7,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 20,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "XTC",
+            "teamName": "Xually Terribly Cursed",
+            "players": [
+              {
+                "Player": "ZiDin",
+                "Agent": "Omen",
+                "R1.0": 1.528,
+                "ACS": 286,
+                "K": 24,
+                "D": 9,
+                "A": 9,
+                "PlusMinus": 15,
+                "KAST": 0.75,
+                "ADR": 173.4,
+                "HS%": 0.176,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "k 9",
+                "Agent": "Chamber",
+                "R1.0": 1.323,
+                "ACS": 239,
+                "K": 18,
+                "D": 11,
+                "A": 7,
+                "PlusMinus": 7,
+                "KAST": 0.85,
+                "ADR": 170.9,
+                "HS%": 0.212,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "sinderinho",
+                "Agent": "Jett",
+                "R1.0": 1.142,
+                "ACS": 205,
+                "K": 15,
+                "D": 14,
+                "A": 8,
+                "PlusMinus": 1,
+                "KAST": 0.85,
+                "ADR": 153.2,
+                "HS%": 0.261,
+                "FK": 6,
+                "FD": 2,
+                "PlusMinus2": 4
+              },
+              {
+                "Player": "Riyako",
+                "Agent": "Sova",
+                "R1.0": 1.069,
+                "ACS": 190,
+                "K": 14,
+                "D": 12,
+                "A": 6,
+                "PlusMinus": 2,
+                "KAST": 0.85,
+                "ADR": 126.7,
+                "HS%": 0.214,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "Yessi",
+                "Agent": "Phoenix",
+                "R1.0": 1.019,
+                "ACS": 197,
+                "K": 14,
+                "D": 15,
+                "A": 8,
+                "PlusMinus": -1,
+                "KAST": 0.8,
+                "ADR": 129.8,
+                "HS%": 0.19,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              }
+            ]
+          },
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Kai",
+                "Agent": "Neon",
+                "R1.0": 1.054,
+                "ACS": 271,
+                "K": 16,
+                "D": 18,
+                "A": 6,
+                "PlusMinus": -2,
+                "KAST": 0.65,
+                "ADR": 175.8,
+                "HS%": 0.209,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Pandyro",
+                "Agent": "Hush",
+                "R1.0": 0.973,
+                "ACS": 211,
+                "K": 15,
+                "D": 17,
+                "A": 5,
+                "PlusMinus": -2,
+                "KAST": 0.7,
+                "ADR": 143.9,
+                "HS%": 0.378,
+                "FK": 3,
+                "FD": 5,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Astra",
+                "R1.0": 0.704,
+                "ACS": 153,
+                "K": 9,
+                "D": 16,
+                "A": 5,
+                "PlusMinus": -7,
+                "KAST": 0.6,
+                "ADR": 105.8,
+                "HS%": 0.133,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "SB",
+                "Agent": "Killjoy",
+                "R1.0": 0.666,
+                "ACS": 159,
+                "K": 11,
+                "D": 19,
+                "A": 4,
+                "PlusMinus": -8,
+                "KAST": 0.55,
+                "ADR": 105.7,
+                "HS%": 0.205,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 0.665,
+                "ACS": 121,
+                "K": 10,
+                "D": 15,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.55,
+                "ADR": 85.9,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "XTC",
+              "teamName": "Xually Terribly Cursed",
+              "players": [
+                {
+                  "Player": "ZiDin",
+                  "Agent": "Omen",
+                  "R1.0": 2.04,
+                  "ACS": 386,
+                  "K": 15,
+                  "D": 2,
+                  "A": 2,
+                  "PlusMinus": 13,
+                  "KAST": 0.875,
+                  "ADR": 197.9,
+                  "HS%": 0.158,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Yessi",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.182,
+                  "ACS": 239,
+                  "K": 7,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 1,
+                  "KAST": 0.875,
+                  "ADR": 161.0,
+                  "HS%": 0.294,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "sinderinho",
+                  "Agent": "Jett",
+                  "R1.0": 1.149,
+                  "ACS": 216,
+                  "K": 6,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 0,
+                  "KAST": 0.875,
+                  "ADR": 163.5,
+                  "HS%": 0.19,
+                  "FK": 4,
+                  "FD": 2,
+                  "PlusMinus2": 2,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Riyako",
+                  "Agent": "Sova",
+                  "R1.0": 1.052,
+                  "ACS": 182,
+                  "K": 5,
+                  "D": 5,
+                  "A": 4,
+                  "PlusMinus": 0,
+                  "KAST": 0.875,
+                  "ADR": 119.2,
+                  "HS%": 0.235,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "k 9",
+                  "Agent": "Chamber",
+                  "R1.0": 1.014,
+                  "ACS": 176,
+                  "K": 4,
+                  "D": 5,
+                  "A": 4,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 146.9,
+                  "HS%": 0.231,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                }
+              ]
+            },
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Pandyro",
+                  "Agent": "Hush",
+                  "R1.0": 1.236,
+                  "ACS": 278,
+                  "K": 12,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": 2,
+                  "KAST": 0.75,
+                  "ADR": 185.2,
+                  "HS%": 0.323,
+                  "FK": 2,
+                  "FD": 3,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 0.985,
+                  "ACS": 263,
+                  "K": 9,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.5,
+                  "ADR": 171.0,
+                  "HS%": 0.189,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Astra",
+                  "R1.0": 0.772,
+                  "ACS": 158,
+                  "K": 5,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": -4,
+                  "KAST": 0.667,
+                  "ADR": 115.7,
+                  "HS%": 0.129,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.709,
+                  "ACS": 113,
+                  "K": 5,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 83.7,
+                  "HS%": 0.211,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "SB",
+                  "Agent": "Killjoy",
+                  "R1.0": 0.554,
+                  "ACS": 144,
+                  "K": 6,
+                  "D": 11,
+                  "A": 1,
+                  "PlusMinus": -5,
+                  "KAST": 0.417,
+                  "ADR": 93.3,
+                  "HS%": 0.235,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "XTC",
+              "teamName": "Xually Terribly Cursed",
+              "players": [
+                {
+                  "Player": "k 9",
+                  "Agent": "Chamber",
+                  "R1.0": 1.529,
+                  "ACS": 281,
+                  "K": 14,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 8,
+                  "KAST": 0.917,
+                  "ADR": 187.0,
+                  "HS%": 0.2,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "ZiDin",
+                  "Agent": "Omen",
+                  "R1.0": 1.188,
+                  "ACS": 219,
+                  "K": 9,
+                  "D": 7,
+                  "A": 7,
+                  "PlusMinus": 2,
+                  "KAST": 0.667,
+                  "ADR": 157.2,
+                  "HS%": 0.194,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "sinderinho",
+                  "Agent": "Jett",
+                  "R1.0": 1.138,
+                  "ACS": 198,
+                  "K": 9,
+                  "D": 8,
+                  "A": 5,
+                  "PlusMinus": 1,
+                  "KAST": 0.833,
+                  "ADR": 146.2,
+                  "HS%": 0.32,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Riyako",
+                  "Agent": "Sova",
+                  "R1.0": 1.081,
+                  "ACS": 196,
+                  "K": 9,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": 2,
+                  "KAST": 0.833,
+                  "ADR": 131.6,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Yessi",
+                  "Agent": "Phoenix",
+                  "R1.0": 0.91,
+                  "ACS": 169,
+                  "K": 7,
+                  "D": 9,
+                  "A": 6,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 108.9,
+                  "HS%": 0.12,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 1.157,
+                  "ACS": 283,
+                  "K": 7,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.875,
+                  "ADR": 182.9,
+                  "HS%": 0.233,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "SB",
+                  "Agent": "Killjoy",
+                  "R1.0": 0.834,
+                  "ACS": 182,
+                  "K": 5,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 0.75,
+                  "ADR": 124.2,
+                  "HS%": 0.185,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Astra",
+                  "R1.0": 0.602,
+                  "ACS": 144,
+                  "K": 4,
+                  "D": 7,
+                  "A": 1,
+                  "PlusMinus": -3,
+                  "KAST": 0.5,
+                  "ADR": 91.1,
+                  "HS%": 0.143,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.598,
+                  "ACS": 134,
+                  "K": 5,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.375,
+                  "ADR": 89.2,
+                  "HS%": 0.8,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Pandyro",
+                  "Agent": "Hush",
+                  "R1.0": 0.578,
+                  "ACS": 112,
+                  "K": 3,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -4,
+                  "KAST": 0.625,
+                  "ADR": 82.0,
+                  "HS%": 0.667,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "streamLink": "https://www.youtube.com/watch?v=ZPTZIyvMmX4"
   },
   {
     "id": "sog-vs-xtc-s2-playoffs-2026-11-15",

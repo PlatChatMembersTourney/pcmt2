@@ -3,28 +3,28 @@
     {
       "abbr": "XTC",
       "name": "Xually Terribly Cursed",
-      "matchW": 5,
+      "matchW": 6,
       "matchL": 1,
-      "mapW": 11,
+      "mapW": 13,
       "mapL": 3,
-      "rndW": 170,
-      "rndL": 126,
+      "rndW": 196,
+      "rndL": 137,
       "rank": 1,
-      "mapDiff": 8,
-      "rndDiff": 44
+      "mapDiff": 10,
+      "rndDiff": 59
     },
     {
       "abbr": "NIP",
       "name": "Name in Progress",
       "matchW": 4,
-      "matchL": 1,
+      "matchL": 2,
       "mapW": 8,
-      "mapL": 4,
-      "rndW": 145,
-      "rndL": 117,
+      "mapL": 6,
+      "rndW": 156,
+      "rndL": 143,
       "rank": 2,
-      "mapDiff": 4,
-      "rndDiff": 28
+      "mapDiff": 2,
+      "rndDiff": 13
     },
     {
       "abbr": "NATS",
@@ -269,15 +269,15 @@
     {
       "abbr": "XTC",
       "name": "Xually Terribly Cursed",
-      "matchW": 2,
+      "matchW": 3,
       "matchL": 0,
-      "mapW": 4,
+      "mapW": 6,
       "mapL": 0,
-      "rndW": 57,
-      "rndL": 32,
+      "rndW": 83,
+      "rndL": 43,
       "rank": 1,
-      "mapDiff": 4,
-      "rndDiff": 25
+      "mapDiff": 6,
+      "rndDiff": 40
     },
     {
       "abbr": "SEAL",
@@ -296,14 +296,14 @@
       "abbr": "NIP",
       "name": "Name in Progress",
       "matchW": 1,
-      "matchL": 0,
+      "matchL": 1,
       "mapW": 2,
-      "mapL": 0,
-      "rndW": 27,
-      "rndL": 21,
+      "mapL": 2,
+      "rndW": 38,
+      "rndL": 47,
       "rank": 3,
-      "mapDiff": 2,
-      "rndDiff": 6
+      "mapDiff": 0,
+      "rndDiff": -9
     },
     {
       "abbr": "HOT",
