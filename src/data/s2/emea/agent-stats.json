@@ -6,22 +6,22 @@
     "defPct": 0.353,
     "agents": [
       {
-        "agent": "Astra",
-        "comps": 6,
-        "pickPct": 1.0
-      },
-      {
         "agent": "Sova",
         "comps": 6,
         "pickPct": 1.0
       },
       {
-        "agent": "Harbor",
+        "agent": "Astra",
+        "comps": 6,
+        "pickPct": 1.0
+      },
+      {
+        "agent": "Yoru",
         "comps": 3,
         "pickPct": 0.5
       },
       {
-        "agent": "Yoru",
+        "agent": "Harbor",
         "comps": 3,
         "pickPct": 0.5
       },
@@ -381,12 +381,12 @@
         "pickPct": 0.1
       },
       {
-        "agent": "Astra",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.1
       },
       {
-        "agent": "Yoru",
+        "agent": "Astra",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -515,11 +515,6 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Astra",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
         "agent": "Phoenix",
         "comps": 1,
         "pickPct": 0.5
@@ -530,12 +525,17 @@
         "pickPct": 0.5
       },
       {
+        "agent": "Astra",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
         "agent": "Neon",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Brimstone",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -545,7 +545,7 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Yoru",
+        "agent": "Brimstone",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -1014,17 +1014,17 @@
         "pickPct": 0.5
       },
       {
+        "agent": "Yoru",
+        "comps": 5,
+        "pickPct": 0.312
+      },
+      {
         "agent": "Astra",
         "comps": 5,
         "pickPct": 0.312
       },
       {
         "agent": "Cypher",
-        "comps": 5,
-        "pickPct": 0.312
-      },
-      {
-        "agent": "Yoru",
         "comps": 5,
         "pickPct": 0.312
       },
@@ -1209,12 +1209,12 @@
         "pickPct": 0.625
       },
       {
-        "agent": "Neon",
+        "agent": "Omen",
         "comps": 9,
         "pickPct": 0.562
       },
       {
-        "agent": "Omen",
+        "agent": "Neon",
         "comps": 9,
         "pickPct": 0.562
       },

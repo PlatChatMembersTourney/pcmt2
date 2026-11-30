@@ -1,5 +1,22 @@
 [
   {
+    "id": "hot-vs-sog-s2-playoffs-2026-12-02",
+    "team1": "HOT",
+    "team2": "SOG",
+    "team1Name": "Honestly Outrageous Temperatures",
+    "team2Name": "The SOG",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-02T20:00:00Z",
+    "stage": "Playoffs",
+    "winChance": {
+      "team1": 0.545,
+      "team2": 0.455
+    }
+  },
+  {
     "id": "nats-vs-seal-s2-playoffs-2026-11-29",
     "team1": "NATS",
     "team2": "SEAL",
