@@ -1,5 +1,22 @@
 [
   {
+    "id": "wbg-vs-loud-s4-group-a-2026-12-03",
+    "team1": "WBG",
+    "team2": "LOUD",
+    "team1Name": "We Been Gaming",
+    "team2Name": "Leading Ourselves Under Delusion",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-03T02:00:00Z",
+    "stage": "Group A",
+    "winChance": {
+      "team1": 0.495,
+      "team2": 0.505
+    }
+  },
+  {
     "id": "prx-vs-drx-s4-group-c-2026-12-02",
     "team1": "PRX",
     "team2": "DRX",
