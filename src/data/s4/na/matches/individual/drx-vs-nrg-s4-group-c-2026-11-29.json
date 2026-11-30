@@ -130,7 +130,7 @@
           "PlusMinus2": 1
         },
         {
-          "Player": "KaritoDorito",
+          "Player": "Dorito",
           "R1.0": 1.147,
           "ACS": 244,
           "K": 49,
@@ -175,7 +175,7 @@
           "PlusMinus2": -7
         },
         {
-          "Player": "calloushades",
+          "Player": "Hades",
           "R1.0": 0.862,
           "ACS": 162,
           "K": 35,
@@ -425,7 +425,7 @@
               "PlusMinus2": 2
             },
             {
-              "Player": "KaritoDorito",
+              "Player": "Dorito",
               "Agent": "Yoru",
               "R1.0": 1.084,
               "ACS": 205,
@@ -457,7 +457,7 @@
               "PlusMinus2": 0
             },
             {
-              "Player": "calloushades",
+              "Player": "Hades",
               "Agent": "Omen",
               "R1.0": 0.943,
               "ACS": 178,
@@ -624,7 +624,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Omen",
                 "R1.0": 1.063,
                 "ACS": 220,
@@ -641,7 +641,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Yoru",
                 "R1.0": 1.025,
                 "ACS": 187,
@@ -774,7 +774,7 @@
                 "Rounds": 5
               },
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Yoru",
                 "R1.0": 1.224,
                 "ACS": 247,
@@ -808,7 +808,7 @@
                 "Rounds": 5
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Omen",
                 "R1.0": 0.654,
                 "ACS": 78,
@@ -1114,7 +1114,7 @@
               "PlusMinus2": 0
             },
             {
-              "Player": "KaritoDorito",
+              "Player": "Dorito",
               "Agent": "Phoenix",
               "R1.0": 1.108,
               "ACS": 250,
@@ -1146,7 +1146,7 @@
               "PlusMinus2": -4
             },
             {
-              "Player": "calloushades",
+              "Player": "Hades",
               "Agent": "Omen",
               "R1.0": 0.35,
               "ACS": 88,
@@ -1313,7 +1313,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Phoenix",
                 "R1.0": 0.481,
                 "ACS": 108,
@@ -1330,7 +1330,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Omen",
                 "R1.0": 0.242,
                 "ACS": 82,
@@ -1446,7 +1446,7 @@
             "teamName": "Not Really Good",
             "players": [
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Phoenix",
                 "R1.0": 1.793,
                 "ACS": 406,
@@ -1497,7 +1497,7 @@
                 "Rounds": 11
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Omen",
                 "R1.0": 0.469,
                 "ACS": 96,
@@ -1763,7 +1763,7 @@
               "PlusMinus2": -1
             },
             {
-              "Player": "calloushades",
+              "Player": "Hades",
               "Agent": "Brimstone",
               "R1.0": 1.408,
               "ACS": 238,
@@ -1779,7 +1779,7 @@
               "PlusMinus2": 1
             },
             {
-              "Player": "KaritoDorito",
+              "Player": "Dorito",
               "Agent": "Raze",
               "R1.0": 1.249,
               "ACS": 273,
@@ -1944,7 +1944,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Brimstone",
                 "R1.0": 1.53,
                 "ACS": 251,
@@ -1961,7 +1961,7 @@
                 "Rounds": 12
               },
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Raze",
                 "R1.0": 1.314,
                 "ACS": 278,
@@ -2128,7 +2128,7 @@
                 "Rounds": 7
               },
               {
-                "Player": "calloushades",
+                "Player": "Hades",
                 "Agent": "Brimstone",
                 "R1.0": 1.2,
                 "ACS": 216,
@@ -2145,7 +2145,7 @@
                 "Rounds": 7
               },
               {
-                "Player": "KaritoDorito",
+                "Player": "Dorito",
                 "Agent": "Raze",
                 "R1.0": 1.138,
                 "ACS": 264,

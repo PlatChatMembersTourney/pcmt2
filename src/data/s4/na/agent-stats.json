@@ -6,12 +6,12 @@
     "defPct": 0.524,
     "agents": [
       {
-        "agent": "Astra",
+        "agent": "Hush",
         "comps": 2,
         "pickPct": 1.0
       },
       {
-        "agent": "Hush",
+        "agent": "Astra",
         "comps": 2,
         "pickPct": 1.0
       },
@@ -68,7 +68,7 @@
     "defPct": 0.368,
     "agents": [
       {
-        "agent": "Raze",
+        "agent": "Viper",
         "comps": 2,
         "pickPct": 1.0
       },
@@ -83,7 +83,7 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Viper",
+        "agent": "Raze",
         "comps": 2,
         "pickPct": 1.0
       },
@@ -195,12 +195,12 @@
         "pickPct": 0.167
       },
       {
-        "agent": "Waylay",
+        "agent": "Jett",
         "comps": 1,
         "pickPct": 0.167
       },
       {
-        "agent": "Jett",
+        "agent": "Waylay",
         "comps": 1,
         "pickPct": 0.167
       }
@@ -306,12 +306,12 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Chamber",
+        "agent": "Neon",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Neon",
+        "agent": "Chamber",
         "comps": 1,
         "pickPct": 0.5
       }
@@ -398,12 +398,12 @@
         "pickPct": 0.125
       },
       {
-        "agent": "Cypher",
+        "agent": "Clove",
         "comps": 1,
         "pickPct": 0.125
       },
       {
-        "agent": "Clove",
+        "agent": "Cypher",
         "comps": 1,
         "pickPct": 0.125
       },
@@ -561,17 +561,17 @@
         "pickPct": 0.25
       },
       {
+        "agent": "Clove",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
         "agent": "Sova",
         "comps": 1,
         "pickPct": 0.25
       },
       {
         "agent": "Jett",
-        "comps": 1,
-        "pickPct": 0.25
-      },
-      {
-        "agent": "Clove",
         "comps": 1,
         "pickPct": 0.25
       },
@@ -655,12 +655,12 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Sova",
+        "agent": "Neon",
         "comps": 3,
         "pickPct": 0.375
       },
       {
-        "agent": "Neon",
+        "agent": "Sova",
         "comps": 3,
         "pickPct": 0.375
       },
@@ -670,22 +670,22 @@
         "pickPct": 0.375
       },
       {
-        "agent": "Breach",
-        "comps": 2,
-        "pickPct": 0.25
-      },
-      {
         "agent": "Sage",
         "comps": 2,
         "pickPct": 0.25
       },
       {
-        "agent": "Raze",
+        "agent": "Breach",
         "comps": 2,
         "pickPct": 0.25
       },
       {
         "agent": "Clove",
+        "comps": 2,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Raze",
         "comps": 2,
         "pickPct": 0.25
       },
@@ -700,12 +700,12 @@
         "pickPct": 0.125
       },
       {
-        "agent": "Yoru",
+        "agent": "Waylay",
         "comps": 1,
         "pickPct": 0.125
       },
       {
-        "agent": "Waylay",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.125
       },
