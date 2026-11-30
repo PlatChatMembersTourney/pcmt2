@@ -17,23 +17,6 @@
     }
   },
   {
-    "id": "geng-vs-xlg-s4-group-d-2026-12-05",
-    "team1": "GENG",
-    "team2": "XLG",
-    "team1Name": "Generally Goofy",
-    "team2Name": "Xtremely Lacking Gamesense",
-    "score1": 0,
-    "score2": 0,
-    "completed": false,
-    "bestOf": 3,
-    "date": "2026-12-05T23:00:00Z",
-    "stage": "Group D",
-    "winChance": {
-      "team1": 0.5,
-      "team2": 0.5
-    }
-  },
-  {
     "id": "cr-vs-edg-s4-group-b-2026-12-04",
     "team1": "CR",
     "team2": "EDG",
