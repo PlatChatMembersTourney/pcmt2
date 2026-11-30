@@ -1,5 +1,22 @@
 [
   {
+    "id": "cr-vs-edg-s4-group-b-2026-12-04",
+    "team1": "CR",
+    "team2": "EDG",
+    "team1Name": "CRazy Zigzagoon",
+    "team2Name": "EggheaD Gaming",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-04T02:00:00Z",
+    "stage": "Group B",
+    "winChance": {
+      "team1": 0.511,
+      "team2": 0.489
+    }
+  },
+  {
     "id": "geng-vs-xlg-s4-group-d-2026-12-03",
     "team1": "GENG",
     "team2": "XLG",
