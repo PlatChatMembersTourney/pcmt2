@@ -710,34 +710,34 @@
   "NATS": {
     "team": "NATS",
     "teamName": "Never Available To Scrim",
-    "overallAtkPct": 0.523,
-    "overallDefPct": 0.506,
+    "overallAtkPct": 0.513,
+    "overallDefPct": 0.498,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 24,
+        "roundsWon": 13,
+        "roundPct": 0.542,
+        "atkPct": 0.417,
+        "defPct": 0.667
       },
       {
         "map": "Ascent",
-        "pick": 2,
+        "pick": 3,
         "ban": 0,
-        "played": 3,
+        "played": 4,
         "won": 2,
-        "winPct": 0.667,
-        "rounds": 74,
-        "roundsWon": 38,
-        "roundPct": 0.514,
-        "atkPct": 0.486,
-        "defPct": 0.541
+        "winPct": 0.5,
+        "rounds": 95,
+        "roundsWon": 46,
+        "roundPct": 0.484,
+        "atkPct": 0.51,
+        "defPct": 0.457
       },
       {
         "map": "Bind",
@@ -794,7 +794,7 @@
       {
         "map": "Haven",
         "pick": 1,
-        "ban": 2,
+        "ban": 3,
         "played": 2,
         "won": 0,
         "winPct": 0.0,
@@ -846,7 +846,7 @@
       {
         "map": "Split",
         "pick": 1,
-        "ban": 2,
+        "ban": 3,
         "played": 2,
         "won": 1,
         "winPct": 0.5,
@@ -873,14 +873,14 @@
         "map": "Sunset",
         "pick": 1,
         "ban": 0,
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "winPct": 0.75,
-        "rounds": 79,
-        "roundsWon": 45,
-        "roundPct": 0.57,
-        "atkPct": 0.472,
-        "defPct": 0.651
+        "winPct": 0.6,
+        "rounds": 103,
+        "roundsWon": 56,
+        "roundPct": 0.544,
+        "atkPct": 0.458,
+        "defPct": 0.618
       }
     ]
   },
@@ -1241,34 +1241,34 @@
   "SEAL": {
     "team": "SEAL",
     "teamName": "Stay Seally",
-    "overallAtkPct": 0.459,
-    "overallDefPct": 0.49,
+    "overallAtkPct": 0.472,
+    "overallDefPct": 0.497,
     "maps": [
       {
         "map": "Abyss",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "winPct": 1.0,
-        "rounds": 15,
-        "roundsWon": 13,
-        "roundPct": 0.867,
-        "atkPct": 0.833,
-        "defPct": 1.0
+        "winPct": 0.5,
+        "rounds": 39,
+        "roundsWon": 24,
+        "roundPct": 0.615,
+        "atkPct": 0.583,
+        "defPct": 0.667
       },
       {
         "map": "Ascent",
         "pick": 2,
         "ban": 3,
-        "played": 3,
-        "won": 2,
-        "winPct": 0.667,
-        "rounds": 64,
-        "roundsWon": 38,
-        "roundPct": 0.594,
-        "atkPct": 0.559,
-        "defPct": 0.633
+        "played": 4,
+        "won": 3,
+        "winPct": 0.75,
+        "rounds": 85,
+        "roundsWon": 51,
+        "roundPct": 0.6,
+        "atkPct": 0.628,
+        "defPct": 0.571
       },
       {
         "map": "Bind",
@@ -1351,7 +1351,7 @@
       {
         "map": "Lotus",
         "pick": 2,
-        "ban": 1,
+        "ban": 2,
         "played": 4,
         "won": 2,
         "winPct": 0.5,
@@ -1390,7 +1390,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 2,
+        "ban": 3,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1404,14 +1404,14 @@
         "map": "Sunset",
         "pick": 0,
         "ban": 2,
-        "played": 3,
-        "won": 1,
-        "winPct": 0.333,
-        "rounds": 55,
-        "roundsWon": 21,
-        "roundPct": 0.382,
-        "atkPct": 0.364,
-        "defPct": 0.409
+        "played": 4,
+        "won": 2,
+        "winPct": 0.5,
+        "rounds": 79,
+        "roundsWon": 34,
+        "roundPct": 0.43,
+        "atkPct": 0.4,
+        "defPct": 0.471
       }
     ]
   },

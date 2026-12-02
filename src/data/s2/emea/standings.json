@@ -30,14 +30,14 @@
       "abbr": "NATS",
       "name": "Never Available To Scrim",
       "matchW": 4,
-      "matchL": 2,
-      "mapW": 8,
-      "mapL": 7,
-      "rndW": 169,
-      "rndL": 160,
+      "matchL": 3,
+      "mapW": 9,
+      "mapL": 9,
+      "rndW": 201,
+      "rndL": 197,
       "rank": 3,
-      "mapDiff": 1,
-      "rndDiff": 9
+      "mapDiff": 0,
+      "rndDiff": 4
     },
     {
       "abbr": "SOG",
@@ -53,6 +53,19 @@
       "rndDiff": 0
     },
     {
+      "abbr": "SEAL",
+      "name": "Stay Seally",
+      "matchW": 3,
+      "matchL": 4,
+      "mapW": 9,
+      "mapL": 11,
+      "rndW": 199,
+      "rndL": 213,
+      "rank": 5,
+      "mapDiff": -2,
+      "rndDiff": -14
+    },
+    {
       "abbr": "HOT",
       "name": "Honestly Outrageous Temperatures",
       "matchW": 2,
@@ -61,35 +74,9 @@
       "mapL": 8,
       "rndW": 161,
       "rndL": 147,
-      "rank": 5,
-      "mapDiff": -2,
-      "rndDiff": 14
-    },
-    {
-      "abbr": "NOOT",
-      "name": "Penguin Patrol",
-      "matchW": 2,
-      "matchL": 4,
-      "mapW": 6,
-      "mapL": 8,
-      "rndW": 145,
-      "rndL": 147,
       "rank": 6,
       "mapDiff": -2,
-      "rndDiff": -2
-    },
-    {
-      "abbr": "SEAL",
-      "name": "Stay Seally",
-      "matchW": 2,
-      "matchL": 4,
-      "mapW": 7,
-      "mapL": 10,
-      "rndW": 162,
-      "rndL": 181,
-      "rank": 7,
-      "mapDiff": -3,
-      "rndDiff": -19
+      "rndDiff": 14
     },
     {
       "abbr": "ATLC",
@@ -100,7 +87,7 @@
       "mapL": 9,
       "rndW": 149,
       "rndL": 168,
-      "rank": 8,
+      "rank": 7,
       "mapDiff": -4,
       "rndDiff": -19
     },
@@ -113,9 +100,22 @@
       "mapL": 7,
       "rndW": 133,
       "rndL": 159,
-      "rank": 9,
+      "rank": 8,
       "mapDiff": -1,
       "rndDiff": -26
+    },
+    {
+      "abbr": "NOOT",
+      "name": "Penguin Patrol",
+      "matchW": 2,
+      "matchL": 4,
+      "mapW": 6,
+      "mapL": 8,
+      "rndW": 145,
+      "rndL": 147,
+      "rank": 9,
+      "mapDiff": -2,
+      "rndDiff": -2
     },
     {
       "abbr": "LARP",
@@ -280,6 +280,19 @@
       "rndDiff": 40
     },
     {
+      "abbr": "SEAL",
+      "name": "Stay Seally",
+      "matchW": 3,
+      "matchL": 0,
+      "mapW": 6,
+      "mapL": 3,
+      "rndW": 110,
+      "rndL": 85,
+      "rank": 2,
+      "mapDiff": 3,
+      "rndDiff": 25
+    },
+    {
       "abbr": "HOT",
       "name": "Honestly Outrageous Temperatures",
       "matchW": 2,
@@ -288,22 +301,9 @@
       "mapL": 0,
       "rndW": 52,
       "rndL": 24,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": 4,
       "rndDiff": 28
-    },
-    {
-      "abbr": "SEAL",
-      "name": "Stay Seally",
-      "matchW": 2,
-      "matchL": 0,
-      "mapW": 4,
-      "mapL": 2,
-      "rndW": 73,
-      "rndL": 53,
-      "rank": 3,
-      "mapDiff": 2,
-      "rndDiff": 20
     },
     {
       "abbr": "NIP",
@@ -322,14 +322,14 @@
       "abbr": "NATS",
       "name": "Never Available To Scrim",
       "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 2,
-      "rndW": 47,
-      "rndL": 49,
+      "matchL": 2,
+      "mapW": 3,
+      "mapL": 4,
+      "rndW": 79,
+      "rndL": 86,
       "rank": 5,
-      "mapDiff": 0,
-      "rndDiff": -2
+      "mapDiff": -1,
+      "rndDiff": -7
     },
     {
       "abbr": "FaZe",

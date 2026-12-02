@@ -4,10 +4,2262 @@
   "team2": "SEAL",
   "team1Name": "Never Available To Scrim",
   "team2Name": "Stay Seally",
-  "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score1": 1,
+  "score2": 2,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-11-29T20:00:00Z",
-  "stage": "Playoffs"
+  "stage": "Playoffs",
+  "veto": "NATS bans Split, SEAL bans Summit, NATS picks Ascent, SEAL picks Abyss, NATS bans Haven, SEAL bans Lotus, Sunset remains",
+  "maps": [
+    {
+      "name": "Ascent",
+      "score1": 8,
+      "score2": 13
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 11
+    },
+    {
+      "name": "Sunset",
+      "score1": 11,
+      "score2": 13
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "NATS",
+      "teamName": "Never Available To Scrim",
+      "players": [
+        {
+          "Player": "denial",
+          "R1.0": 1.167,
+          "ACS": 260,
+          "K": 63,
+          "D": 49,
+          "A": 13,
+          "PlusMinus": 14,
+          "KAST": 0.725,
+          "ADR": 163.9,
+          "HS%": 0.182,
+          "FK": 7,
+          "FD": 9,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "asra",
+          "R1.0": 1.052,
+          "ACS": 236,
+          "K": 57,
+          "D": 53,
+          "A": 14,
+          "PlusMinus": 4,
+          "KAST": 0.652,
+          "ADR": 154.9,
+          "HS%": 0.296,
+          "FK": 9,
+          "FD": 4,
+          "PlusMinus2": 5
+        },
+        {
+          "Player": "syim",
+          "R1.0": 0.812,
+          "ACS": 163,
+          "K": 41,
+          "D": 51,
+          "A": 14,
+          "PlusMinus": -10,
+          "KAST": 0.696,
+          "ADR": 99.1,
+          "HS%": 0.208,
+          "FK": 5,
+          "FD": 7,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "Spolen",
+          "R1.0": 0.796,
+          "ACS": 160,
+          "K": 40,
+          "D": 50,
+          "A": 11,
+          "PlusMinus": -10,
+          "KAST": 0.652,
+          "ADR": 103.1,
+          "HS%": 0.198,
+          "FK": 7,
+          "FD": 7,
+          "PlusMinus2": 0
+        },
+        {
+          "Player": "reoken",
+          "R1.0": 0.771,
+          "ACS": 144,
+          "K": 32,
+          "D": 52,
+          "A": 27,
+          "PlusMinus": -20,
+          "KAST": 0.696,
+          "ADR": 96.7,
+          "HS%": 0.204,
+          "FK": 4,
+          "FD": 10,
+          "PlusMinus2": -6
+        }
+      ]
+    },
+    {
+      "team": "SEAL",
+      "teamName": "Stay Seally",
+      "players": [
+        {
+          "Player": "hmmmdead",
+          "R1.0": 1.252,
+          "ACS": 251,
+          "K": 65,
+          "D": 46,
+          "A": 20,
+          "PlusMinus": 19,
+          "KAST": 0.812,
+          "ADR": 163.9,
+          "HS%": 0.226,
+          "FK": 7,
+          "FD": 4,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "Ghrf6",
+          "R1.0": 1.197,
+          "ACS": 228,
+          "K": 53,
+          "D": 43,
+          "A": 36,
+          "PlusMinus": 10,
+          "KAST": 0.797,
+          "ADR": 153.2,
+          "HS%": 0.248,
+          "FK": 4,
+          "FD": 7,
+          "PlusMinus2": -3
+        },
+        {
+          "Player": "Dovie",
+          "R1.0": 1.13,
+          "ACS": 247,
+          "K": 61,
+          "D": 49,
+          "A": 10,
+          "PlusMinus": 12,
+          "KAST": 0.768,
+          "ADR": 154.2,
+          "HS%": 0.387,
+          "FK": 15,
+          "FD": 7,
+          "PlusMinus2": 8
+        },
+        {
+          "Player": "Eva",
+          "R1.0": 0.942,
+          "ACS": 164,
+          "K": 41,
+          "D": 43,
+          "A": 31,
+          "PlusMinus": -2,
+          "KAST": 0.725,
+          "ADR": 104.8,
+          "HS%": 0.285,
+          "FK": 4,
+          "FD": 3,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "otaka",
+          "R1.0": 0.8,
+          "ACS": 154,
+          "K": 34,
+          "D": 53,
+          "A": 22,
+          "PlusMinus": -19,
+          "KAST": 0.739,
+          "ADR": 105.9,
+          "HS%": 0.115,
+          "FK": 7,
+          "FD": 11,
+          "PlusMinus2": -4
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Ascent",
+      "score1": 8,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "NATS",
+          "teamName": "Never Available To Scrim",
+          "players": [
+            {
+              "Player": "denial",
+              "Agent": "Sova",
+              "R1.0": 1.51,
+              "ACS": 335,
+              "K": 26,
+              "D": 13,
+              "A": 2,
+              "PlusMinus": 13,
+              "KAST": 0.81,
+              "ADR": 211.8,
+              "HS%": 0.18,
+              "FK": 0,
+              "FD": 0,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "asra",
+              "Agent": "Hush",
+              "R1.0": 1.054,
+              "ACS": 264,
+              "K": 19,
+              "D": 18,
+              "A": 4,
+              "PlusMinus": 1,
+              "KAST": 0.619,
+              "ADR": 159.3,
+              "HS%": 0.292,
+              "FK": 4,
+              "FD": 1,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "syim",
+              "Agent": "Omen",
+              "R1.0": 0.721,
+              "ACS": 128,
+              "K": 10,
+              "D": 16,
+              "A": 7,
+              "PlusMinus": -6,
+              "KAST": 0.762,
+              "ADR": 72.6,
+              "HS%": 0.167,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "reoken",
+              "Agent": "Sage",
+              "R1.0": 0.612,
+              "ACS": 123,
+              "K": 7,
+              "D": 18,
+              "A": 9,
+              "PlusMinus": -11,
+              "KAST": 0.667,
+              "ADR": 80.0,
+              "HS%": 0.111,
+              "FK": 2,
+              "FD": 4,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "Spolen",
+              "Agent": "Chamber",
+              "R1.0": 0.517,
+              "ACS": 110,
+              "K": 9,
+              "D": 18,
+              "A": 2,
+              "PlusMinus": -9,
+              "KAST": 0.524,
+              "ADR": 69.2,
+              "HS%": 0.333,
+              "FK": 2,
+              "FD": 7,
+              "PlusMinus2": -5
+            }
+          ]
+        },
+        {
+          "team": "SEAL",
+          "teamName": "Stay Seally",
+          "players": [
+            {
+              "Player": "Ghrf6",
+              "Agent": "Sage",
+              "R1.0": 1.225,
+              "ACS": 257,
+              "K": 19,
+              "D": 13,
+              "A": 6,
+              "PlusMinus": 6,
+              "KAST": 0.762,
+              "ADR": 159.6,
+              "HS%": 0.289,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "hmmmdead",
+              "Agent": "Sova",
+              "R1.0": 1.216,
+              "ACS": 224,
+              "K": 19,
+              "D": 13,
+              "A": 7,
+              "PlusMinus": 6,
+              "KAST": 0.81,
+              "ADR": 145.8,
+              "HS%": 0.17,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "Eva",
+              "Agent": "Omen",
+              "R1.0": 1.17,
+              "ACS": 189,
+              "K": 15,
+              "D": 11,
+              "A": 13,
+              "PlusMinus": 4,
+              "KAST": 0.81,
+              "ADR": 126.5,
+              "HS%": 0.244,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Dovie",
+              "Agent": "Chamber",
+              "R1.0": 1.057,
+              "ACS": 248,
+              "K": 18,
+              "D": 17,
+              "A": 4,
+              "PlusMinus": 1,
+              "KAST": 0.762,
+              "ADR": 144.7,
+              "HS%": 0.346,
+              "FK": 7,
+              "FD": 4,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "otaka",
+              "Agent": "Neon",
+              "R1.0": 0.869,
+              "ACS": 170,
+              "K": 12,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": -5,
+              "KAST": 0.81,
+              "ADR": 117.4,
+              "HS%": 0.151,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "denial",
+                "Agent": "Sova",
+                "R1.0": 1.928,
+                "ACS": 402,
+                "K": 19,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 14,
+                "KAST": 0.917,
+                "ADR": 256.2,
+                "HS%": 0.175,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "asra",
+                "Agent": "Hush",
+                "R1.0": 1.219,
+                "ACS": 311,
+                "K": 13,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": 3,
+                "KAST": 0.667,
+                "ADR": 177.9,
+                "HS%": 0.323,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "reoken",
+                "Agent": "Sage",
+                "R1.0": 0.906,
+                "ACS": 176,
+                "K": 6,
+                "D": 10,
+                "A": 7,
+                "PlusMinus": -4,
+                "KAST": 0.917,
+                "ADR": 111.6,
+                "HS%": 0.148,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "syim",
+                "Agent": "Omen",
+                "R1.0": 0.869,
+                "ACS": 149,
+                "K": 7,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 90.3,
+                "HS%": 0.13,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Chamber",
+                "R1.0": 0.499,
+                "ACS": 90,
+                "K": 4,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -5,
+                "KAST": 0.5,
+                "ADR": 60.8,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 4,
+                "PlusMinus2": -4,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "Eva",
+                "Agent": "Omen",
+                "R1.0": 1.754,
+                "ACS": 279,
+                "K": 10,
+                "D": 2,
+                "A": 5,
+                "PlusMinus": 8,
+                "KAST": 1.0,
+                "ADR": 202.7,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 1.688,
+                "ACS": 273,
+                "K": 11,
+                "D": 3,
+                "A": 4,
+                "PlusMinus": 8,
+                "KAST": 1.0,
+                "ADR": 181.3,
+                "HS%": 0.208,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              },
+              {
+                "Player": "Dovie",
+                "Agent": "Chamber",
+                "R1.0": 1.359,
+                "ACS": 299,
+                "K": 10,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 5,
+                "KAST": 0.778,
+                "ADR": 170.9,
+                "HS%": 0.385,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "Ghrf6",
+                "Agent": "Sage",
+                "R1.0": 1.218,
+                "ACS": 213,
+                "K": 6,
+                "D": 4,
+                "A": 5,
+                "PlusMinus": 2,
+                "KAST": 0.889,
+                "ADR": 138.3,
+                "HS%": 0.278,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Neon",
+                "R1.0": 0.791,
+                "ACS": 143,
+                "K": 4,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.889,
+                "ADR": 103.6,
+                "HS%": 0.105,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "denial",
+                "Agent": "Sova",
+                "R1.0": 0.951,
+                "ACS": 245,
+                "K": 7,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 152.6,
+                "HS%": 0.188,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              },
+              {
+                "Player": "asra",
+                "Agent": "Hush",
+                "R1.0": 0.836,
+                "ACS": 201,
+                "K": 6,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.556,
+                "ADR": 134.6,
+                "HS%": 0.235,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Chamber",
+                "R1.0": 0.541,
+                "ACS": 137,
+                "K": 5,
+                "D": 9,
+                "A": 0,
+                "PlusMinus": -4,
+                "KAST": 0.556,
+                "ADR": 80.6,
+                "HS%": 0.429,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 9
+              },
+              {
+                "Player": "syim",
+                "Agent": "Omen",
+                "R1.0": 0.524,
+                "ACS": 99,
+                "K": 3,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": -5,
+                "KAST": 0.667,
+                "ADR": 49.0,
+                "HS%": 0.286,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 9
+              },
+              {
+                "Player": "reoken",
+                "Agent": "Sage",
+                "R1.0": 0.22,
+                "ACS": 54,
+                "K": 1,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.333,
+                "ADR": 38.0,
+                "HS%": 0.0,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 9
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "Ghrf6",
+                "Agent": "Sage",
+                "R1.0": 1.23,
+                "ACS": 290,
+                "K": 13,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": 4,
+                "KAST": 0.667,
+                "ADR": 175.6,
+                "HS%": 0.296,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Neon",
+                "R1.0": 0.927,
+                "ACS": 191,
+                "K": 8,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 127.8,
+                "HS%": 0.176,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 0.862,
+                "ACS": 188,
+                "K": 8,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 119.2,
+                "HS%": 0.13,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Dovie",
+                "Agent": "Chamber",
+                "R1.0": 0.831,
+                "ACS": 210,
+                "K": 8,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": -4,
+                "KAST": 0.75,
+                "ADR": 125.0,
+                "HS%": 0.308,
+                "FK": 4,
+                "FD": 2,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Eva",
+                "Agent": "Omen",
+                "R1.0": 0.732,
+                "ACS": 121,
+                "K": 5,
+                "D": 9,
+                "A": 8,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 69.3,
+                "HS%": 0.231,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 11,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        }
+      ],
+      "stats": [
+        {
+          "team": "NATS",
+          "teamName": "Never Available To Scrim",
+          "players": [
+            {
+              "Player": "asra",
+              "Agent": "Raze",
+              "R1.0": 1.21,
+              "ACS": 268,
+              "K": 22,
+              "D": 18,
+              "A": 4,
+              "PlusMinus": 4,
+              "KAST": 0.708,
+              "ADR": 191.5,
+              "HS%": 0.228,
+              "FK": 4,
+              "FD": 0,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "syim",
+              "Agent": "Harbor",
+              "R1.0": 1.053,
+              "ACS": 208,
+              "K": 19,
+              "D": 17,
+              "A": 4,
+              "PlusMinus": 2,
+              "KAST": 0.875,
+              "ADR": 127.8,
+              "HS%": 0.31,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "denial",
+              "Agent": "Iso",
+              "R1.0": 1.011,
+              "ACS": 223,
+              "K": 18,
+              "D": 18,
+              "A": 6,
+              "PlusMinus": 0,
+              "KAST": 0.667,
+              "ADR": 145.8,
+              "HS%": 0.203,
+              "FK": 3,
+              "FD": 8,
+              "PlusMinus2": -5
+            },
+            {
+              "Player": "reoken",
+              "Agent": "Astra",
+              "R1.0": 0.894,
+              "ACS": 159,
+              "K": 13,
+              "D": 16,
+              "A": 10,
+              "PlusMinus": -3,
+              "KAST": 0.708,
+              "ADR": 110.0,
+              "HS%": 0.208,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "Spolen",
+              "Agent": "Sova",
+              "R1.0": 0.873,
+              "ACS": 164,
+              "K": 15,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": 0,
+              "KAST": 0.667,
+              "ADR": 107.6,
+              "HS%": 0.106,
+              "FK": 2,
+              "FD": 0,
+              "PlusMinus2": 2
+            }
+          ]
+        },
+        {
+          "team": "SEAL",
+          "teamName": "Stay Seally",
+          "players": [
+            {
+              "Player": "hmmmdead",
+              "Agent": "Sova",
+              "R1.0": 1.456,
+              "ACS": 302,
+              "K": 26,
+              "D": 17,
+              "A": 10,
+              "PlusMinus": 9,
+              "KAST": 0.917,
+              "ADR": 197.1,
+              "HS%": 0.239,
+              "FK": 5,
+              "FD": 0,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "Ghrf6",
+              "Agent": "Harbor",
+              "R1.0": 1.182,
+              "ACS": 215,
+              "K": 16,
+              "D": 17,
+              "A": 21,
+              "PlusMinus": -1,
+              "KAST": 0.833,
+              "ADR": 147.7,
+              "HS%": 0.19,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "otaka",
+              "Agent": "Hush",
+              "R1.0": 0.944,
+              "ACS": 201,
+              "K": 17,
+              "D": 20,
+              "A": 7,
+              "PlusMinus": -3,
+              "KAST": 0.75,
+              "ADR": 128.4,
+              "HS%": 0.096,
+              "FK": 2,
+              "FD": 4,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "Dovie",
+              "Agent": "Yoru",
+              "R1.0": 0.818,
+              "ACS": 151,
+              "K": 13,
+              "D": 18,
+              "A": 6,
+              "PlusMinus": -5,
+              "KAST": 0.75,
+              "ADR": 103.8,
+              "HS%": 0.311,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Eva",
+              "Agent": "Astra",
+              "R1.0": 0.756,
+              "ACS": 138,
+              "K": 11,
+              "D": 16,
+              "A": 9,
+              "PlusMinus": -5,
+              "KAST": 0.708,
+              "ADR": 77.0,
+              "HS%": 0.321,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "asra",
+                "Agent": "Raze",
+                "R1.0": 1.166,
+                "ACS": 280,
+                "K": 10,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 211.0,
+                "HS%": 0.267,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "reoken",
+                "Agent": "Astra",
+                "R1.0": 0.974,
+                "ACS": 202,
+                "K": 9,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 135.3,
+                "HS%": 0.308,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "syim",
+                "Agent": "Harbor",
+                "R1.0": 0.957,
+                "ACS": 228,
+                "K": 10,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.75,
+                "ADR": 125.3,
+                "HS%": 0.261,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Sova",
+                "R1.0": 0.548,
+                "ACS": 101,
+                "K": 4,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 63.4,
+                "HS%": 0.143,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "denial",
+                "Agent": "Iso",
+                "R1.0": 0.467,
+                "ACS": 112,
+                "K": 4,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": -6,
+                "KAST": 0.5,
+                "ADR": 70.2,
+                "HS%": 0.316,
+                "FK": 2,
+                "FD": 7,
+                "PlusMinus2": -5,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 1.187,
+                "ACS": 241,
+                "K": 10,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.833,
+                "ADR": 169.8,
+                "HS%": 0.182,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Hush",
+                "R1.0": 0.882,
+                "ACS": 203,
+                "K": 8,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 123.5,
+                "HS%": 0.057,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Eva",
+                "Agent": "Astra",
+                "R1.0": 0.802,
+                "ACS": 180,
+                "K": 8,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 102.8,
+                "HS%": 0.467,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ghrf6",
+                "Agent": "Harbor",
+                "R1.0": 0.764,
+                "ACS": 141,
+                "K": 4,
+                "D": 10,
+                "A": 9,
+                "PlusMinus": -6,
+                "KAST": 0.75,
+                "ADR": 96.8,
+                "HS%": 0.13,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Dovie",
+                "Agent": "Yoru",
+                "R1.0": 0.642,
+                "ACS": 110,
+                "K": 4,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -6,
+                "KAST": 0.667,
+                "ADR": 96.3,
+                "HS%": 0.462,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "denial",
+                "Agent": "Iso",
+                "R1.0": 1.554,
+                "ACS": 334,
+                "K": 14,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": 6,
+                "KAST": 0.833,
+                "ADR": 221.4,
+                "HS%": 0.16,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "asra",
+                "Agent": "Raze",
+                "R1.0": 1.255,
+                "ACS": 257,
+                "K": 12,
+                "D": 7,
+                "A": 0,
+                "PlusMinus": 5,
+                "KAST": 0.75,
+                "ADR": 172.1,
+                "HS%": 0.176,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Sova",
+                "R1.0": 1.196,
+                "ACS": 227,
+                "K": 11,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 4,
+                "KAST": 0.75,
+                "ADR": 151.8,
+                "HS%": 0.096,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "syim",
+                "Agent": "Harbor",
+                "R1.0": 1.184,
+                "ACS": 189,
+                "K": 9,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 1.0,
+                "ADR": 130.2,
+                "HS%": 0.368,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "reoken",
+                "Agent": "Astra",
+                "R1.0": 0.814,
+                "ACS": 116,
+                "K": 4,
+                "D": 6,
+                "A": 7,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 84.8,
+                "HS%": 0.091,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 1.724,
+                "ACS": 362,
+                "K": 16,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": 8,
+                "KAST": 1.0,
+                "ADR": 224.4,
+                "HS%": 0.289,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ghrf6",
+                "Agent": "Harbor",
+                "R1.0": 1.601,
+                "ACS": 290,
+                "K": 12,
+                "D": 7,
+                "A": 12,
+                "PlusMinus": 5,
+                "KAST": 0.917,
+                "ADR": 198.6,
+                "HS%": 0.225,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Dovie",
+                "Agent": "Yoru",
+                "R1.0": 1.03,
+                "ACS": 193,
+                "K": 9,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 111.2,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Hush",
+                "R1.0": 1.005,
+                "ACS": 199,
+                "K": 9,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.75,
+                "ADR": 133.2,
+                "HS%": 0.132,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Eva",
+                "Agent": "Astra",
+                "R1.0": 0.711,
+                "ACS": 96,
+                "K": 3,
+                "D": 6,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 51.3,
+                "HS%": 0.154,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sunset",
+      "score1": 11,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        }
+      ],
+      "stats": [
+        {
+          "team": "NATS",
+          "teamName": "Never Available To Scrim",
+          "players": [
+            {
+              "Player": "denial",
+              "Agent": "Viper",
+              "R1.0": 1.022,
+              "ACS": 230,
+              "K": 19,
+              "D": 18,
+              "A": 5,
+              "PlusMinus": 1,
+              "KAST": 0.708,
+              "ADR": 140.0,
+              "HS%": 0.162,
+              "FK": 4,
+              "FD": 1,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "Spolen",
+              "Agent": "Omen",
+              "R1.0": 0.965,
+              "ACS": 201,
+              "K": 16,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": -1,
+              "KAST": 0.75,
+              "ADR": 128.2,
+              "HS%": 0.171,
+              "FK": 3,
+              "FD": 0,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "asra",
+              "Agent": "Fade",
+              "R1.0": 0.892,
+              "ACS": 180,
+              "K": 16,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": -1,
+              "KAST": 0.625,
+              "ADR": 114.5,
+              "HS%": 0.368,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "reoken",
+              "Agent": "Breach",
+              "R1.0": 0.786,
+              "ACS": 147,
+              "K": 12,
+              "D": 18,
+              "A": 8,
+              "PlusMinus": -6,
+              "KAST": 0.708,
+              "ADR": 98.1,
+              "HS%": 0.282,
+              "FK": 0,
+              "FD": 3,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "syim",
+              "Agent": "Chamber",
+              "R1.0": 0.649,
+              "ACS": 149,
+              "K": 12,
+              "D": 18,
+              "A": 3,
+              "PlusMinus": -6,
+              "KAST": 0.458,
+              "ADR": 93.5,
+              "HS%": 0.143,
+              "FK": 4,
+              "FD": 5,
+              "PlusMinus2": -1
+            }
+          ]
+        },
+        {
+          "team": "SEAL",
+          "teamName": "Stay Seally",
+          "players": [
+            {
+              "Player": "Dovie",
+              "Agent": "Chamber",
+              "R1.0": 1.507,
+              "ACS": 342,
+              "K": 30,
+              "D": 14,
+              "A": 0,
+              "PlusMinus": 16,
+              "KAST": 0.792,
+              "ADR": 213.0,
+              "HS%": 0.5,
+              "FK": 6,
+              "FD": 1,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "Ghrf6",
+              "Agent": "Sage",
+              "R1.0": 1.187,
+              "ACS": 215,
+              "K": 18,
+              "D": 13,
+              "A": 9,
+              "PlusMinus": 5,
+              "KAST": 0.792,
+              "ADR": 153.0,
+              "HS%": 0.27,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "hmmmdead",
+              "Agent": "Sova",
+              "R1.0": 1.079,
+              "ACS": 224,
+              "K": 20,
+              "D": 16,
+              "A": 3,
+              "PlusMinus": 4,
+              "KAST": 0.708,
+              "ADR": 146.5,
+              "HS%": 0.262,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Eva",
+              "Agent": "Omen",
+              "R1.0": 0.926,
+              "ACS": 169,
+              "K": 15,
+              "D": 16,
+              "A": 9,
+              "PlusMinus": -1,
+              "KAST": 0.667,
+              "ADR": 113.6,
+              "HS%": 0.286,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "otaka",
+              "Agent": "Neon",
+              "R1.0": 0.598,
+              "ACS": 94,
+              "K": 5,
+              "D": 16,
+              "A": 9,
+              "PlusMinus": -11,
+              "KAST": 0.667,
+              "ADR": 73.4,
+              "HS%": 0.102,
+              "FK": 2,
+              "FD": 6,
+              "PlusMinus2": -4
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "reoken",
+                "Agent": "Breach",
+                "R1.0": 0.954,
+                "ACS": 190,
+                "K": 8,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 120.6,
+                "HS%": 0.269,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "denial",
+                "Agent": "Viper",
+                "R1.0": 0.892,
+                "ACS": 194,
+                "K": 8,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 116.4,
+                "HS%": 0.231,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Omen",
+                "R1.0": 0.848,
+                "ACS": 179,
+                "K": 7,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 124.0,
+                "HS%": 0.281,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "asra",
+                "Agent": "Fade",
+                "R1.0": 0.784,
+                "ACS": 174,
+                "K": 7,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.583,
+                "ADR": 102.1,
+                "HS%": 0.467,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "syim",
+                "Agent": "Chamber",
+                "R1.0": 0.397,
+                "ACS": 110,
+                "K": 5,
+                "D": 11,
+                "A": 0,
+                "PlusMinus": -6,
+                "KAST": 0.333,
+                "ADR": 66.9,
+                "HS%": 0.143,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 1.481,
+                "ACS": 348,
+                "K": 16,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": 7,
+                "KAST": 0.667,
+                "ADR": 213.8,
+                "HS%": 0.286,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Dovie",
+                "Agent": "Chamber",
+                "R1.0": 1.197,
+                "ACS": 257,
+                "K": 11,
+                "D": 6,
+                "A": 0,
+                "PlusMinus": 5,
+                "KAST": 0.583,
+                "ADR": 173.6,
+                "HS%": 0.667,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ghrf6",
+                "Agent": "Sage",
+                "R1.0": 0.971,
+                "ACS": 172,
+                "K": 7,
+                "D": 7,
+                "A": 4,
+                "PlusMinus": 0,
+                "KAST": 0.667,
+                "ADR": 129.9,
+                "HS%": 0.24,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Eva",
+                "Agent": "Omen",
+                "R1.0": 0.786,
+                "ACS": 129,
+                "K": 6,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": -2,
+                "KAST": 0.583,
+                "ADR": 91.6,
+                "HS%": 0.357,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Neon",
+                "R1.0": 0.313,
+                "ACS": 51,
+                "K": 0,
+                "D": 10,
+                "A": 5,
+                "PlusMinus": -10,
+                "KAST": 0.5,
+                "ADR": 51.2,
+                "HS%": 0.043,
+                "FK": 0,
+                "FD": 6,
+                "PlusMinus2": -6,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "NATS",
+            "teamName": "Never Available To Scrim",
+            "players": [
+              {
+                "Player": "denial",
+                "Agent": "Viper",
+                "R1.0": 1.154,
+                "ACS": 266,
+                "K": 11,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 163.6,
+                "HS%": 0.119,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "Spolen",
+                "Agent": "Omen",
+                "R1.0": 1.082,
+                "ACS": 222,
+                "K": 9,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 132.3,
+                "HS%": 0.079,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "asra",
+                "Agent": "Fade",
+                "R1.0": 0.999,
+                "ACS": 187,
+                "K": 9,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.667,
+                "ADR": 126.8,
+                "HS%": 0.304,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "syim",
+                "Agent": "Chamber",
+                "R1.0": 0.901,
+                "ACS": 188,
+                "K": 7,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.583,
+                "ADR": 120.1,
+                "HS%": 0.143,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "reoken",
+                "Agent": "Breach",
+                "R1.0": 0.619,
+                "ACS": 104,
+                "K": 4,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": -5,
+                "KAST": 0.583,
+                "ADR": 75.6,
+                "HS%": 0.308,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SEAL",
+            "teamName": "Stay Seally",
+            "players": [
+              {
+                "Player": "Dovie",
+                "Agent": "Chamber",
+                "R1.0": 1.817,
+                "ACS": 428,
+                "K": 19,
+                "D": 8,
+                "A": 0,
+                "PlusMinus": 11,
+                "KAST": 1.0,
+                "ADR": 252.4,
+                "HS%": 0.406,
+                "FK": 5,
+                "FD": 0,
+                "PlusMinus2": 5,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ghrf6",
+                "Agent": "Sage",
+                "R1.0": 1.403,
+                "ACS": 259,
+                "K": 11,
+                "D": 6,
+                "A": 5,
+                "PlusMinus": 5,
+                "KAST": 0.917,
+                "ADR": 176.1,
+                "HS%": 0.289,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Eva",
+                "Agent": "Omen",
+                "R1.0": 1.066,
+                "ACS": 209,
+                "K": 9,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.75,
+                "ADR": 135.6,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Neon",
+                "R1.0": 0.882,
+                "ACS": 137,
+                "K": 5,
+                "D": 6,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 95.5,
+                "HS%": 0.154,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "hmmmdead",
+                "Agent": "Sova",
+                "R1.0": 0.676,
+                "ACS": 100,
+                "K": 4,
+                "D": 7,
+                "A": 1,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 79.2,
+                "HS%": 0.214,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=3tu95-tiSpI&t=1057s"
 }

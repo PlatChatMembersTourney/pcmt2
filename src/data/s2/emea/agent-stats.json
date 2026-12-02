@@ -1,64 +1,74 @@
 {
   "Abyss": {
-    "mapsPlayed": 3,
-    "recordedComps": 6,
-    "atkPct": 0.647,
-    "defPct": 0.353,
+    "mapsPlayed": 4,
+    "recordedComps": 8,
+    "atkPct": 0.56,
+    "defPct": 0.44,
     "agents": [
       {
-        "agent": "Sova",
-        "comps": 6,
-        "pickPct": 1.0
-      },
-      {
         "agent": "Astra",
-        "comps": 6,
+        "comps": 8,
         "pickPct": 1.0
       },
       {
-        "agent": "Yoru",
-        "comps": 3,
-        "pickPct": 0.5
+        "agent": "Sova",
+        "comps": 8,
+        "pickPct": 1.0
       },
       {
         "agent": "Harbor",
-        "comps": 3,
+        "comps": 5,
+        "pickPct": 0.625
+      },
+      {
+        "agent": "Yoru",
+        "comps": 4,
         "pickPct": 0.5
       },
       {
         "agent": "Jett",
         "comps": 3,
-        "pickPct": 0.5
+        "pickPct": 0.375
       },
       {
         "agent": "Neon",
         "comps": 3,
-        "pickPct": 0.5
+        "pickPct": 0.375
+      },
+      {
+        "agent": "Hush",
+        "comps": 2,
+        "pickPct": 0.25
       },
       {
         "agent": "Phoenix",
         "comps": 2,
-        "pickPct": 0.333
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Raze",
+        "comps": 1,
+        "pickPct": 0.125
+      },
+      {
+        "agent": "Iso",
+        "comps": 1,
+        "pickPct": 0.125
       },
       {
         "agent": "Vyse",
         "comps": 1,
-        "pickPct": 0.167
-      },
-      {
-        "agent": "Hush",
-        "comps": 1,
-        "pickPct": 0.167
+        "pickPct": 0.125
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.167
+        "pickPct": 0.125
       },
       {
         "agent": "Sage",
         "comps": 1,
-        "pickPct": 0.167
+        "pickPct": 0.125
       }
     ],
     "teams": {
@@ -95,6 +105,17 @@
           "Sova"
         ]
       },
+      "NATS": {
+        "team": "NATS",
+        "teamName": "Never Available To Scrim",
+        "agents": [
+          "Astra",
+          "Harbor",
+          "Iso",
+          "Raze",
+          "Sova"
+        ]
+      },
       "NOOT": {
         "team": "NOOT",
         "teamName": "Penguin Patrol",
@@ -112,6 +133,7 @@
         "agents": [
           "Astra",
           "Harbor",
+          "Hush",
           "Neon",
           "Sova",
           "Yoru"
@@ -120,90 +142,95 @@
     }
   },
   "Ascent": {
-    "mapsPlayed": 15,
-    "recordedComps": 30,
-    "atkPct": 0.513,
-    "defPct": 0.487,
+    "mapsPlayed": 16,
+    "recordedComps": 32,
+    "atkPct": 0.524,
+    "defPct": 0.476,
     "agents": [
       {
         "agent": "Omen",
-        "comps": 29,
-        "pickPct": 0.967
+        "comps": 31,
+        "pickPct": 0.969
       },
       {
         "agent": "Sova",
-        "comps": 27,
-        "pickPct": 0.9
+        "comps": 29,
+        "pickPct": 0.906
       },
       {
         "agent": "Jett",
         "comps": 21,
-        "pickPct": 0.7
+        "pickPct": 0.656
       },
       {
         "agent": "Cypher",
         "comps": 15,
-        "pickPct": 0.5
+        "pickPct": 0.469
+      },
+      {
+        "agent": "Neon",
+        "comps": 12,
+        "pickPct": 0.375
       },
       {
         "agent": "Phoenix",
         "comps": 12,
-        "pickPct": 0.4
-      },
-      {
-        "agent": "Neon",
-        "comps": 11,
-        "pickPct": 0.367
+        "pickPct": 0.375
       },
       {
         "agent": "Chamber",
-        "comps": 9,
-        "pickPct": 0.3
+        "comps": 11,
+        "pickPct": 0.344
       },
       {
         "agent": "Sage",
-        "comps": 6,
-        "pickPct": 0.2
+        "comps": 8,
+        "pickPct": 0.25
       },
       {
         "agent": "Killjoy",
         "comps": 5,
-        "pickPct": 0.167
+        "pickPct": 0.156
       },
       {
         "agent": "Vyse",
         "comps": 4,
-        "pickPct": 0.133
+        "pickPct": 0.125
       },
       {
         "agent": "Yoru",
         "comps": 3,
-        "pickPct": 0.1
+        "pickPct": 0.094
       },
       {
         "agent": "Tejo",
         "comps": 3,
-        "pickPct": 0.1
+        "pickPct": 0.094
       },
       {
         "agent": "KAY/O",
         "comps": 2,
-        "pickPct": 0.067
+        "pickPct": 0.062
+      },
+      {
+        "agent": "Hush",
+        "comps": 1,
+        "pickPct": 0.031
       },
       {
         "agent": "Brimstone",
         "comps": 1,
-        "pickPct": 0.033
+        "pickPct": 0.031
       },
       {
         "agent": "Reyna",
         "comps": 1,
-        "pickPct": 0.033
+        "pickPct": 0.031
       },
       {
         "agent": "Waylay",
         "comps": 1,
-        "pickPct": 0.033
+        "pickPct": 0.031
       }
     ],
     "teams": {
@@ -253,8 +280,10 @@
         "agents": [
           "Chamber",
           "Cypher",
+          "Hush",
           "Jett",
           "Omen",
+          "Sage",
           "Sova"
         ]
       },
@@ -371,17 +400,12 @@
         "pickPct": 0.2
       },
       {
-        "agent": "Tejo",
-        "comps": 1,
-        "pickPct": 0.1
-      },
-      {
         "agent": "Veto",
         "comps": 1,
         "pickPct": 0.1
       },
       {
-        "agent": "Yoru",
+        "agent": "Tejo",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -391,12 +415,17 @@
         "pickPct": 0.1
       },
       {
-        "agent": "Skye",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.1
       },
       {
         "agent": "Raze",
+        "comps": 1,
+        "pickPct": 0.1
+      },
+      {
+        "agent": "Skye",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -515,11 +544,6 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Phoenix",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
         "agent": "Vyse",
         "comps": 1,
         "pickPct": 0.5
@@ -535,7 +559,7 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Yoru",
+        "agent": "Phoenix",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -545,12 +569,17 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Brimstone",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.5
       },
       {
         "agent": "Jett",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Brimstone",
         "comps": 1,
         "pickPct": 0.5
       }
@@ -657,12 +686,12 @@
         "pickPct": 0.045
       },
       {
-        "agent": "Reyna",
+        "agent": "Waylay",
         "comps": 1,
         "pickPct": 0.045
       },
       {
-        "agent": "Waylay",
+        "agent": "Reyna",
         "comps": 1,
         "pickPct": 0.045
       }
@@ -1014,7 +1043,7 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Yoru",
+        "agent": "Cypher",
         "comps": 5,
         "pickPct": 0.312
       },
@@ -1024,7 +1053,7 @@
         "pickPct": 0.312
       },
       {
-        "agent": "Cypher",
+        "agent": "Yoru",
         "comps": 5,
         "pickPct": 0.312
       },
@@ -1209,12 +1238,12 @@
         "pickPct": 0.625
       },
       {
-        "agent": "Omen",
+        "agent": "Neon",
         "comps": 9,
         "pickPct": 0.562
       },
       {
-        "agent": "Neon",
+        "agent": "Omen",
         "comps": 9,
         "pickPct": 0.562
       },
@@ -1362,100 +1391,105 @@
     }
   },
   "Sunset": {
-    "mapsPlayed": 8,
-    "recordedComps": 16,
-    "atkPct": 0.424,
-    "defPct": 0.576,
+    "mapsPlayed": 9,
+    "recordedComps": 18,
+    "atkPct": 0.429,
+    "defPct": 0.571,
     "agents": [
       {
         "agent": "Omen",
-        "comps": 13,
-        "pickPct": 0.812
+        "comps": 15,
+        "pickPct": 0.833
       },
       {
         "agent": "Sova",
-        "comps": 12,
-        "pickPct": 0.75
+        "comps": 13,
+        "pickPct": 0.722
       },
       {
         "agent": "Neon",
-        "comps": 10,
-        "pickPct": 0.625
+        "comps": 11,
+        "pickPct": 0.611
       },
       {
         "agent": "Cypher",
         "comps": 10,
-        "pickPct": 0.625
+        "pickPct": 0.556
       },
       {
         "agent": "Chamber",
-        "comps": 5,
-        "pickPct": 0.312
+        "comps": 7,
+        "pickPct": 0.389
       },
       {
         "agent": "Sage",
+        "comps": 6,
+        "pickPct": 0.333
+      },
+      {
+        "agent": "Fade",
         "comps": 5,
-        "pickPct": 0.312
+        "pickPct": 0.278
       },
       {
         "agent": "Phoenix",
         "comps": 5,
-        "pickPct": 0.312
+        "pickPct": 0.278
       },
       {
-        "agent": "Fade",
-        "comps": 4,
-        "pickPct": 0.25
+        "agent": "Breach",
+        "comps": 3,
+        "pickPct": 0.167
       },
       {
         "agent": "Raze",
         "comps": 3,
-        "pickPct": 0.188
+        "pickPct": 0.167
       },
       {
         "agent": "Waylay",
         "comps": 2,
-        "pickPct": 0.125
+        "pickPct": 0.111
       },
       {
         "agent": "Jett",
         "comps": 2,
-        "pickPct": 0.125
+        "pickPct": 0.111
       },
       {
         "agent": "Deadlock",
         "comps": 2,
-        "pickPct": 0.125
+        "pickPct": 0.111
       },
       {
-        "agent": "Breach",
-        "comps": 2,
-        "pickPct": 0.125
+        "agent": "Viper",
+        "comps": 1,
+        "pickPct": 0.056
       },
       {
         "agent": "Vyse",
         "comps": 1,
-        "pickPct": 0.062
+        "pickPct": 0.056
       },
       {
         "agent": "Clove",
         "comps": 1,
-        "pickPct": 0.062
+        "pickPct": 0.056
       },
       {
         "agent": "Brimstone",
         "comps": 1,
-        "pickPct": 0.062
+        "pickPct": 0.056
       },
       {
         "agent": "Yoru",
         "comps": 1,
-        "pickPct": 0.062
+        "pickPct": 0.056
       },
       {
         "agent": "Astra",
         "comps": 1,
-        "pickPct": 0.062
+        "pickPct": 0.056
       }
     ],
     "teams": {
@@ -1500,13 +1534,16 @@
         "team": "NATS",
         "teamName": "Never Available To Scrim",
         "agents": [
+          "Breach",
           "Chamber",
           "Cypher",
+          "Fade",
           "Neon",
           "Omen",
           "Raze",
           "Sage",
-          "Sova"
+          "Sova",
+          "Viper"
         ]
       },
       "NOOT": {
