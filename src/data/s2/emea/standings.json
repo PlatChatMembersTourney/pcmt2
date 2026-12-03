@@ -43,14 +43,27 @@
       "abbr": "SOG",
       "name": "The SOG",
       "matchW": 3,
-      "matchL": 2,
-      "mapW": 6,
-      "mapL": 5,
-      "rndW": 116,
-      "rndL": 116,
+      "matchL": 3,
+      "mapW": 7,
+      "mapL": 7,
+      "rndW": 146,
+      "rndL": 154,
       "rank": 4,
-      "mapDiff": 1,
-      "rndDiff": 0
+      "mapDiff": 0,
+      "rndDiff": -8
+    },
+    {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 3,
+      "matchL": 4,
+      "mapW": 8,
+      "mapL": 9,
+      "rndW": 199,
+      "rndL": 177,
+      "rank": 5,
+      "mapDiff": -1,
+      "rndDiff": 22
     },
     {
       "abbr": "SEAL",
@@ -61,22 +74,22 @@
       "mapL": 11,
       "rndW": 199,
       "rndL": 213,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": -2,
       "rndDiff": -14
     },
     {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
+      "abbr": "NOOT",
+      "name": "Penguin Patrol",
       "matchW": 2,
       "matchL": 4,
       "mapW": 6,
       "mapL": 8,
-      "rndW": 161,
+      "rndW": 145,
       "rndL": 147,
-      "rank": 6,
+      "rank": 7,
       "mapDiff": -2,
-      "rndDiff": 14
+      "rndDiff": -2
     },
     {
       "abbr": "ATLC",
@@ -87,7 +100,7 @@
       "mapL": 9,
       "rndW": 149,
       "rndL": 168,
-      "rank": 7,
+      "rank": 8,
       "mapDiff": -4,
       "rndDiff": -19
     },
@@ -100,22 +113,9 @@
       "mapL": 7,
       "rndW": 133,
       "rndL": 159,
-      "rank": 8,
+      "rank": 9,
       "mapDiff": -1,
       "rndDiff": -26
-    },
-    {
-      "abbr": "NOOT",
-      "name": "Penguin Patrol",
-      "matchW": 2,
-      "matchL": 4,
-      "mapW": 6,
-      "mapL": 8,
-      "rndW": 145,
-      "rndL": 147,
-      "rank": 9,
-      "mapDiff": -2,
-      "rndDiff": -2
     },
     {
       "abbr": "LARP",
@@ -280,6 +280,19 @@
       "rndDiff": 40
     },
     {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 3,
+      "matchL": 0,
+      "mapW": 6,
+      "mapL": 1,
+      "rndW": 90,
+      "rndL": 54,
+      "rank": 2,
+      "mapDiff": 5,
+      "rndDiff": 36
+    },
+    {
       "abbr": "SEAL",
       "name": "Stay Seally",
       "matchW": 3,
@@ -288,22 +301,9 @@
       "mapL": 3,
       "rndW": 110,
       "rndL": 85,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": 3,
       "rndDiff": 25
-    },
-    {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
-      "matchW": 2,
-      "matchL": 0,
-      "mapW": 4,
-      "mapL": 0,
-      "rndW": 52,
-      "rndL": 24,
-      "rank": 3,
-      "mapDiff": 4,
-      "rndDiff": 28
     },
     {
       "abbr": "NIP",
@@ -345,19 +345,6 @@
       "rndDiff": -5
     },
     {
-      "abbr": "SOG",
-      "name": "The SOG",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 11,
-      "rndL": 26,
-      "rank": 7,
-      "mapDiff": -2,
-      "rndDiff": -15
-    },
-    {
       "abbr": "LARP",
       "name": "Larpiat\u00e1n",
       "matchW": 0,
@@ -366,9 +353,22 @@
       "mapL": 2,
       "rndW": 7,
       "rndL": 26,
-      "rank": 8,
+      "rank": 7,
       "mapDiff": -2,
       "rndDiff": -19
+    },
+    {
+      "abbr": "SOG",
+      "name": "The SOG",
+      "matchW": 0,
+      "matchL": 2,
+      "mapW": 1,
+      "mapL": 4,
+      "rndW": 41,
+      "rndL": 64,
+      "rank": 8,
+      "mapDiff": -3,
+      "rndDiff": -23
     },
     {
       "abbr": "NOOT",
