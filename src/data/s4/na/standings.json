@@ -14,6 +14,19 @@
       "rndDiff": 14
     },
     {
+      "abbr": "NBR",
+      "name": "Namebrand Ramyeon",
+      "matchW": 1,
+      "matchL": 0,
+      "mapW": 2,
+      "mapL": 1,
+      "rndW": 34,
+      "rndL": 29,
+      "rank": 2,
+      "mapDiff": 1,
+      "rndDiff": 5
+    },
+    {
       "abbr": "DEI",
       "name": "Doofenshmirtz Evil Inc.",
       "matchW": 1,
@@ -22,7 +35,7 @@
       "mapL": 0,
       "rndW": 26,
       "rndL": 11,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": 2,
       "rndDiff": 15
     },
@@ -35,7 +48,7 @@
       "mapL": 0,
       "rndW": 26,
       "rndL": 16,
-      "rank": 3,
+      "rank": 4,
       "mapDiff": 2,
       "rndDiff": 10
     },
@@ -48,7 +61,7 @@
       "mapL": 0,
       "rndW": 29,
       "rndL": 20,
-      "rank": 4,
+      "rank": 5,
       "mapDiff": 2,
       "rndDiff": 9
     },
@@ -61,7 +74,7 @@
       "mapL": 0,
       "rndW": 31,
       "rndL": 26,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": 2,
       "rndDiff": 5
     },
@@ -74,22 +87,9 @@
       "mapL": 1,
       "rndW": 36,
       "rndL": 23,
-      "rank": 6,
-      "mapDiff": 1,
-      "rndDiff": 13
-    },
-    {
-      "abbr": "NBR",
-      "name": "Namebrand Ramyeon",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 1,
-      "rndW": 34,
-      "rndL": 29,
       "rank": 7,
       "mapDiff": 1,
-      "rndDiff": 5
+      "rndDiff": 13
     },
     {
       "abbr": "WBG",
@@ -105,6 +105,19 @@
       "rndDiff": -1
     },
     {
+      "abbr": "PRX",
+      "name": "Perfect RetaXe",
+      "matchW": 1,
+      "matchL": 1,
+      "mapW": 3,
+      "mapL": 3,
+      "rndW": 63,
+      "rndL": 66,
+      "rank": 9,
+      "mapDiff": 0,
+      "rndDiff": -3
+    },
+    {
       "abbr": "GENG",
       "name": "Generally Goofy",
       "matchW": 0,
@@ -113,7 +126,7 @@
       "mapL": 0,
       "rndW": 0,
       "rndL": 0,
-      "rank": 9,
+      "rank": 10,
       "mapDiff": 0,
       "rndDiff": 0
     },
@@ -126,35 +139,9 @@
       "mapL": 0,
       "rndW": 0,
       "rndL": 0,
-      "rank": 10,
+      "rank": 11,
       "mapDiff": 0,
       "rndDiff": 0
-    },
-    {
-      "abbr": "PRX",
-      "name": "Perfect RetaXe",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 29,
-      "rndL": 34,
-      "rank": 11,
-      "mapDiff": -1,
-      "rndDiff": -5
-    },
-    {
-      "abbr": "DRX",
-      "name": "Doing Rails of X",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 23,
-      "rndL": 36,
-      "rank": 12,
-      "mapDiff": -1,
-      "rndDiff": -13
     },
     {
       "abbr": "BLG",
@@ -165,7 +152,7 @@
       "mapL": 2,
       "rndW": 26,
       "rndL": 31,
-      "rank": 13,
+      "rank": 12,
       "mapDiff": -2,
       "rndDiff": -5
     },
@@ -178,7 +165,7 @@
       "mapL": 2,
       "rndW": 20,
       "rndL": 29,
-      "rank": 14,
+      "rank": 13,
       "mapDiff": -2,
       "rndDiff": -9
     },
@@ -191,6 +178,19 @@
       "mapL": 2,
       "rndW": 11,
       "rndL": 26,
+      "rank": 14,
+      "mapDiff": -2,
+      "rndDiff": -15
+    },
+    {
+      "abbr": "DRX",
+      "name": "Doing Rails of X",
+      "matchW": 0,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 4,
+      "rndW": 55,
+      "rndL": 70,
       "rank": 15,
       "mapDiff": -2,
       "rndDiff": -15
@@ -319,19 +319,6 @@
   ],
   "Group C": [
     {
-      "abbr": "NRG",
-      "name": "Not Really Good",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 1,
-      "rndW": 36,
-      "rndL": 23,
-      "rank": 1,
-      "mapDiff": 1,
-      "rndDiff": 13
-    },
-    {
       "abbr": "NBR",
       "name": "Namebrand Ramyeon",
       "matchW": 1,
@@ -340,35 +327,48 @@
       "mapL": 1,
       "rndW": 34,
       "rndL": 29,
-      "rank": 2,
+      "rank": 1,
       "mapDiff": 1,
       "rndDiff": 5
     },
     {
+      "abbr": "NRG",
+      "name": "Not Really Good",
+      "matchW": 1,
+      "matchL": 0,
+      "mapW": 2,
+      "mapL": 1,
+      "rndW": 36,
+      "rndL": 23,
+      "rank": 2,
+      "mapDiff": 1,
+      "rndDiff": 13
+    },
+    {
       "abbr": "PRX",
       "name": "Perfect RetaXe",
-      "matchW": 0,
+      "matchW": 1,
       "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 29,
-      "rndL": 34,
+      "mapW": 3,
+      "mapL": 3,
+      "rndW": 63,
+      "rndL": 66,
       "rank": 3,
-      "mapDiff": -1,
-      "rndDiff": -5
+      "mapDiff": 0,
+      "rndDiff": -3
     },
     {
       "abbr": "DRX",
       "name": "Doing Rails of X",
       "matchW": 0,
-      "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 23,
-      "rndL": 36,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 4,
+      "rndW": 55,
+      "rndL": 70,
       "rank": 4,
-      "mapDiff": -1,
-      "rndDiff": -13
+      "mapDiff": -2,
+      "rndDiff": -15
     }
   ],
   "Group D": [

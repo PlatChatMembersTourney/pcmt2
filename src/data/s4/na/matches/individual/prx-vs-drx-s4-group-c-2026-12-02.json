@@ -4,10 +4,2244 @@
   "team2": "DRX",
   "team1Name": "Perfect RetaXe",
   "team2Name": "Doing Rails of X",
-  "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score1": 2,
+  "score2": 1,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-02T23:30:00Z",
-  "stage": "Group C"
+  "stage": "Group C",
+  "veto": "PRX bans Summit, DRX bans Corrode, PRX picks Abyss, DRX picks Sunset, PRX bans Lotus, DRX bans Haven, Bind remains",
+  "maps": [
+    {
+      "name": "Abyss",
+      "score1": 6,
+      "score2": 13
+    },
+    {
+      "name": "Sunset",
+      "score1": 15,
+      "score2": 13
+    },
+    {
+      "name": "Bind",
+      "score1": 13,
+      "score2": 6
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "PRX",
+      "teamName": "Perfect RetaXe",
+      "players": [
+        {
+          "Player": "MrCrocMan",
+          "R1.0": 1.318,
+          "ACS": 274,
+          "K": 67,
+          "D": 42,
+          "A": 16,
+          "PlusMinus": 25,
+          "KAST": 0.803,
+          "ADR": 174.5,
+          "HS%": 0.292,
+          "FK": 9,
+          "FD": 2,
+          "PlusMinus2": 7
+        },
+        {
+          "Player": "Jaden",
+          "R1.0": 1.24,
+          "ACS": 264,
+          "K": 60,
+          "D": 45,
+          "A": 22,
+          "PlusMinus": 15,
+          "KAST": 0.803,
+          "ADR": 166.1,
+          "HS%": 0.114,
+          "FK": 9,
+          "FD": 8,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "ToastEmUp",
+          "R1.0": 1.137,
+          "ACS": 244,
+          "K": 56,
+          "D": 49,
+          "A": 19,
+          "PlusMinus": 7,
+          "KAST": 0.697,
+          "ADR": 166.1,
+          "HS%": 0.283,
+          "FK": 8,
+          "FD": 9,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "Tawngay",
+          "R1.0": 0.982,
+          "ACS": 193,
+          "K": 47,
+          "D": 47,
+          "A": 17,
+          "PlusMinus": 0,
+          "KAST": 0.697,
+          "ADR": 131.6,
+          "HS%": 0.326,
+          "FK": 7,
+          "FD": 9,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "Hankyjanky",
+          "R1.0": 0.962,
+          "ACS": 152,
+          "K": 37,
+          "D": 37,
+          "A": 32,
+          "PlusMinus": 0,
+          "KAST": 0.788,
+          "ADR": 98.5,
+          "HS%": 0.176,
+          "FK": 2,
+          "FD": 3,
+          "PlusMinus2": -1
+        }
+      ]
+    },
+    {
+      "team": "DRX",
+      "teamName": "Doing Rails of X",
+      "players": [
+        {
+          "Player": "cooleo",
+          "R1.0": 1.313,
+          "ACS": 306,
+          "K": 75,
+          "D": 54,
+          "A": 14,
+          "PlusMinus": 21,
+          "KAST": 0.697,
+          "ADR": 193.7,
+          "HS%": 0.39,
+          "FK": 14,
+          "FD": 2,
+          "PlusMinus2": 12
+        },
+        {
+          "Player": "woup",
+          "R1.0": 0.955,
+          "ACS": 197,
+          "K": 44,
+          "D": 52,
+          "A": 29,
+          "PlusMinus": -8,
+          "KAST": 0.667,
+          "ADR": 131.2,
+          "HS%": 0.279,
+          "FK": 8,
+          "FD": 9,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "twon",
+          "R1.0": 0.817,
+          "ACS": 179,
+          "K": 42,
+          "D": 54,
+          "A": 11,
+          "PlusMinus": -12,
+          "KAST": 0.621,
+          "ADR": 118.5,
+          "HS%": 0.286,
+          "FK": 2,
+          "FD": 6,
+          "PlusMinus2": -4
+        },
+        {
+          "Player": "rudra",
+          "R1.0": 0.714,
+          "ACS": 134,
+          "K": 29,
+          "D": 49,
+          "A": 25,
+          "PlusMinus": -20,
+          "KAST": 0.591,
+          "ADR": 91.6,
+          "HS%": 0.274,
+          "FK": 3,
+          "FD": 7,
+          "PlusMinus2": -4
+        },
+        {
+          "Player": "derpina",
+          "R1.0": 0.631,
+          "ACS": 127,
+          "K": 30,
+          "D": 58,
+          "A": 17,
+          "PlusMinus": -28,
+          "KAST": 0.621,
+          "ADR": 86.0,
+          "HS%": 0.358,
+          "FK": 4,
+          "FD": 11,
+          "PlusMinus2": -7
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Abyss",
+      "score1": 6,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "PRX",
+          "teamName": "Perfect RetaXe",
+          "players": [
+            {
+              "Player": "ToastEmUp",
+              "Agent": "Astra",
+              "R1.0": 1.229,
+              "ACS": 282,
+              "K": 19,
+              "D": 15,
+              "A": 5,
+              "PlusMinus": 4,
+              "KAST": 0.737,
+              "ADR": 175.1,
+              "HS%": 0.288,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "MrCrocMan",
+              "Agent": "Vyse",
+              "R1.0": 0.981,
+              "ACS": 193,
+              "K": 14,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": 0,
+              "KAST": 0.737,
+              "ADR": 124.4,
+              "HS%": 0.271,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Tawngay",
+              "Agent": "Sova",
+              "R1.0": 0.923,
+              "ACS": 192,
+              "K": 13,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": -4,
+              "KAST": 0.737,
+              "ADR": 135.4,
+              "HS%": 0.375,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Jaden",
+              "Agent": "Jett",
+              "R1.0": 0.862,
+              "ACS": 183,
+              "K": 11,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": -5,
+              "KAST": 0.737,
+              "ADR": 124.9,
+              "HS%": 0.116,
+              "FK": 3,
+              "FD": 5,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "Hankyjanky",
+              "Agent": "Omen",
+              "R1.0": 0.743,
+              "ACS": 138,
+              "K": 9,
+              "D": 16,
+              "A": 8,
+              "PlusMinus": -7,
+              "KAST": 0.737,
+              "ADR": 90.7,
+              "HS%": 0.226,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            }
+          ]
+        },
+        {
+          "team": "DRX",
+          "teamName": "Doing Rails of X",
+          "players": [
+            {
+              "Player": "cooleo",
+              "Agent": "Yoru",
+              "R1.0": 1.552,
+              "ACS": 330,
+              "K": 25,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": 11,
+              "KAST": 0.842,
+              "ADR": 212.7,
+              "HS%": 0.396,
+              "FK": 5,
+              "FD": 0,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "woup",
+              "Agent": "Astra",
+              "R1.0": 1.427,
+              "ACS": 281,
+              "K": 18,
+              "D": 10,
+              "A": 10,
+              "PlusMinus": 8,
+              "KAST": 0.789,
+              "ADR": 189.6,
+              "HS%": 0.259,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "twon",
+              "Agent": "Sova",
+              "R1.0": 1.264,
+              "ACS": 256,
+              "K": 19,
+              "D": 12,
+              "A": 4,
+              "PlusMinus": 7,
+              "KAST": 0.789,
+              "ADR": 160.2,
+              "HS%": 0.25,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "derpina",
+              "Agent": "Hush",
+              "R1.0": 0.726,
+              "ACS": 149,
+              "K": 11,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": -6,
+              "KAST": 0.632,
+              "ADR": 92.7,
+              "HS%": 0.429,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "rudra",
+              "Agent": "Harbor",
+              "R1.0": 0.596,
+              "ACS": 89,
+              "K": 5,
+              "D": 13,
+              "A": 7,
+              "PlusMinus": -8,
+              "KAST": 0.684,
+              "ADR": 62.3,
+              "HS%": 0.278,
+              "FK": 0,
+              "FD": 3,
+              "PlusMinus2": -3
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Astra",
+                "R1.0": 1.174,
+                "ACS": 267,
+                "K": 11,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 156.5,
+                "HS%": 0.226,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Sova",
+                "R1.0": 1.083,
+                "ACS": 225,
+                "K": 10,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 156.8,
+                "HS%": 0.667,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Vyse",
+                "R1.0": 1.037,
+                "ACS": 198,
+                "K": 9,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.667,
+                "ADR": 134.2,
+                "HS%": 0.192,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Jett",
+                "R1.0": 1.008,
+                "ACS": 222,
+                "K": 9,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 148.8,
+                "HS%": 0.088,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Omen",
+                "R1.0": 0.55,
+                "ACS": 106,
+                "K": 4,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": -7,
+                "KAST": 0.667,
+                "ADR": 66.6,
+                "HS%": 0.2,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "cooleo",
+                "Agent": "Yoru",
+                "R1.0": 1.645,
+                "ACS": 365,
+                "K": 9,
+                "D": 6,
+                "A": 4,
+                "PlusMinus": 3,
+                "KAST": 0.857,
+                "ADR": 247.7,
+                "HS%": 0.375,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 7
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Hush",
+                "R1.0": 1.323,
+                "ACS": 276,
+                "K": 8,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": 3,
+                "KAST": 0.714,
+                "ADR": 169.1,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "woup",
+                "Agent": "Astra",
+                "R1.0": 1.055,
+                "ACS": 164,
+                "K": 4,
+                "D": 3,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.714,
+                "ADR": 111.6,
+                "HS%": 0.125,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "twon",
+                "Agent": "Sova",
+                "R1.0": 1.005,
+                "ACS": 197,
+                "K": 6,
+                "D": 4,
+                "A": 0,
+                "PlusMinus": 2,
+                "KAST": 0.571,
+                "ADR": 123.7,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Harbor",
+                "R1.0": 0.409,
+                "ACS": 74,
+                "K": 2,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": -3,
+                "KAST": 0.429,
+                "ADR": 40.3,
+                "HS%": 0.2,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Astra",
+                "R1.0": 1.323,
+                "ACS": 309,
+                "K": 8,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.714,
+                "ADR": 206.9,
+                "HS%": 0.381,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Omen",
+                "R1.0": 1.072,
+                "ACS": 193,
+                "K": 5,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.857,
+                "ADR": 132.0,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Vyse",
+                "R1.0": 0.884,
+                "ACS": 183,
+                "K": 5,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.857,
+                "ADR": 107.4,
+                "HS%": 0.364,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Sova",
+                "R1.0": 0.648,
+                "ACS": 137,
+                "K": 3,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.571,
+                "ADR": 98.7,
+                "HS%": 0.083,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Jett",
+                "R1.0": 0.611,
+                "ACS": 117,
+                "K": 2,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": -4,
+                "KAST": 0.714,
+                "ADR": 84.0,
+                "HS%": 0.222,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "woup",
+                "Agent": "Astra",
+                "R1.0": 1.644,
+                "ACS": 349,
+                "K": 14,
+                "D": 7,
+                "A": 6,
+                "PlusMinus": 7,
+                "KAST": 0.833,
+                "ADR": 235.1,
+                "HS%": 0.31,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "cooleo",
+                "Agent": "Yoru",
+                "R1.0": 1.497,
+                "ACS": 309,
+                "K": 16,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 8,
+                "KAST": 0.833,
+                "ADR": 192.2,
+                "HS%": 0.414,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "twon",
+                "Agent": "Sova",
+                "R1.0": 1.416,
+                "ACS": 291,
+                "K": 13,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 5,
+                "KAST": 0.917,
+                "ADR": 181.5,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Harbor",
+                "R1.0": 0.705,
+                "ACS": 98,
+                "K": 3,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": -5,
+                "KAST": 0.833,
+                "ADR": 75.2,
+                "HS%": 0.308,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Hush",
+                "R1.0": 0.377,
+                "ACS": 75,
+                "K": 3,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": -9,
+                "KAST": 0.583,
+                "ADR": 48.2,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sunset",
+      "score1": 15,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 25,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 26,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 27,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 28,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "PRX",
+          "teamName": "Perfect RetaXe",
+          "players": [
+            {
+              "Player": "Jaden",
+              "Agent": "Raze",
+              "R1.0": 1.41,
+              "ACS": 314,
+              "K": 29,
+              "D": 20,
+              "A": 11,
+              "PlusMinus": 9,
+              "KAST": 0.821,
+              "ADR": 204.5,
+              "HS%": 0.129,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "MrCrocMan",
+              "Agent": "Cypher",
+              "R1.0": 1.282,
+              "ACS": 279,
+              "K": 26,
+              "D": 18,
+              "A": 9,
+              "PlusMinus": 8,
+              "KAST": 0.75,
+              "ADR": 179.7,
+              "HS%": 0.193,
+              "FK": 7,
+              "FD": 1,
+              "PlusMinus2": 6
+            },
+            {
+              "Player": "ToastEmUp",
+              "Agent": "Astra",
+              "R1.0": 1.278,
+              "ACS": 272,
+              "K": 26,
+              "D": 19,
+              "A": 9,
+              "PlusMinus": 7,
+              "KAST": 0.75,
+              "ADR": 184.1,
+              "HS%": 0.231,
+              "FK": 4,
+              "FD": 3,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Tawngay",
+              "Agent": "Sova",
+              "R1.0": 1.107,
+              "ACS": 211,
+              "K": 22,
+              "D": 18,
+              "A": 9,
+              "PlusMinus": 4,
+              "KAST": 0.75,
+              "ADR": 141.0,
+              "HS%": 0.341,
+              "FK": 3,
+              "FD": 2,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Hankyjanky",
+              "Agent": "Omen",
+              "R1.0": 1.04,
+              "ACS": 153,
+              "K": 16,
+              "D": 13,
+              "A": 16,
+              "PlusMinus": 3,
+              "KAST": 0.786,
+              "ADR": 102.8,
+              "HS%": 0.196,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            }
+          ]
+        },
+        {
+          "team": "DRX",
+          "teamName": "Doing Rails of X",
+          "players": [
+            {
+              "Player": "cooleo",
+              "Agent": "Sage",
+              "R1.0": 1.224,
+              "ACS": 314,
+              "K": 31,
+              "D": 23,
+              "A": 6,
+              "PlusMinus": 8,
+              "KAST": 0.571,
+              "ADR": 180.4,
+              "HS%": 0.386,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "rudra",
+              "Agent": "Breach",
+              "R1.0": 0.795,
+              "ACS": 157,
+              "K": 15,
+              "D": 21,
+              "A": 12,
+              "PlusMinus": -6,
+              "KAST": 0.571,
+              "ADR": 102.2,
+              "HS%": 0.317,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "woup",
+              "Agent": "Harbor",
+              "R1.0": 0.781,
+              "ACS": 153,
+              "K": 15,
+              "D": 25,
+              "A": 14,
+              "PlusMinus": -10,
+              "KAST": 0.643,
+              "ADR": 105.9,
+              "HS%": 0.286,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "derpina",
+              "Agent": "Neon",
+              "R1.0": 0.678,
+              "ACS": 147,
+              "K": 14,
+              "D": 27,
+              "A": 9,
+              "PlusMinus": -13,
+              "KAST": 0.643,
+              "ADR": 101.1,
+              "HS%": 0.326,
+              "FK": 2,
+              "FD": 7,
+              "PlusMinus2": -5
+            },
+            {
+              "Player": "twon",
+              "Agent": "Sova",
+              "R1.0": 0.675,
+              "ACS": 138,
+              "K": 13,
+              "D": 23,
+              "A": 5,
+              "PlusMinus": -10,
+              "KAST": 0.607,
+              "ADR": 100.5,
+              "HS%": 0.238,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Cypher",
+                "R1.0": 1.675,
+                "ACS": 389,
+                "K": 19,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": 10,
+                "KAST": 0.857,
+                "ADR": 232.9,
+                "HS%": 0.172,
+                "FK": 5,
+                "FD": 0,
+                "PlusMinus2": 5,
+                "Rounds": 14
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Sova",
+                "R1.0": 1.405,
+                "ACS": 234,
+                "K": 14,
+                "D": 7,
+                "A": 5,
+                "PlusMinus": 7,
+                "KAST": 0.929,
+                "ADR": 162.9,
+                "HS%": 0.417,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Omen",
+                "R1.0": 1.271,
+                "ACS": 184,
+                "K": 10,
+                "D": 5,
+                "A": 10,
+                "PlusMinus": 5,
+                "KAST": 0.857,
+                "ADR": 123.2,
+                "HS%": 0.161,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              },
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Astra",
+                "R1.0": 1.233,
+                "ACS": 246,
+                "K": 12,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": 4,
+                "KAST": 0.857,
+                "ADR": 140.3,
+                "HS%": 0.195,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 14
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Raze",
+                "R1.0": 1.149,
+                "ACS": 230,
+                "K": 10,
+                "D": 9,
+                "A": 6,
+                "PlusMinus": 1,
+                "KAST": 0.786,
+                "ADR": 159.1,
+                "HS%": 0.136,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "cooleo",
+                "Agent": "Sage",
+                "R1.0": 1.2,
+                "ACS": 290,
+                "K": 15,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": 4,
+                "KAST": 0.643,
+                "ADR": 156.9,
+                "HS%": 0.323,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "woup",
+                "Agent": "Harbor",
+                "R1.0": 1.111,
+                "ACS": 216,
+                "K": 11,
+                "D": 12,
+                "A": 9,
+                "PlusMinus": -1,
+                "KAST": 0.786,
+                "ADR": 146.0,
+                "HS%": 0.296,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 14
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Neon",
+                "R1.0": 0.957,
+                "ACS": 198,
+                "K": 9,
+                "D": 13,
+                "A": 7,
+                "PlusMinus": -4,
+                "KAST": 0.714,
+                "ADR": 150.1,
+                "HS%": 0.294,
+                "FK": 2,
+                "FD": 4,
+                "PlusMinus2": -2,
+                "Rounds": 14
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Breach",
+                "R1.0": 0.955,
+                "ACS": 170,
+                "K": 8,
+                "D": 9,
+                "A": 9,
+                "PlusMinus": -1,
+                "KAST": 0.571,
+                "ADR": 120.3,
+                "HS%": 0.222,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "twon",
+                "Agent": "Sova",
+                "R1.0": 0.712,
+                "ACS": 117,
+                "K": 7,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": -2,
+                "KAST": 0.643,
+                "ADR": 81.6,
+                "HS%": 0.294,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "Jaden",
+                "Agent": "Raze",
+                "R1.0": 1.672,
+                "ACS": 398,
+                "K": 19,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": 8,
+                "KAST": 0.857,
+                "ADR": 249.9,
+                "HS%": 0.123,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Astra",
+                "R1.0": 1.322,
+                "ACS": 298,
+                "K": 14,
+                "D": 11,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.643,
+                "ADR": 228.0,
+                "HS%": 0.26,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Cypher",
+                "R1.0": 0.889,
+                "ACS": 170,
+                "K": 7,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": -2,
+                "KAST": 0.643,
+                "ADR": 126.6,
+                "HS%": 0.222,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Omen",
+                "R1.0": 0.809,
+                "ACS": 122,
+                "K": 6,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": -2,
+                "KAST": 0.714,
+                "ADR": 82.4,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Sova",
+                "R1.0": 0.809,
+                "ACS": 188,
+                "K": 8,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.571,
+                "ADR": 119.1,
+                "HS%": 0.25,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "cooleo",
+                "Agent": "Sage",
+                "R1.0": 1.248,
+                "ACS": 339,
+                "K": 16,
+                "D": 12,
+                "A": 2,
+                "PlusMinus": 4,
+                "KAST": 0.5,
+                "ADR": 204.0,
+                "HS%": 0.436,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "twon",
+                "Agent": "Sova",
+                "R1.0": 0.638,
+                "ACS": 158,
+                "K": 6,
+                "D": 14,
+                "A": 4,
+                "PlusMinus": -8,
+                "KAST": 0.571,
+                "ADR": 119.3,
+                "HS%": 0.2,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 14
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Breach",
+                "R1.0": 0.635,
+                "ACS": 144,
+                "K": 7,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.571,
+                "ADR": 84.2,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "woup",
+                "Agent": "Harbor",
+                "R1.0": 0.451,
+                "ACS": 90,
+                "K": 4,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": -9,
+                "KAST": 0.5,
+                "ADR": 65.9,
+                "HS%": 0.267,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 14
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Neon",
+                "R1.0": 0.398,
+                "ACS": 97,
+                "K": 5,
+                "D": 14,
+                "A": 2,
+                "PlusMinus": -9,
+                "KAST": 0.571,
+                "ADR": 52.1,
+                "HS%": 0.444,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 14
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Bind",
+      "score1": 13,
+      "score2": 6,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "PRX",
+          "teamName": "Perfect RetaXe",
+          "players": [
+            {
+              "Player": "MrCrocMan",
+              "Agent": "Phoenix",
+              "R1.0": 1.708,
+              "ACS": 346,
+              "K": 27,
+              "D": 10,
+              "A": 2,
+              "PlusMinus": 17,
+              "KAST": 0.947,
+              "ADR": 216.9,
+              "HS%": 0.458,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Jaden",
+              "Agent": "Chamber",
+              "R1.0": 1.367,
+              "ACS": 272,
+              "K": 20,
+              "D": 9,
+              "A": 5,
+              "PlusMinus": 11,
+              "KAST": 0.842,
+              "ADR": 150.7,
+              "HS%": 0.091,
+              "FK": 4,
+              "FD": 0,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "Hankyjanky",
+              "Agent": "Skye",
+              "R1.0": 1.068,
+              "ACS": 165,
+              "K": 12,
+              "D": 8,
+              "A": 8,
+              "PlusMinus": 4,
+              "KAST": 0.842,
+              "ADR": 99.9,
+              "HS%": 0.095,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "Tawngay",
+              "Agent": "Raze",
+              "R1.0": 0.857,
+              "ACS": 169,
+              "K": 12,
+              "D": 12,
+              "A": 2,
+              "PlusMinus": 0,
+              "KAST": 0.579,
+              "ADR": 113.9,
+              "HS%": 0.256,
+              "FK": 2,
+              "FD": 5,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "ToastEmUp",
+              "Agent": "Brimstone",
+              "R1.0": 0.837,
+              "ACS": 164,
+              "K": 11,
+              "D": 15,
+              "A": 5,
+              "PlusMinus": -4,
+              "KAST": 0.579,
+              "ADR": 130.4,
+              "HS%": 0.353,
+              "FK": 1,
+              "FD": 5,
+              "PlusMinus2": -4
+            }
+          ]
+        },
+        {
+          "team": "DRX",
+          "teamName": "Doing Rails of X",
+          "players": [
+            {
+              "Player": "cooleo",
+              "Agent": "Yoru",
+              "R1.0": 1.207,
+              "ACS": 270,
+              "K": 19,
+              "D": 17,
+              "A": 3,
+              "PlusMinus": 2,
+              "KAST": 0.737,
+              "ADR": 194.2,
+              "HS%": 0.391,
+              "FK": 6,
+              "FD": 1,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "woup",
+              "Agent": "Brimstone",
+              "R1.0": 0.741,
+              "ACS": 177,
+              "K": 11,
+              "D": 17,
+              "A": 5,
+              "PlusMinus": -6,
+              "KAST": 0.579,
+              "ADR": 110.2,
+              "HS%": 0.29,
+              "FK": 3,
+              "FD": 2,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "rudra",
+              "Agent": "Raze",
+              "R1.0": 0.712,
+              "ACS": 146,
+              "K": 9,
+              "D": 15,
+              "A": 6,
+              "PlusMinus": -6,
+              "KAST": 0.526,
+              "ADR": 105.2,
+              "HS%": 0.205,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "twon",
+              "Agent": "Viper",
+              "R1.0": 0.58,
+              "ACS": 161,
+              "K": 10,
+              "D": 19,
+              "A": 2,
+              "PlusMinus": -9,
+              "KAST": 0.474,
+              "ADR": 103.2,
+              "HS%": 0.393,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "derpina",
+              "Agent": "Fade",
+              "R1.0": 0.467,
+              "ACS": 76,
+              "K": 5,
+              "D": 14,
+              "A": 2,
+              "PlusMinus": -9,
+              "KAST": 0.579,
+              "ADR": 57.1,
+              "HS%": 0.333,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Phoenix",
+                "R1.0": 1.604,
+                "ACS": 327,
+                "K": 15,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 8,
+                "KAST": 0.917,
+                "ADR": 220.8,
+                "HS%": 0.536,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Chamber",
+                "R1.0": 1.512,
+                "ACS": 313,
+                "K": 15,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 9,
+                "KAST": 0.833,
+                "ADR": 172.5,
+                "HS%": 0.115,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Skye",
+                "R1.0": 1.017,
+                "ACS": 155,
+                "K": 8,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.833,
+                "ADR": 88.0,
+                "HS%": 0.091,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Brimstone",
+                "R1.0": 0.897,
+                "ACS": 185,
+                "K": 8,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.583,
+                "ADR": 129.2,
+                "HS%": 0.429,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Raze",
+                "R1.0": 0.768,
+                "ACS": 146,
+                "K": 7,
+                "D": 7,
+                "A": 0,
+                "PlusMinus": 0,
+                "KAST": 0.5,
+                "ADR": 100.1,
+                "HS%": 0.4,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "cooleo",
+                "Agent": "Yoru",
+                "R1.0": 1.688,
+                "ACS": 384,
+                "K": 9,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": 3,
+                "KAST": 0.857,
+                "ADR": 290.9,
+                "HS%": 0.458,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 7
+              },
+              {
+                "Player": "woup",
+                "Agent": "Brimstone",
+                "R1.0": 0.615,
+                "ACS": 176,
+                "K": 4,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": -2,
+                "KAST": 0.286,
+                "ADR": 102.6,
+                "HS%": 0.143,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Fade",
+                "R1.0": 0.542,
+                "ACS": 67,
+                "K": 2,
+                "D": 4,
+                "A": 0,
+                "PlusMinus": -2,
+                "KAST": 0.571,
+                "ADR": 64.0,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "twon",
+                "Agent": "Viper",
+                "R1.0": 0.389,
+                "ACS": 111,
+                "K": 3,
+                "D": 7,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.429,
+                "ADR": 50.6,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Raze",
+                "R1.0": 0.346,
+                "ACS": 77,
+                "K": 2,
+                "D": 6,
+                "A": 0,
+                "PlusMinus": -4,
+                "KAST": 0.429,
+                "ADR": 53.0,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Phoenix",
+                "R1.0": 1.887,
+                "ACS": 379,
+                "K": 12,
+                "D": 3,
+                "A": 0,
+                "PlusMinus": 9,
+                "KAST": 1.0,
+                "ADR": 210.3,
+                "HS%": 0.35,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Skye",
+                "R1.0": 1.154,
+                "ACS": 183,
+                "K": 4,
+                "D": 3,
+                "A": 5,
+                "PlusMinus": 1,
+                "KAST": 0.857,
+                "ADR": 120.3,
+                "HS%": 0.1,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Chamber",
+                "R1.0": 1.117,
+                "ACS": 201,
+                "K": 5,
+                "D": 3,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.857,
+                "ADR": 113.4,
+                "HS%": 0.056,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 7
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Raze",
+                "R1.0": 1.009,
+                "ACS": 209,
+                "K": 5,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": 0,
+                "KAST": 0.714,
+                "ADR": 137.7,
+                "HS%": 0.167,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Brimstone",
+                "R1.0": 0.733,
+                "ACS": 129,
+                "K": 3,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.571,
+                "ADR": 132.4,
+                "HS%": 0.231,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              }
+            ]
+          },
+          {
+            "team": "DRX",
+            "teamName": "Doing Rails of X",
+            "players": [
+              {
+                "Player": "cooleo",
+                "Agent": "Yoru",
+                "R1.0": 0.926,
+                "ACS": 203,
+                "K": 10,
+                "D": 11,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 137.8,
+                "HS%": 0.318,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "rudra",
+                "Agent": "Raze",
+                "R1.0": 0.925,
+                "ACS": 186,
+                "K": 7,
+                "D": 9,
+                "A": 6,
+                "PlusMinus": -2,
+                "KAST": 0.583,
+                "ADR": 135.6,
+                "HS%": 0.194,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "woup",
+                "Agent": "Brimstone",
+                "R1.0": 0.814,
+                "ACS": 178,
+                "K": 7,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.75,
+                "ADR": 114.7,
+                "HS%": 0.412,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "twon",
+                "Agent": "Viper",
+                "R1.0": 0.691,
+                "ACS": 190,
+                "K": 7,
+                "D": 12,
+                "A": 1,
+                "PlusMinus": -5,
+                "KAST": 0.5,
+                "ADR": 133.8,
+                "HS%": 0.409,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "derpina",
+                "Agent": "Fade",
+                "R1.0": 0.424,
+                "ACS": 82,
+                "K": 3,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.583,
+                "ADR": 53.1,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=E9hQiXYg6yQ"
 }
