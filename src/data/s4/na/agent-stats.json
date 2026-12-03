@@ -1,39 +1,59 @@
 {
   "Abyss": {
-    "mapsPlayed": 1,
-    "recordedComps": 2,
-    "atkPct": 0.476,
-    "defPct": 0.524,
+    "mapsPlayed": 2,
+    "recordedComps": 4,
+    "atkPct": 0.568,
+    "defPct": 0.432,
     "agents": [
       {
-        "agent": "Astra",
-        "comps": 2,
-        "pickPct": 1.0
-      },
-      {
         "agent": "Sova",
-        "comps": 2,
+        "comps": 4,
         "pickPct": 1.0
       },
       {
         "agent": "Chamber",
-        "comps": 2,
+        "comps": 4,
         "pickPct": 1.0
+      },
+      {
+        "agent": "Astra",
+        "comps": 3,
+        "pickPct": 0.75
+      },
+      {
+        "agent": "Jett",
+        "comps": 2,
+        "pickPct": 0.5
       },
       {
         "agent": "Hush",
         "comps": 2,
-        "pickPct": 1.0
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Harbor",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Omen",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Waylay",
+        "comps": 1,
+        "pickPct": 0.25
       },
       {
         "agent": "Breach",
         "comps": 1,
-        "pickPct": 0.5
+        "pickPct": 0.25
       },
       {
         "agent": "Neon",
         "comps": 1,
-        "pickPct": 0.5
+        "pickPct": 0.25
       }
     ],
     "teams": {
@@ -45,7 +65,10 @@
           "Breach",
           "Chamber",
           "Hush",
-          "Sova"
+          "Jett",
+          "Omen",
+          "Sova",
+          "Waylay"
         ]
       },
       "SRG": {
@@ -56,6 +79,17 @@
           "Chamber",
           "Hush",
           "Neon",
+          "Sova"
+        ]
+      },
+      "WBG": {
+        "team": "WBG",
+        "teamName": "We Been Gaming",
+        "agents": [
+          "Astra",
+          "Chamber",
+          "Harbor",
+          "Jett",
           "Sova"
         ]
       }
@@ -342,85 +376,85 @@
     }
   },
   "Lotus": {
-    "mapsPlayed": 4,
-    "recordedComps": 8,
-    "atkPct": 0.429,
-    "defPct": 0.571,
+    "mapsPlayed": 5,
+    "recordedComps": 10,
+    "atkPct": 0.387,
+    "defPct": 0.613,
     "agents": [
       {
         "agent": "Fade",
-        "comps": 8,
+        "comps": 10,
         "pickPct": 1.0
       },
       {
         "agent": "Omen",
-        "comps": 7,
-        "pickPct": 0.875
-      },
-      {
-        "agent": "Vyse",
-        "comps": 4,
-        "pickPct": 0.5
+        "comps": 9,
+        "pickPct": 0.9
       },
       {
         "agent": "Neon",
-        "comps": 4,
+        "comps": 6,
+        "pickPct": 0.6
+      },
+      {
+        "agent": "Vyse",
+        "comps": 5,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Chamber",
+        "comps": 5,
         "pickPct": 0.5
       },
       {
         "agent": "Raze",
         "comps": 4,
-        "pickPct": 0.5
+        "pickPct": 0.4
       },
       {
-        "agent": "Chamber",
-        "comps": 3,
-        "pickPct": 0.375
+        "agent": "Viper",
+        "comps": 2,
+        "pickPct": 0.2
       },
       {
         "agent": "Hush",
         "comps": 2,
-        "pickPct": 0.25
+        "pickPct": 0.2
       },
       {
         "agent": "Breach",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Yoru",
         "comps": 1,
-        "pickPct": 0.125
-      },
-      {
-        "agent": "Viper",
-        "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Clove",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Astra",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Phoenix",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       },
       {
         "agent": "Jett",
         "comps": 1,
-        "pickPct": 0.125
+        "pickPct": 0.1
       }
     ],
     "teams": {
@@ -479,6 +513,17 @@
           "Vyse"
         ]
       },
+      "LOUD": {
+        "team": "LOUD",
+        "teamName": "Leading Ourselves Under Delusion",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Viper"
+        ]
+      },
       "NBR": {
         "team": "NBR",
         "teamName": "Namebrand Ramyeon",
@@ -505,8 +550,10 @@
         "team": "WBG",
         "teamName": "We Been Gaming",
         "agents": [
+          "Chamber",
           "Fade",
           "Hush",
+          "Neon",
           "Omen",
           "Raze",
           "Vyse"

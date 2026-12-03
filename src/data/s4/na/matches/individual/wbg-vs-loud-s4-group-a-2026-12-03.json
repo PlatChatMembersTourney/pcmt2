@@ -4,10 +4,1526 @@
   "team2": "LOUD",
   "team1Name": "We Been Gaming",
   "team2Name": "Leading Ourselves Under Delusion",
-  "score1": 0,
+  "score1": 2,
   "score2": 0,
-  "completed": false,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-03T02:00:00Z",
-  "stage": "Group A"
+  "stage": "Group A",
+  "veto": "LOUD bans Corrode, WBG bans Haven, LOUD picks Lotus, WBG picks Abyss, LOUD bans Summit, WBG bans Bind, Sunset remains",
+  "maps": [
+    {
+      "name": "Lotus",
+      "score1": 13,
+      "score2": 3
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 10
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "WBG",
+      "teamName": "We Been Gaming",
+      "players": [
+        {
+          "Player": "lucas",
+          "R1.0": 1.482,
+          "ACS": 319,
+          "K": 46,
+          "D": 26,
+          "A": 8,
+          "PlusMinus": 20,
+          "KAST": 0.744,
+          "ADR": 220.2,
+          "HS%": 0.355,
+          "FK": 5,
+          "FD": 3,
+          "PlusMinus2": 2
+        },
+        {
+          "Player": "pavel",
+          "R1.0": 1.114,
+          "ACS": 231,
+          "K": 31,
+          "D": 26,
+          "A": 8,
+          "PlusMinus": 5,
+          "KAST": 0.769,
+          "ADR": 154.1,
+          "HS%": 0.242,
+          "FK": 11,
+          "FD": 6,
+          "PlusMinus2": 5
+        },
+        {
+          "Player": "caleb",
+          "R1.0": 1.026,
+          "ACS": 221,
+          "K": 30,
+          "D": 32,
+          "A": 14,
+          "PlusMinus": -2,
+          "KAST": 0.743,
+          "ADR": 140.6,
+          "HS%": 0.203,
+          "FK": 6,
+          "FD": 3,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "igneous",
+          "R1.0": 0.954,
+          "ACS": 163,
+          "K": 21,
+          "D": 24,
+          "A": 19,
+          "PlusMinus": -3,
+          "KAST": 0.744,
+          "ADR": 114.7,
+          "HS%": 0.223,
+          "FK": 1,
+          "FD": 2,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "tery",
+          "R1.0": 0.915,
+          "ACS": 149,
+          "K": 24,
+          "D": 21,
+          "A": 11,
+          "PlusMinus": 3,
+          "KAST": 0.744,
+          "ADR": 87.8,
+          "HS%": 0.143,
+          "FK": 1,
+          "FD": 1,
+          "PlusMinus2": 0
+        }
+      ]
+    },
+    {
+      "team": "LOUD",
+      "teamName": "Leading Ourselves Under Delusion",
+      "players": [
+        {
+          "Player": "avi",
+          "R1.0": 1.194,
+          "ACS": 258,
+          "K": 36,
+          "D": 28,
+          "A": 9,
+          "PlusMinus": 8,
+          "KAST": 0.718,
+          "ADR": 170.9,
+          "HS%": 0.158,
+          "FK": 5,
+          "FD": 6,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "tenyaku",
+          "R1.0": 0.855,
+          "ACS": 192,
+          "K": 24,
+          "D": 31,
+          "A": 9,
+          "PlusMinus": -7,
+          "KAST": 0.641,
+          "ADR": 125.8,
+          "HS%": 0.262,
+          "FK": 6,
+          "FD": 8,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "Sizeable",
+          "R1.0": 0.828,
+          "ACS": 187,
+          "K": 23,
+          "D": 31,
+          "A": 9,
+          "PlusMinus": -8,
+          "KAST": 0.667,
+          "ADR": 117.3,
+          "HS%": 0.211,
+          "FK": 2,
+          "FD": 3,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "dino",
+          "R1.0": 0.799,
+          "ACS": 160,
+          "K": 23,
+          "D": 30,
+          "A": 16,
+          "PlusMinus": -7,
+          "KAST": 0.59,
+          "ADR": 94.4,
+          "HS%": 0.292,
+          "FK": 0,
+          "FD": 1,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "roro",
+          "R1.0": 0.706,
+          "ACS": 150,
+          "K": 20,
+          "D": 32,
+          "A": 12,
+          "PlusMinus": -12,
+          "KAST": 0.59,
+          "ADR": 92.7,
+          "HS%": 0.284,
+          "FK": 2,
+          "FD": 6,
+          "PlusMinus2": -4
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Lotus",
+      "score1": 13,
+      "score2": 3,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Round timer expired"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "WBG",
+          "teamName": "We Been Gaming",
+          "players": [
+            {
+              "Player": "pavel",
+              "Agent": "Chamber",
+              "R1.0": 1.64,
+              "ACS": 328,
+              "K": 20,
+              "D": 7,
+              "A": 3,
+              "PlusMinus": 13,
+              "KAST": 0.938,
+              "ADR": 205.5,
+              "HS%": 0.286,
+              "FK": 6,
+              "FD": 2,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "lucas",
+              "Agent": "Vyse",
+              "R1.0": 1.371,
+              "ACS": 285,
+              "K": 17,
+              "D": 11,
+              "A": 4,
+              "PlusMinus": 6,
+              "KAST": 0.75,
+              "ADR": 200.3,
+              "HS%": 0.359,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "caleb",
+              "Agent": "Neon",
+              "R1.0": 1.35,
+              "ACS": 281,
+              "K": 17,
+              "D": 11,
+              "A": 5,
+              "PlusMinus": 6,
+              "KAST": 0.875,
+              "ADR": 170.4,
+              "HS%": 0.214,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "tery",
+              "Agent": "Omen",
+              "R1.0": 1.153,
+              "ACS": 177,
+              "K": 12,
+              "D": 6,
+              "A": 8,
+              "PlusMinus": 6,
+              "KAST": 0.812,
+              "ADR": 96.6,
+              "HS%": 0.25,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "igneous",
+              "Agent": "Fade",
+              "R1.0": 0.891,
+              "ACS": 149,
+              "K": 8,
+              "D": 12,
+              "A": 11,
+              "PlusMinus": -4,
+              "KAST": 0.812,
+              "ADR": 94.7,
+              "HS%": 0.25,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            }
+          ]
+        },
+        {
+          "team": "LOUD",
+          "teamName": "Leading Ourselves Under Delusion",
+          "players": [
+            {
+              "Player": "avi",
+              "Agent": "Neon",
+              "R1.0": 1.011,
+              "ACS": 253,
+              "K": 13,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": -1,
+              "KAST": 0.625,
+              "ADR": 153.4,
+              "HS%": 0.094,
+              "FK": 3,
+              "FD": 3,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "dino",
+              "Agent": "Omen",
+              "R1.0": 0.784,
+              "ACS": 208,
+              "K": 12,
+              "D": 14,
+              "A": 3,
+              "PlusMinus": -2,
+              "KAST": 0.375,
+              "ADR": 118.9,
+              "HS%": 0.195,
+              "FK": 0,
+              "FD": 0,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Sizeable",
+              "Agent": "Viper",
+              "R1.0": 0.778,
+              "ACS": 184,
+              "K": 8,
+              "D": 15,
+              "A": 7,
+              "PlusMinus": -7,
+              "KAST": 0.688,
+              "ADR": 120.4,
+              "HS%": 0.167,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "roro",
+              "Agent": "Fade",
+              "R1.0": 0.6,
+              "ACS": 148,
+              "K": 9,
+              "D": 15,
+              "A": 5,
+              "PlusMinus": -6,
+              "KAST": 0.5,
+              "ADR": 70.3,
+              "HS%": 0.3,
+              "FK": 1,
+              "FD": 4,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "tenyaku",
+              "Agent": "Chamber",
+              "R1.0": 0.432,
+              "ACS": 109,
+              "K": 5,
+              "D": 16,
+              "A": 3,
+              "PlusMinus": -11,
+              "KAST": 0.5,
+              "ADR": 80.3,
+              "HS%": 0.103,
+              "FK": 0,
+              "FD": 4,
+              "PlusMinus2": -4
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "WBG",
+            "teamName": "We Been Gaming",
+            "players": [
+              {
+                "Player": "pavel",
+                "Agent": "Chamber",
+                "R1.0": 1.341,
+                "ACS": 266,
+                "K": 4,
+                "D": 3,
+                "A": 1,
+                "PlusMinus": 1,
+                "KAST": 1.0,
+                "ADR": 181.5,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "lucas",
+                "Agent": "Vyse",
+                "R1.0": 1.24,
+                "ACS": 270,
+                "K": 4,
+                "D": 4,
+                "A": 2,
+                "PlusMinus": 0,
+                "KAST": 0.75,
+                "ADR": 193.0,
+                "HS%": 0.154,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "igneous",
+                "Agent": "Fade",
+                "R1.0": 1.065,
+                "ACS": 176,
+                "K": 2,
+                "D": 3,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 1.0,
+                "ADR": 112.2,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 4
+              },
+              {
+                "Player": "caleb",
+                "Agent": "Neon",
+                "R1.0": 0.956,
+                "ACS": 128,
+                "K": 3,
+                "D": 3,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 1.0,
+                "ADR": 82.0,
+                "HS%": 0.4,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "tery",
+                "Agent": "Omen",
+                "R1.0": 0.819,
+                "ACS": 199,
+                "K": 3,
+                "D": 3,
+                "A": 0,
+                "PlusMinus": 0,
+                "KAST": 0.5,
+                "ADR": 113.0,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 4
+              }
+            ]
+          },
+          {
+            "team": "LOUD",
+            "teamName": "Leading Ourselves Under Delusion",
+            "players": [
+              {
+                "Player": "avi",
+                "Agent": "Neon",
+                "R1.0": 0.878,
+                "ACS": 242,
+                "K": 8,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 157.3,
+                "HS%": 0.077,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "roro",
+                "Agent": "Fade",
+                "R1.0": 0.709,
+                "ACS": 172,
+                "K": 8,
+                "D": 11,
+                "A": 3,
+                "PlusMinus": -3,
+                "KAST": 0.583,
+                "ADR": 82.9,
+                "HS%": 0.294,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "dino",
+                "Agent": "Omen",
+                "R1.0": 0.701,
+                "ACS": 200,
+                "K": 8,
+                "D": 11,
+                "A": 1,
+                "PlusMinus": -3,
+                "KAST": 0.333,
+                "ADR": 126.1,
+                "HS%": 0.194,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Sizeable",
+                "Agent": "Viper",
+                "R1.0": 0.587,
+                "ACS": 159,
+                "K": 5,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": -7,
+                "KAST": 0.583,
+                "ADR": 103.4,
+                "HS%": 0.071,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "tenyaku",
+                "Agent": "Chamber",
+                "R1.0": 0.298,
+                "ACS": 79,
+                "K": 2,
+                "D": 12,
+                "A": 2,
+                "PlusMinus": -10,
+                "KAST": 0.417,
+                "ADR": 70.8,
+                "HS%": 0.095,
+                "FK": 0,
+                "FD": 4,
+                "PlusMinus2": -4,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "WBG",
+            "teamName": "We Been Gaming",
+            "players": [
+              {
+                "Player": "pavel",
+                "Agent": "Chamber",
+                "R1.0": 1.74,
+                "ACS": 349,
+                "K": 16,
+                "D": 4,
+                "A": 2,
+                "PlusMinus": 12,
+                "KAST": 0.917,
+                "ADR": 213.5,
+                "HS%": 0.222,
+                "FK": 5,
+                "FD": 1,
+                "PlusMinus2": 4,
+                "Rounds": 12
+              },
+              {
+                "Player": "caleb",
+                "Agent": "Neon",
+                "R1.0": 1.481,
+                "ACS": 332,
+                "K": 14,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 6,
+                "KAST": 0.833,
+                "ADR": 199.9,
+                "HS%": 0.196,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "lucas",
+                "Agent": "Vyse",
+                "R1.0": 1.415,
+                "ACS": 291,
+                "K": 13,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 6,
+                "KAST": 0.75,
+                "ADR": 202.8,
+                "HS%": 0.462,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "tery",
+                "Agent": "Omen",
+                "R1.0": 1.264,
+                "ACS": 169,
+                "K": 9,
+                "D": 3,
+                "A": 8,
+                "PlusMinus": 6,
+                "KAST": 0.917,
+                "ADR": 91.1,
+                "HS%": 0.227,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "igneous",
+                "Agent": "Fade",
+                "R1.0": 0.833,
+                "ACS": 140,
+                "K": 6,
+                "D": 9,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 88.8,
+                "HS%": 0.217,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "LOUD",
+            "teamName": "Leading Ourselves Under Delusion",
+            "players": [
+              {
+                "Player": "avi",
+                "Agent": "Neon",
+                "R1.0": 1.409,
+                "ACS": 287,
+                "K": 5,
+                "D": 2,
+                "A": 1,
+                "PlusMinus": 3,
+                "KAST": 0.75,
+                "ADR": 141.5,
+                "HS%": 0.167,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "Sizeable",
+                "Agent": "Viper",
+                "R1.0": 1.35,
+                "ACS": 258,
+                "K": 3,
+                "D": 3,
+                "A": 4,
+                "PlusMinus": 0,
+                "KAST": 1.0,
+                "ADR": 171.5,
+                "HS%": 0.357,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "dino",
+                "Agent": "Omen",
+                "R1.0": 1.032,
+                "ACS": 234,
+                "K": 4,
+                "D": 3,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.5,
+                "ADR": 97.5,
+                "HS%": 0.2,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "tenyaku",
+                "Agent": "Chamber",
+                "R1.0": 0.836,
+                "ACS": 198,
+                "K": 3,
+                "D": 4,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 109.0,
+                "HS%": 0.125,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 4
+              },
+              {
+                "Player": "roro",
+                "Agent": "Fade",
+                "R1.0": 0.272,
+                "ACS": 76,
+                "K": 1,
+                "D": 4,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.25,
+                "ADR": 32.5,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 4
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Round timer expired"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "WBG",
+          "teamName": "We Been Gaming",
+          "players": [
+            {
+              "Player": "lucas",
+              "Agent": "Jett",
+              "R1.0": 1.559,
+              "ACS": 343,
+              "K": 29,
+              "D": 15,
+              "A": 4,
+              "PlusMinus": 14,
+              "KAST": 0.739,
+              "ADR": 234.1,
+              "HS%": 0.353,
+              "FK": 4,
+              "FD": 2,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "igneous",
+              "Agent": "Sova",
+              "R1.0": 0.997,
+              "ACS": 172,
+              "K": 13,
+              "D": 12,
+              "A": 8,
+              "PlusMinus": 1,
+              "KAST": 0.696,
+              "ADR": 128.6,
+              "HS%": 0.205,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "caleb",
+              "Agent": "Harbor",
+              "R1.0": 0.801,
+              "ACS": 180,
+              "K": 13,
+              "D": 21,
+              "A": 9,
+              "PlusMinus": -8,
+              "KAST": 0.652,
+              "ADR": 119.8,
+              "HS%": 0.196,
+              "FK": 3,
+              "FD": 2,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "tery",
+              "Agent": "Astra",
+              "R1.0": 0.749,
+              "ACS": 129,
+              "K": 12,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": -3,
+              "KAST": 0.696,
+              "ADR": 81.6,
+              "HS%": 0.068,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "pavel",
+              "Agent": "Chamber",
+              "R1.0": 0.748,
+              "ACS": 164,
+              "K": 11,
+              "D": 19,
+              "A": 5,
+              "PlusMinus": -8,
+              "KAST": 0.652,
+              "ADR": 118.4,
+              "HS%": 0.211,
+              "FK": 5,
+              "FD": 4,
+              "PlusMinus2": 1
+            }
+          ]
+        },
+        {
+          "team": "LOUD",
+          "teamName": "Leading Ourselves Under Delusion",
+          "players": [
+            {
+              "Player": "avi",
+              "Agent": "Jett",
+              "R1.0": 1.321,
+              "ACS": 262,
+              "K": 23,
+              "D": 14,
+              "A": 4,
+              "PlusMinus": 9,
+              "KAST": 0.783,
+              "ADR": 183.0,
+              "HS%": 0.203,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "tenyaku",
+              "Agent": "Waylay",
+              "R1.0": 1.149,
+              "ACS": 250,
+              "K": 19,
+              "D": 15,
+              "A": 6,
+              "PlusMinus": 4,
+              "KAST": 0.739,
+              "ADR": 157.4,
+              "HS%": 0.373,
+              "FK": 6,
+              "FD": 4,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "Sizeable",
+              "Agent": "Chamber",
+              "R1.0": 0.862,
+              "ACS": 189,
+              "K": 15,
+              "D": 16,
+              "A": 2,
+              "PlusMinus": -1,
+              "KAST": 0.652,
+              "ADR": 115.2,
+              "HS%": 0.242,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "dino",
+              "Agent": "Omen",
+              "R1.0": 0.809,
+              "ACS": 126,
+              "K": 11,
+              "D": 16,
+              "A": 13,
+              "PlusMinus": -5,
+              "KAST": 0.739,
+              "ADR": 77.3,
+              "HS%": 0.36,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "roro",
+              "Agent": "Sova",
+              "R1.0": 0.781,
+              "ACS": 152,
+              "K": 11,
+              "D": 17,
+              "A": 7,
+              "PlusMinus": -6,
+              "KAST": 0.652,
+              "ADR": 108.3,
+              "HS%": 0.273,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "WBG",
+            "teamName": "We Been Gaming",
+            "players": [
+              {
+                "Player": "lucas",
+                "Agent": "Jett",
+                "R1.0": 1.68,
+                "ACS": 361,
+                "K": 14,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 7,
+                "KAST": 0.909,
+                "ADR": 246.8,
+                "HS%": 0.361,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 11
+              },
+              {
+                "Player": "pavel",
+                "Agent": "Chamber",
+                "R1.0": 1.105,
+                "ACS": 244,
+                "K": 9,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 1,
+                "KAST": 0.818,
+                "ADR": 160.1,
+                "HS%": 0.368,
+                "FK": 5,
+                "FD": 1,
+                "PlusMinus2": 4,
+                "Rounds": 11
+              },
+              {
+                "Player": "tery",
+                "Agent": "Astra",
+                "R1.0": 1.049,
+                "ACS": 152,
+                "K": 8,
+                "D": 3,
+                "A": 1,
+                "PlusMinus": 5,
+                "KAST": 0.727,
+                "ADR": 90.1,
+                "HS%": 0.087,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "igneous",
+                "Agent": "Sova",
+                "R1.0": 0.961,
+                "ACS": 127,
+                "K": 5,
+                "D": 4,
+                "A": 5,
+                "PlusMinus": 1,
+                "KAST": 0.818,
+                "ADR": 85.9,
+                "HS%": 0.067,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "caleb",
+                "Agent": "Harbor",
+                "R1.0": 0.754,
+                "ACS": 157,
+                "K": 6,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.545,
+                "ADR": 104.7,
+                "HS%": 0.143,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              }
+            ]
+          },
+          {
+            "team": "LOUD",
+            "teamName": "Leading Ourselves Under Delusion",
+            "players": [
+              {
+                "Player": "tenyaku",
+                "Agent": "Waylay",
+                "R1.0": 1.63,
+                "ACS": 340,
+                "K": 15,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 9,
+                "KAST": 0.917,
+                "ADR": 209.2,
+                "HS%": 0.455,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "avi",
+                "Agent": "Jett",
+                "R1.0": 1.369,
+                "ACS": 248,
+                "K": 11,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 5,
+                "KAST": 0.833,
+                "ADR": 188.3,
+                "HS%": 0.212,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Sizeable",
+                "Agent": "Chamber",
+                "R1.0": 0.985,
+                "ACS": 210,
+                "K": 9,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 1,
+                "KAST": 0.75,
+                "ADR": 125.7,
+                "HS%": 0.368,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "dino",
+                "Agent": "Omen",
+                "R1.0": 0.959,
+                "ACS": 152,
+                "K": 7,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 103.4,
+                "HS%": 0.5,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "roro",
+                "Agent": "Sova",
+                "R1.0": 0.865,
+                "ACS": 148,
+                "K": 6,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.833,
+                "ADR": 106.9,
+                "HS%": 0.227,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "WBG",
+            "teamName": "We Been Gaming",
+            "players": [
+              {
+                "Player": "lucas",
+                "Agent": "Jett",
+                "R1.0": 1.448,
+                "ACS": 326,
+                "K": 15,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 7,
+                "KAST": 0.583,
+                "ADR": 222.4,
+                "HS%": 0.344,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "igneous",
+                "Agent": "Sova",
+                "R1.0": 1.066,
+                "ACS": 213,
+                "K": 8,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.583,
+                "ADR": 167.8,
+                "HS%": 0.276,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "caleb",
+                "Agent": "Harbor",
+                "R1.0": 0.881,
+                "ACS": 201,
+                "K": 7,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": -4,
+                "KAST": 0.75,
+                "ADR": 133.7,
+                "HS%": 0.233,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "tery",
+                "Agent": "Astra",
+                "R1.0": 0.511,
+                "ACS": 109,
+                "K": 4,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.667,
+                "ADR": 73.8,
+                "HS%": 0.048,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "pavel",
+                "Agent": "Chamber",
+                "R1.0": 0.422,
+                "ACS": 91,
+                "K": 2,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -9,
+                "KAST": 0.5,
+                "ADR": 80.2,
+                "HS%": 0.053,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "LOUD",
+            "teamName": "Leading Ourselves Under Delusion",
+            "players": [
+              {
+                "Player": "avi",
+                "Agent": "Jett",
+                "R1.0": 1.268,
+                "ACS": 278,
+                "K": 12,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 4,
+                "KAST": 0.727,
+                "ADR": 177.1,
+                "HS%": 0.192,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "Sizeable",
+                "Agent": "Chamber",
+                "R1.0": 0.729,
+                "ACS": 167,
+                "K": 6,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": -2,
+                "KAST": 0.545,
+                "ADR": 103.8,
+                "HS%": 0.071,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "roro",
+                "Agent": "Sova",
+                "R1.0": 0.689,
+                "ACS": 158,
+                "K": 5,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.455,
+                "ADR": 109.8,
+                "HS%": 0.364,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "dino",
+                "Agent": "Omen",
+                "R1.0": 0.645,
+                "ACS": 99,
+                "K": 4,
+                "D": 8,
+                "A": 7,
+                "PlusMinus": -4,
+                "KAST": 0.636,
+                "ADR": 48.7,
+                "HS%": 0.182,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "tenyaku",
+                "Agent": "Waylay",
+                "R1.0": 0.624,
+                "ACS": 152,
+                "K": 4,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.545,
+                "ADR": 100.9,
+                "HS%": 0.222,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=33R1OwKBC6g"
 }

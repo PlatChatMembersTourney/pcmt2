@@ -1418,21 +1418,21 @@
   "LOUD": {
     "team": "LOUD",
     "teamName": "Leading Ourselves Under Delusion",
-    "overallAtkPct": 0.444,
+    "overallAtkPct": 0.381,
     "overallDefPct": 0.333,
     "maps": [
       {
         "map": "Abyss",
         "pick": 1,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 21,
-        "roundsWon": 8,
-        "roundPct": 0.381,
-        "atkPct": 0.333,
-        "defPct": 0.417
+        "rounds": 44,
+        "roundsWon": 18,
+        "roundPct": 0.409,
+        "atkPct": 0.476,
+        "defPct": 0.348
       },
       {
         "map": "Ascent",
@@ -1476,7 +1476,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1527,16 +1527,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 16,
+        "roundsWon": 3,
+        "roundPct": 0.188,
+        "atkPct": 0.083,
+        "defPct": 0.5
       },
       {
         "map": "Pearl",
@@ -1567,7 +1567,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2480,21 +2480,21 @@
   "WBG": {
     "team": "WBG",
     "teamName": "We Been Gaming",
-    "overallAtkPct": 0.071,
-    "overallDefPct": 0.458,
+    "overallAtkPct": 0.379,
+    "overallDefPct": 0.562,
     "maps": [
       {
         "map": "Abyss",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 23,
+        "roundsWon": 13,
+        "roundPct": 0.565,
+        "atkPct": 0.727,
+        "defPct": 0.417
       },
       {
         "map": "Ascent",
@@ -2512,7 +2512,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2564,7 +2564,7 @@
       {
         "map": "Haven",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2591,14 +2591,14 @@
         "map": "Lotus",
         "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 0,
-        "winPct": 0.0,
-        "rounds": 17,
-        "roundsWon": 4,
-        "roundPct": 0.235,
-        "atkPct": 0.0,
-        "defPct": 0.333
+        "played": 2,
+        "won": 1,
+        "winPct": 0.5,
+        "rounds": 33,
+        "roundsWon": 17,
+        "roundPct": 0.515,
+        "atkPct": 0.222,
+        "defPct": 0.625
       },
       {
         "map": "Pearl",
