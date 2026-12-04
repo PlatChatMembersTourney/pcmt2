@@ -11,10 +11,11 @@ interface MatchHeaderProps {
 	match: Match;
 	event: Event;
 	teams: Record<string, TeamInfo>;
+	round?: string | null; // the bracket round, e.g. "Elimination" - shown after the stage
 }
 
 const MatchHeader: React.FC<MatchHeaderProps> = (props) => {
-	const { match, event, teams } = props;
+	const { match, event, teams, round } = props;
 	// In the visitor's timezone, and the countdown only once loaded - see useTimezone and useNow
 	const timezone = useTimezone();
 	const now = useNow();
@@ -53,7 +54,7 @@ const MatchHeader: React.FC<MatchHeaderProps> = (props) => {
 					<a href={`/events/${event.id}`} className="text-pb flex-1 text-xs leading-4.5 font-bold">
 						PCMT: {event.name}
 					</a>
-					<p className="flex-1 text-xs leading-4.5">{match.stage}</p>
+					<p className="flex-1 text-xs leading-4.5">{round ? `${match.stage}: ${round}` : match.stage}</p>
 				</div>
 				<div className="ml-auto flex flex-col text-right">
 					<p className="flex-1 text-xs leading-4.5">{dateText}</p>

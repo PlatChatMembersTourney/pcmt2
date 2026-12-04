@@ -69,3 +69,16 @@ export const playBracket = (layout: BracketLayout, matches: Match[]) => {
 		final: (layout.final ?? []).map(play),
 	};
 };
+
+// The bracket round a match was played in, from brackets.json's round names (e.g. "Elimination", "Upper Final") -
+// found with playBracket, so it always agrees with the bracket drawing. null if the match isn't in the bracket, or
+// that round has no name
+export const matchRound = (layout: BracketLayout, matches: Match[], matchId: string): string | null => {
+	const played = playBracket(layout, matches);
+	const inRound = (round: PlayedSlot[]) => round.some((slot) => slot?.match?.id === matchId);
+	const upper = played.upper.findIndex(inRound);
+	if (upper !== -1) return layout.names?.upper?.[upper] ?? null;
+	const lower = played.lower?.findIndex(inRound) ?? -1;
+	if (lower !== -1) return layout.names?.lower?.[lower] ?? null;
+	return inRound(played.final) ? (layout.names?.final ?? 'Grand Final') : null;
+};

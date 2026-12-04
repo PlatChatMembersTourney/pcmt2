@@ -7,16 +7,17 @@ interface MatchPageProps {
 	event: Event;
 	match: Match;
 	teams: Record<string, TeamInfo>;
+	round: string | null; // the bracket round, if the match is in a bracket
 }
 
 const MatchPage: React.FC<MatchPageProps> = (props: MatchPageProps) => {
-	const { event, match, teams } = props;
+	const { event, match, teams, round } = props;
 
 	return (
 		<div className="bg-shade-300 flex h-full flex-col font-[roboto]">
 			<div className="m-6 grid grid-cols-1 gap-6 xl:grid-cols-[auto_1fr]">
 				<div className="flex max-w-185 min-w-0 flex-col gap-4 md:w-185">
-					<MatchHeader event={event} match={match} teams={teams} />
+					<MatchHeader event={event} match={match} teams={teams} round={round} />
 					{match.streamLink && (
 						<div className="mt-2 flex flex-col gap-2">
 							<h2 className="section-label mb-1 ml-4 sm:ml-5">Stream</h2>

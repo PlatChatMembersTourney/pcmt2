@@ -2,7 +2,7 @@
 	"Group A": {
 		"names": {
 			"upper": ["Opening", "Winners'"],
-			"lower": ["Elimination", "Decider"],
+			"lower": ["Losers'", "Decider"],
 			"final": null
 		},
 		"upper": [
@@ -10,15 +10,15 @@
 			[{ "id": "Winners'", "teams": ["W:Opening #1", "W:Opening #2"], "placeholders": ["", ""] }]
 		],
 		"lower": [
-			[{ "id": "Elimination", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
-			[{ "teams": ["L:Winners'", "W:Elimination"], "placeholders": ["", ""] }]
+			[{ "id": "Losers'", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
+			[{ "teams": ["L:Winners'", "W:Losers'"], "placeholders": ["", ""] }]
 		],
 		"final": []
 	},
 	"Group B": {
 		"names": {
 			"upper": ["Opening", "Winners'"],
-			"lower": ["Elimination", "Decider"],
+			"lower": ["Losers'", "Decider"],
 			"final": null
 		},
 		"upper": [
@@ -26,15 +26,15 @@
 			[{ "id": "Winners'", "teams": ["W:Opening #1", "W:Opening #2"], "placeholders": ["", ""] }]
 		],
 		"lower": [
-			[{ "id": "Elimination", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
-			[{ "teams": ["L:Winners'", "W:Elimination"], "placeholders": ["", ""] }]
+			[{ "id": "Losers'", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
+			[{ "teams": ["L:Winners'", "W:Losers'"], "placeholders": ["", ""] }]
 		],
 		"final": []
 	},
 	"Group C": {
 		"names": {
 			"upper": ["Opening", "Winners'"],
-			"lower": ["Elimination", "Decider"],
+			"lower": ["Losers'", "Decider"],
 			"final": null
 		},
 		"upper": [
@@ -42,15 +42,15 @@
 			[{ "id": "Winners'", "teams": ["W:Opening #1", "W:Opening #2"], "placeholders": ["", ""] }]
 		],
 		"lower": [
-			[{ "id": "Elimination", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
-			[{ "teams": ["L:Winners'", "W:Elimination"], "placeholders": ["", ""] }]
+			[{ "id": "Losers'", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
+			[{ "teams": ["L:Winners'", "W:Losers'"], "placeholders": ["", ""] }]
 		],
 		"final": []
 	},
 	"Group D": {
 		"names": {
 			"upper": ["Opening", "Winners'"],
-			"lower": ["Elimination", "Decider"],
+			"lower": ["Losers'", "Decider"],
 			"final": null
 		},
 		"upper": [
@@ -58,8 +58,8 @@
 			[{ "id": "Winners'", "teams": ["W:Opening #1", "W:Opening #2"], "placeholders": ["", ""] }]
 		],
 		"lower": [
-			[{ "id": "Elimination", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
-			[{ "teams": ["L:Winners'", "W:Elimination"], "placeholders": ["", ""] }]
+			[{ "id": "Losers'", "teams": ["L:Opening #1", "L:Opening #2"], "placeholders": ["", ""] }],
+			[{ "teams": ["L:Winners'", "W:Losers'"], "placeholders": ["", ""] }]
 		],
 		"final": []
 	},

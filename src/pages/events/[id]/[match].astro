@@ -11,10 +11,13 @@ interface Props {
 	match: Match;
 	teams: Record<string, TeamInfo>;
 	stage: string;
+	round: string | null;
 }
 
 import { matches } from '../../../stores/matches.ts';
 import { teams as allTeams } from '../../../stores/teams.ts';
+import { brackets } from '../../../stores/brackets.ts';
+import { matchRound } from '../../../utils/bracket.ts';
 import MatchPage from '../../../components/matches/MatchPage';
 
 export const getStaticPaths = () => {
@@ -31,13 +34,21 @@ export const getStaticPaths = () => {
 					match,
 					teams: allTeams[id],
 					stage: match.stage,
+					// the bracket round, e.g. "Elimination" - worked out here so the page doesn't download every match
+					round: brackets[id][match.stage]
+						? matchRound(
+								brackets[id][match.stage],
+								matches.filter((m) => m.stage === match.stage),
+								match.id
+							)
+						: null,
 				},
 			};
 		});
 	});
 };
 
-const { event, matchName, match, teams, stage } = Astro.props;
+const { event, matchName, match, teams, stage, round } = Astro.props;
 ---
 
 <Layout
@@ -48,6 +59,6 @@ const { event, matchName, match, teams, stage } = Astro.props;
 	mainClass="mx-auto w-full max-w-315 root dark:bg-vlr-gray-800 min-w-0"
 >
 	<div class="h-full">
-		<MatchPage event={event} match={match} teams={teams} client:load />
+		<MatchPage event={event} match={match} teams={teams} round={round} client:load />
 	</div>
 </Layout>
