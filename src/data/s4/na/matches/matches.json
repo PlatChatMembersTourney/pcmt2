@@ -8318,7 +8318,7 @@
             "PlusMinus2": 6
           },
           {
-            "Player": "Night",
+            "Player": "night",
             "R1.0": 1.115,
             "ACS": 268,
             "K": 33,
@@ -8597,7 +8597,7 @@
                 "PlusMinus2": 4
               },
               {
-                "Player": "Night",
+                "Player": "night",
                 "Agent": "Neon",
                 "R1.0": 1.23,
                 "ACS": 307,
@@ -8761,7 +8761,7 @@
               "teamName": "EggheaD Gaming",
               "players": [
                 {
-                  "Player": "Night",
+                  "Player": "night",
                   "Agent": "Neon",
                   "R1.0": 1.391,
                   "ACS": 337,
@@ -8962,7 +8962,7 @@
                   "Rounds": 5
                 },
                 {
-                  "Player": "Night",
+                  "Player": "night",
                   "Agent": "Neon",
                   "R1.0": 0.843,
                   "ACS": 236,
@@ -9268,7 +9268,7 @@
                 "PlusMinus2": 2
               },
               {
-                "Player": "Night",
+                "Player": "night",
                 "Agent": "Neon",
                 "R1.0": 1.017,
                 "ACS": 234,
@@ -9466,7 +9466,7 @@
                   "Rounds": 8
                 },
                 {
-                  "Player": "Night",
+                  "Player": "night",
                   "Agent": "Neon",
                   "R1.0": 0.6,
                   "ACS": 179,
@@ -9650,7 +9650,7 @@
                   "Rounds": 12
                 },
                 {
-                  "Player": "Night",
+                  "Player": "night",
                   "Agent": "Neon",
                   "R1.0": 1.294,
                   "ACS": 271,
