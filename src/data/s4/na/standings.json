@@ -92,6 +92,19 @@
       "rndDiff": 13
     },
     {
+      "abbr": "GENG",
+      "name": "Generally Goofy",
+      "matchW": 1,
+      "matchL": 0,
+      "mapW": 2,
+      "mapL": 1,
+      "rndW": 33,
+      "rndL": 27,
+      "rank": 8,
+      "mapDiff": 1,
+      "rndDiff": 6
+    },
+    {
       "abbr": "WBG",
       "name": "We Been Gaming",
       "matchW": 1,
@@ -100,7 +113,7 @@
       "mapL": 2,
       "rndW": 38,
       "rndL": 39,
-      "rank": 8,
+      "rank": 9,
       "mapDiff": 0,
       "rndDiff": -1
     },
@@ -113,35 +126,22 @@
       "mapL": 3,
       "rndW": 63,
       "rndL": 66,
-      "rank": 9,
-      "mapDiff": 0,
-      "rndDiff": -3
-    },
-    {
-      "abbr": "GENG",
-      "name": "Generally Goofy",
-      "matchW": 0,
-      "matchL": 0,
-      "mapW": 0,
-      "mapL": 0,
-      "rndW": 0,
-      "rndL": 0,
       "rank": 10,
       "mapDiff": 0,
-      "rndDiff": 0
+      "rndDiff": -3
     },
     {
       "abbr": "XLG",
       "name": "Xtremely Lacking Gamesense",
       "matchW": 0,
-      "matchL": 0,
-      "mapW": 0,
-      "mapL": 0,
-      "rndW": 0,
-      "rndL": 0,
+      "matchL": 1,
+      "mapW": 1,
+      "mapL": 2,
+      "rndW": 27,
+      "rndL": 33,
       "rank": 11,
-      "mapDiff": 0,
-      "rndDiff": 0
+      "mapDiff": -1,
+      "rndDiff": -6
     },
     {
       "abbr": "BLG",
@@ -388,28 +388,28 @@
     {
       "abbr": "GENG",
       "name": "Generally Goofy",
-      "matchW": 0,
+      "matchW": 1,
       "matchL": 0,
-      "mapW": 0,
-      "mapL": 0,
-      "rndW": 0,
-      "rndL": 0,
+      "mapW": 2,
+      "mapL": 1,
+      "rndW": 33,
+      "rndL": 27,
       "rank": 2,
-      "mapDiff": 0,
-      "rndDiff": 0
+      "mapDiff": 1,
+      "rndDiff": 6
     },
     {
       "abbr": "XLG",
       "name": "Xtremely Lacking Gamesense",
       "matchW": 0,
-      "matchL": 0,
-      "mapW": 0,
-      "mapL": 0,
-      "rndW": 0,
-      "rndL": 0,
+      "matchL": 1,
+      "mapW": 1,
+      "mapL": 2,
+      "rndW": 27,
+      "rndL": 33,
       "rank": 3,
-      "mapDiff": 0,
-      "rndDiff": 0
+      "mapDiff": -1,
+      "rndDiff": -6
     },
     {
       "abbr": "BLG",

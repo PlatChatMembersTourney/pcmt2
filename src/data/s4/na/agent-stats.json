@@ -435,85 +435,85 @@
     }
   },
   "Lotus": {
-    "mapsPlayed": 5,
-    "recordedComps": 10,
-    "atkPct": 0.387,
-    "defPct": 0.613,
+    "mapsPlayed": 6,
+    "recordedComps": 12,
+    "atkPct": 0.434,
+    "defPct": 0.566,
     "agents": [
       {
         "agent": "Fade",
-        "comps": 10,
+        "comps": 12,
         "pickPct": 1.0
       },
       {
         "agent": "Omen",
-        "comps": 9,
-        "pickPct": 0.9
+        "comps": 11,
+        "pickPct": 0.917
       },
       {
         "agent": "Neon",
-        "comps": 6,
-        "pickPct": 0.6
-      },
-      {
-        "agent": "Vyse",
-        "comps": 5,
-        "pickPct": 0.5
+        "comps": 8,
+        "pickPct": 0.667
       },
       {
         "agent": "Chamber",
-        "comps": 5,
+        "comps": 6,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Vyse",
+        "comps": 6,
         "pickPct": 0.5
       },
       {
         "agent": "Raze",
-        "comps": 4,
-        "pickPct": 0.4
+        "comps": 5,
+        "pickPct": 0.417
+      },
+      {
+        "agent": "Yoru",
+        "comps": 2,
+        "pickPct": 0.167
       },
       {
         "agent": "Viper",
         "comps": 2,
-        "pickPct": 0.2
+        "pickPct": 0.167
       },
       {
         "agent": "Hush",
         "comps": 2,
-        "pickPct": 0.2
+        "pickPct": 0.167
       },
       {
         "agent": "Breach",
         "comps": 1,
-        "pickPct": 0.1
-      },
-      {
-        "agent": "Yoru",
-        "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Clove",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Astra",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Phoenix",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Jett",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       }
     ],
     "teams": {
@@ -572,6 +572,17 @@
           "Vyse"
         ]
       },
+      "GENG": {
+        "team": "GENG",
+        "teamName": "Generally Goofy",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Raze"
+        ]
+      },
       "LOUD": {
         "team": "LOUD",
         "teamName": "Leading Ourselves Under Delusion",
@@ -617,74 +628,100 @@
           "Raze",
           "Vyse"
         ]
+      },
+      "XLG": {
+        "team": "XLG",
+        "teamName": "Xtremely Lacking Gamesense",
+        "agents": [
+          "Fade",
+          "Neon",
+          "Omen",
+          "Vyse",
+          "Yoru"
+        ]
       }
     }
   },
   "Summit": {
-    "mapsPlayed": 2,
-    "recordedComps": 4,
-    "atkPct": 0.317,
-    "defPct": 0.683,
+    "mapsPlayed": 3,
+    "recordedComps": 6,
+    "atkPct": 0.328,
+    "defPct": 0.672,
     "agents": [
       {
         "agent": "Fade",
-        "comps": 3,
-        "pickPct": 0.75
-      },
-      {
-        "agent": "Hush",
-        "comps": 3,
-        "pickPct": 0.75
-      },
-      {
-        "agent": "Chamber",
-        "comps": 2,
-        "pickPct": 0.5
+        "comps": 5,
+        "pickPct": 0.833
       },
       {
         "agent": "Neon",
-        "comps": 2,
+        "comps": 4,
+        "pickPct": 0.667
+      },
+      {
+        "agent": "Chamber",
+        "comps": 3,
         "pickPct": 0.5
       },
       {
         "agent": "Omen",
-        "comps": 2,
+        "comps": 3,
         "pickPct": 0.5
+      },
+      {
+        "agent": "Hush",
+        "comps": 3,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Sage",
+        "comps": 2,
+        "pickPct": 0.333
       },
       {
         "agent": "Cypher",
         "comps": 2,
-        "pickPct": 0.5
+        "pickPct": 0.333
+      },
+      {
+        "agent": "Harbor",
+        "comps": 1,
+        "pickPct": 0.167
+      },
+      {
+        "agent": "Vyse",
+        "comps": 1,
+        "pickPct": 0.167
+      },
+      {
+        "agent": "Yoru",
+        "comps": 1,
+        "pickPct": 0.167
       },
       {
         "agent": "Miks",
         "comps": 1,
-        "pickPct": 0.25
-      },
-      {
-        "agent": "Sage",
-        "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       },
       {
         "agent": "Sova",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       },
       {
         "agent": "Jett",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       },
       {
         "agent": "Clove",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       },
       {
         "agent": "Astra",
         "comps": 1,
-        "pickPct": 0.25
+        "pickPct": 0.167
       }
     ],
     "teams": {
@@ -696,6 +733,17 @@
           "Fade",
           "Hush",
           "Miks",
+          "Sage"
+        ]
+      },
+      "GENG": {
+        "team": "GENG",
+        "teamName": "Generally Goofy",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Harbor",
+          "Neon",
           "Sage"
         ]
       },
@@ -731,94 +779,105 @@
           "Neon",
           "Omen"
         ]
+      },
+      "XLG": {
+        "team": "XLG",
+        "teamName": "Xtremely Lacking Gamesense",
+        "agents": [
+          "Fade",
+          "Neon",
+          "Omen",
+          "Vyse",
+          "Yoru"
+        ]
       }
     }
   },
   "Sunset": {
-    "mapsPlayed": 5,
-    "recordedComps": 10,
-    "atkPct": 0.531,
-    "defPct": 0.469,
+    "mapsPlayed": 6,
+    "recordedComps": 12,
+    "atkPct": 0.534,
+    "defPct": 0.466,
     "agents": [
       {
         "agent": "Omen",
-        "comps": 6,
-        "pickPct": 0.6
+        "comps": 8,
+        "pickPct": 0.667
       },
       {
-        "agent": "Cypher",
-        "comps": 5,
+        "agent": "Neon",
+        "comps": 6,
         "pickPct": 0.5
       },
       {
         "agent": "Sova",
-        "comps": 5,
+        "comps": 6,
         "pickPct": 0.5
       },
       {
         "agent": "Fade",
-        "comps": 5,
+        "comps": 6,
         "pickPct": 0.5
       },
       {
-        "agent": "Neon",
-        "comps": 4,
-        "pickPct": 0.4
+        "agent": "Sage",
+        "comps": 5,
+        "pickPct": 0.417
+      },
+      {
+        "agent": "Chamber",
+        "comps": 5,
+        "pickPct": 0.417
+      },
+      {
+        "agent": "Cypher",
+        "comps": 5,
+        "pickPct": 0.417
       },
       {
         "agent": "Hush",
         "comps": 4,
-        "pickPct": 0.4
+        "pickPct": 0.333
       },
       {
         "agent": "Raze",
         "comps": 3,
-        "pickPct": 0.3
+        "pickPct": 0.25
       },
       {
         "agent": "Breach",
         "comps": 3,
-        "pickPct": 0.3
-      },
-      {
-        "agent": "Sage",
-        "comps": 3,
-        "pickPct": 0.3
-      },
-      {
-        "agent": "Chamber",
-        "comps": 3,
-        "pickPct": 0.3
+        "pickPct": 0.25
       },
       {
         "agent": "Astra",
         "comps": 2,
-        "pickPct": 0.2
+        "pickPct": 0.167
       },
       {
         "agent": "Harbor",
         "comps": 2,
-        "pickPct": 0.2
+        "pickPct": 0.167
       },
       {
         "agent": "Clove",
         "comps": 2,
-        "pickPct": 0.2
+        "pickPct": 0.167
       },
       {
         "agent": "Phoenix",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Yoru",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       },
       {
         "agent": "Waylay",
         "comps": 1,
-        "pickPct": 0.1
+        "pickPct": 0.083
       }
     ],
     "teams": {
@@ -847,6 +906,17 @@
       "EDG": {
         "team": "EDG",
         "teamName": "EggheaD Gaming",
+        "agents": [
+          "Chamber",
+          "Neon",
+          "Omen",
+          "Sage",
+          "Sova"
+        ]
+      },
+      "GENG": {
+        "team": "GENG",
+        "teamName": "Generally Goofy",
         "agents": [
           "Chamber",
           "Neon",
@@ -910,6 +980,17 @@
           "Fade",
           "Hush",
           "Neon"
+        ]
+      },
+      "XLG": {
+        "team": "XLG",
+        "teamName": "Xtremely Lacking Gamesense",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Sage"
         ]
       }
     }
