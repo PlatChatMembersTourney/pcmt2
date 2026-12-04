@@ -1,6 +1,6 @@
 ---
 title: EDG falter against the might of DEI
-date: 2026-11-21
+date: 2026-12-4
 author: Asher
 summary: DEI conquers EDG's trophy cabinet, going 2-0 and moving to uppers.
 event: s4-na
