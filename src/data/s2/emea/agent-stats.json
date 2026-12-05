@@ -46,12 +46,12 @@
         "pickPct": 0.25
       },
       {
-        "agent": "Raze",
+        "agent": "Iso",
         "comps": 1,
         "pickPct": 0.125
       },
       {
-        "agent": "Iso",
+        "agent": "Raze",
         "comps": 1,
         "pickPct": 0.125
       },
@@ -403,22 +403,22 @@
         "pickPct": 0.2
       },
       {
-        "agent": "Veto",
-        "comps": 1,
-        "pickPct": 0.1
-      },
-      {
         "agent": "Tejo",
         "comps": 1,
         "pickPct": 0.1
       },
       {
-        "agent": "Astra",
+        "agent": "Veto",
         "comps": 1,
         "pickPct": 0.1
       },
       {
         "agent": "Yoru",
+        "comps": 1,
+        "pickPct": 0.1
+      },
+      {
+        "agent": "Astra",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -552,12 +552,12 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Astra",
+        "agent": "Neon",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Neon",
+        "agent": "Astra",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -567,22 +567,22 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Viper",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
         "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Jett",
+        "agent": "Brimstone",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Brimstone",
+        "agent": "Viper",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Jett",
         "comps": 1,
         "pickPct": 0.5
       }
@@ -1067,12 +1067,12 @@
         "pickPct": 0.312
       },
       {
-        "agent": "Astra",
+        "agent": "Yoru",
         "comps": 5,
         "pickPct": 0.312
       },
       {
-        "agent": "Yoru",
+        "agent": "Astra",
         "comps": 5,
         "pickPct": 0.312
       },
@@ -1317,12 +1317,12 @@
         "pickPct": 0.062
       },
       {
-        "agent": "Viper",
+        "agent": "Killjoy",
         "comps": 1,
         "pickPct": 0.062
       },
       {
-        "agent": "Killjoy",
+        "agent": "Viper",
         "comps": 1,
         "pickPct": 0.062
       }
