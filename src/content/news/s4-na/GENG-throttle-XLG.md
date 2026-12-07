@@ -6,7 +6,7 @@ summary: GENG pull off the upset of the tournament so far, defeating potential g
 event: s4-na
 matches:
     - geng-vs-xlg-s4-group-d-2026-12-03
-—
+---
 
 In this match, we get to see the last 2 teams square up in the 0-0 bracket, trying to fight for their spot to play in the 1-0 game against TANK. 
 
