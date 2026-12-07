@@ -25,9 +25,7 @@ For the introduction to both of these teams, we take our sights to [Sunset](http
 
 COMPS: \
 **[GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy):** [abstracq](https://pcmt.gg/players/abstracq)/Neon, [apple](https://pcmt.gg/players/apple)/Sova, depid/Chamber, [Krspy](https://pcmt.gg/players/krspy)/Sage, [timothy](https://pcmt.gg/players/timothy)/Omen \
-**[XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense):** [night](https://pcmt.gg/players/night)/Sage, [skye](https://pcmt.gg/players/skye)/Neon, [Ender](https://pcmt.gg/players/ender)/Chamber, [hyypernova](https://pcmt.gg/players/hyypernova)/Omen, [longclaw](https://pcmt.gg/players/longclaw)/Fade 
-
-The mental boom was there for [XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense), and despite bouncing back for one round, it was not enough, as [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) closed the map out 13-7 on the next take. This map was highlighted by [timothy](https://pcmt.gg/players/timothy) (22/13/6) and [apple](https://pcmt.gg/players/apple) (18/8/2), while [night](https://pcmt.gg/players/night) (18/15/8) led the way for [XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense).
+**[XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense):** [night](https://pcmt.gg/players/night)/Sage, [skye](https://pcmt.gg/players/skye)/Neon, [Ender](https://pcmt.gg/players/ender)/Chamber, [hyypernova](https://pcmt.gg/players/hyypernova)/Omen, [longclaw](https://pcmt.gg/players/longclaw)/Fade
 
 Despite the double duelist, [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) start their attack with a heavy contact up A. [hyypernova](https://pcmt.gg/players/hyypernova), being the sole A def[Ender](https://pcmt.gg/players/ender), could not hold their own as a [Krspy](https://pcmt.gg/players/krspy) 3k secures the pistol round. [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) easily shut down an eco mid push to get the bonus, and [XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense) secure the 3rd round off of a great anchor from [hyypernova](https://pcmt.gg/players/hyypernova) and [longclaw](https://pcmt.gg/players/longclaw).
 
@@ -95,8 +93,8 @@ Due to the very close round previously (as [Krspy](https://pcmt.gg/players/krspy
 [Summit](https://pcmt.gg/events/s4-na/geng-vs-xlg-s4-group-d-2026-12-03?map=Summit) was highlighted by an insane performance from [skye](https://pcmt.gg/players/skye) (26/13/5), despite the map loss. [derpid](https://pcmt.gg/players/derpid) (20/14/4) and [apple](https://pcmt.gg/players/apple) (19/14/3) were the two foes who pushed [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) over the line here. (shoutout 12/13/18 from [timothy](https://pcmt.gg/players/timothy)!)
 
 **NOTABLE PERFORMANCES:** \
-[XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense) [skye](https://pcmt.gg/players/skye): 55/44/16
-[GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) [derpid](https://pcmt.gg/players/derpid): 54/45/14
+[XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense) [skye](https://pcmt.gg/players/skye): 55/44/16 \
+[GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) [derpid](https://pcmt.gg/players/derpid): 54/45/14 \
 [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) [apple](https://pcmt.gg/players/apple): 49/39/15
 
 This means [GENG](https://pcmt.gg/events/s4-na/teams/generally-goofy) defeats [XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense) 2-1, moving into the upper bracket to play against [TANK](https://pcmt.gg/events/s4-na/teams/tankers) in Group D. [XLG](https://pcmt.gg/events/s4-na/teams/xtremely-lacking-gamesense) moves into the lower bracket to play [BLG](https://pcmt.gg/events/s4-na/teams/bartho-lomew-gaming), also in Group D.
