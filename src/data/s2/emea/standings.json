@@ -27,6 +27,19 @@
       "rndDiff": 13
     },
     {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 4,
+      "matchL": 4,
+      "mapW": 10,
+      "mapL": 9,
+      "rndW": 225,
+      "rndL": 188,
+      "rank": 3,
+      "mapDiff": 1,
+      "rndDiff": 37
+    },
+    {
       "abbr": "NATS",
       "name": "Never Available To Scrim",
       "matchW": 4,
@@ -35,7 +48,7 @@
       "mapL": 9,
       "rndW": 201,
       "rndL": 197,
-      "rank": 3,
+      "rank": 4,
       "mapDiff": 0,
       "rndDiff": 4
     },
@@ -48,35 +61,22 @@
       "mapL": 7,
       "rndW": 146,
       "rndL": 154,
-      "rank": 4,
+      "rank": 5,
       "mapDiff": 0,
       "rndDiff": -8
-    },
-    {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
-      "matchW": 3,
-      "matchL": 4,
-      "mapW": 8,
-      "mapL": 9,
-      "rndW": 199,
-      "rndL": 177,
-      "rank": 5,
-      "mapDiff": -1,
-      "rndDiff": 22
     },
     {
       "abbr": "SEAL",
       "name": "Stay Seally",
       "matchW": 3,
-      "matchL": 4,
+      "matchL": 5,
       "mapW": 9,
-      "mapL": 11,
-      "rndW": 199,
-      "rndL": 213,
+      "mapL": 13,
+      "rndW": 210,
+      "rndL": 239,
       "rank": 6,
-      "mapDiff": -2,
-      "rndDiff": -14
+      "mapDiff": -4,
+      "rndDiff": -29
     },
     {
       "abbr": "NOOT",
@@ -267,6 +267,19 @@
   ],
   "Playoffs": [
     {
+      "abbr": "HOT",
+      "name": "Honestly Outrageous Temperatures",
+      "matchW": 4,
+      "matchL": 0,
+      "mapW": 8,
+      "mapL": 1,
+      "rndW": 116,
+      "rndL": 65,
+      "rank": 1,
+      "mapDiff": 7,
+      "rndDiff": 51
+    },
+    {
       "abbr": "XTC",
       "name": "Xually Terribly Cursed",
       "matchW": 3,
@@ -275,35 +288,22 @@
       "mapL": 0,
       "rndW": 83,
       "rndL": 43,
-      "rank": 1,
+      "rank": 2,
       "mapDiff": 6,
       "rndDiff": 40
-    },
-    {
-      "abbr": "HOT",
-      "name": "Honestly Outrageous Temperatures",
-      "matchW": 3,
-      "matchL": 0,
-      "mapW": 6,
-      "mapL": 1,
-      "rndW": 90,
-      "rndL": 54,
-      "rank": 2,
-      "mapDiff": 5,
-      "rndDiff": 36
     },
     {
       "abbr": "SEAL",
       "name": "Stay Seally",
       "matchW": 3,
-      "matchL": 0,
+      "matchL": 1,
       "mapW": 6,
-      "mapL": 3,
-      "rndW": 110,
-      "rndL": 85,
+      "mapL": 5,
+      "rndW": 121,
+      "rndL": 111,
       "rank": 3,
-      "mapDiff": 3,
-      "rndDiff": 25
+      "mapDiff": 1,
+      "rndDiff": 10
     },
     {
       "abbr": "NIP",

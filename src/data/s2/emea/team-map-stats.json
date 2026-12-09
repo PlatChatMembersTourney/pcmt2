@@ -356,8 +356,8 @@
   "HOT": {
     "team": "HOT",
     "teamName": "Honestly Outrageous Temperatures",
-    "overallAtkPct": 0.529,
-    "overallDefPct": 0.529,
+    "overallAtkPct": 0.546,
+    "overallDefPct": 0.544,
     "maps": [
       {
         "map": "Abyss",
@@ -376,14 +376,14 @@
         "map": "Ascent",
         "pick": 0,
         "ban": 3,
-        "played": 4,
-        "won": 2,
-        "winPct": 0.5,
-        "rounds": 84,
-        "roundsWon": 48,
-        "roundPct": 0.571,
-        "atkPct": 0.528,
-        "defPct": 0.604
+        "played": 5,
+        "won": 3,
+        "winPct": 0.6,
+        "rounds": 104,
+        "roundsWon": 61,
+        "roundPct": 0.587,
+        "atkPct": 0.523,
+        "defPct": 0.633
       },
       {
         "map": "Bind",
@@ -439,16 +439,16 @@
       },
       {
         "map": "Haven",
-        "pick": 4,
+        "pick": 5,
         "ban": 0,
-        "played": 4,
-        "won": 3,
-        "winPct": 0.75,
-        "rounds": 91,
-        "roundsWon": 50,
-        "roundPct": 0.549,
-        "atkPct": 0.529,
-        "defPct": 0.575
+        "played": 5,
+        "won": 4,
+        "winPct": 0.8,
+        "rounds": 108,
+        "roundsWon": 63,
+        "roundPct": 0.583,
+        "atkPct": 0.587,
+        "defPct": 0.578
       },
       {
         "map": "Icebox",
@@ -466,7 +466,7 @@
       {
         "map": "Lotus",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 3,
         "won": 0,
         "winPct": 0.0,
@@ -518,7 +518,7 @@
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 5,
+        "ban": 6,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1241,13 +1241,13 @@
   "SEAL": {
     "team": "SEAL",
     "teamName": "Stay Seally",
-    "overallAtkPct": 0.472,
-    "overallDefPct": 0.497,
+    "overallAtkPct": 0.459,
+    "overallDefPct": 0.478,
     "maps": [
       {
         "map": "Abyss",
         "pick": 1,
-        "ban": 0,
+        "ban": 1,
         "played": 2,
         "won": 1,
         "winPct": 0.5,
@@ -1259,16 +1259,16 @@
       },
       {
         "map": "Ascent",
-        "pick": 2,
+        "pick": 3,
         "ban": 3,
-        "played": 4,
+        "played": 5,
         "won": 3,
-        "winPct": 0.75,
-        "rounds": 85,
-        "roundsWon": 51,
-        "roundPct": 0.6,
-        "atkPct": 0.628,
-        "defPct": 0.571
+        "winPct": 0.6,
+        "rounds": 105,
+        "roundsWon": 58,
+        "roundPct": 0.552,
+        "atkPct": 0.545,
+        "defPct": 0.56
       },
       {
         "map": "Bind",
@@ -1326,14 +1326,14 @@
         "map": "Haven",
         "pick": 0,
         "ban": 1,
-        "played": 3,
+        "played": 4,
         "won": 1,
-        "winPct": 0.333,
-        "rounds": 78,
-        "roundsWon": 37,
-        "roundPct": 0.474,
-        "atkPct": 0.429,
-        "defPct": 0.528
+        "winPct": 0.25,
+        "rounds": 95,
+        "roundsWon": 41,
+        "roundPct": 0.432,
+        "atkPct": 0.426,
+        "defPct": 0.438
       },
       {
         "map": "Icebox",
@@ -1390,7 +1390,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 3,
+        "ban": 4,
         "played": 0,
         "won": 0,
         "winPct": 0,
