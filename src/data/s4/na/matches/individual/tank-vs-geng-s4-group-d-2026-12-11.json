@@ -4,10 +4,1561 @@
   "team2": "GENG",
   "team1Name": "TANKERS",
   "team2Name": "Generally Goofy",
-  "score1": 0,
+  "score1": 2,
   "score2": 0,
-  "completed": false,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-11T02:00:00Z",
-  "stage": "Group D"
+  "stage": "Group D",
+  "veto": "TANK bans Sunset, GENG bans Haven, TANK picks Lotus, GENG picks Summit, TANK bans Abyss, GENG bans Bind, Corrode remains",
+  "maps": [
+    {
+      "name": "Summit",
+      "score1": 13,
+      "score2": 8
+    },
+    {
+      "name": "Lotus",
+      "score1": 13,
+      "score2": 11
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "TANK",
+      "teamName": "TANKERS",
+      "players": [
+        {
+          "Player": "Ahsum",
+          "R1.0": 1.372,
+          "ACS": 275,
+          "K": 47,
+          "D": 27,
+          "A": 16,
+          "PlusMinus": 20,
+          "KAST": 0.8,
+          "ADR": 173.3,
+          "HS%": 0.272,
+          "FK": 1,
+          "FD": 3,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "angus",
+          "R1.0": 1.182,
+          "ACS": 256,
+          "K": 38,
+          "D": 32,
+          "A": 12,
+          "PlusMinus": 6,
+          "KAST": 0.778,
+          "ADR": 171.3,
+          "HS%": 0.208,
+          "FK": 8,
+          "FD": 6,
+          "PlusMinus2": 2
+        },
+        {
+          "Player": "kaydeg",
+          "R1.0": 1.146,
+          "ACS": 245,
+          "K": 40,
+          "D": 32,
+          "A": 12,
+          "PlusMinus": 8,
+          "KAST": 0.756,
+          "ADR": 150.0,
+          "HS%": 0.279,
+          "FK": 11,
+          "FD": 5,
+          "PlusMinus2": 6
+        },
+        {
+          "Player": "linus",
+          "R1.0": 0.915,
+          "ACS": 145,
+          "K": 22,
+          "D": 29,
+          "A": 25,
+          "PlusMinus": -7,
+          "KAST": 0.8,
+          "ADR": 101.8,
+          "HS%": 0.222,
+          "FK": 2,
+          "FD": 4,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "androobee",
+          "R1.0": 0.9,
+          "ACS": 183,
+          "K": 30,
+          "D": 38,
+          "A": 21,
+          "PlusMinus": -8,
+          "KAST": 0.711,
+          "ADR": 110.9,
+          "HS%": 0.232,
+          "FK": 2,
+          "FD": 3,
+          "PlusMinus2": -1
+        }
+      ]
+    },
+    {
+      "team": "GENG",
+      "teamName": "Generally Goofy",
+      "players": [
+        {
+          "Player": "derpid",
+          "R1.0": 1.366,
+          "ACS": 312,
+          "K": 49,
+          "D": 32,
+          "A": 9,
+          "PlusMinus": 17,
+          "KAST": 0.778,
+          "ADR": 197.7,
+          "HS%": 0.218,
+          "FK": 9,
+          "FD": 6,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "abstracq",
+          "R1.0": 1.123,
+          "ACS": 238,
+          "K": 36,
+          "D": 34,
+          "A": 17,
+          "PlusMinus": 2,
+          "KAST": 0.756,
+          "ADR": 158.0,
+          "HS%": 0.153,
+          "FK": 4,
+          "FD": 5,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "masao",
+          "R1.0": 1.024,
+          "ACS": 215,
+          "K": 34,
+          "D": 35,
+          "A": 13,
+          "PlusMinus": -1,
+          "KAST": 0.711,
+          "ADR": 145.5,
+          "HS%": 0.262,
+          "FK": 3,
+          "FD": 4,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "Krspy",
+          "R1.0": 0.655,
+          "ACS": 139,
+          "K": 22,
+          "D": 38,
+          "A": 10,
+          "PlusMinus": -16,
+          "KAST": 0.6,
+          "ADR": 88.1,
+          "HS%": 0.229,
+          "FK": 3,
+          "FD": 7,
+          "PlusMinus2": -4
+        },
+        {
+          "Player": "timothy",
+          "R1.0": 0.621,
+          "ACS": 118,
+          "K": 17,
+          "D": 38,
+          "A": 19,
+          "PlusMinus": -21,
+          "KAST": 0.645,
+          "ADR": 75.0,
+          "HS%": 0.09,
+          "FK": 2,
+          "FD": 2,
+          "PlusMinus2": 0
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Summit",
+      "score1": 13,
+      "score2": 8,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "TANK",
+          "teamName": "TANKERS",
+          "players": [
+            {
+              "Player": "Ahsum",
+              "Agent": "Chamber",
+              "R1.0": 1.424,
+              "ACS": 304,
+              "K": 26,
+              "D": 12,
+              "A": 1,
+              "PlusMinus": 14,
+              "KAST": 0.81,
+              "ADR": 173.7,
+              "HS%": 0.326,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "kaydeg",
+              "Agent": "Harbor",
+              "R1.0": 1.314,
+              "ACS": 258,
+              "K": 20,
+              "D": 13,
+              "A": 7,
+              "PlusMinus": 7,
+              "KAST": 0.857,
+              "ADR": 168.6,
+              "HS%": 0.319,
+              "FK": 4,
+              "FD": 2,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "linus",
+              "Agent": "KAY/O",
+              "R1.0": 1.078,
+              "ACS": 170,
+              "K": 12,
+              "D": 12,
+              "A": 16,
+              "PlusMinus": 0,
+              "KAST": 0.81,
+              "ADR": 116.1,
+              "HS%": 0.17,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "angus",
+              "Agent": "Neon",
+              "R1.0": 1.058,
+              "ACS": 228,
+              "K": 15,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": -1,
+              "KAST": 0.81,
+              "ADR": 153.3,
+              "HS%": 0.149,
+              "FK": 3,
+              "FD": 3,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "androobee",
+              "Agent": "Fade",
+              "R1.0": 0.968,
+              "ACS": 197,
+              "K": 15,
+              "D": 18,
+              "A": 9,
+              "PlusMinus": -3,
+              "KAST": 0.762,
+              "ADR": 127.1,
+              "HS%": 0.298,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            }
+          ]
+        },
+        {
+          "team": "GENG",
+          "teamName": "Generally Goofy",
+          "players": [
+            {
+              "Player": "derpid",
+              "Agent": "Chamber",
+              "R1.0": 1.481,
+              "ACS": 354,
+              "K": 26,
+              "D": 16,
+              "A": 4,
+              "PlusMinus": 10,
+              "KAST": 0.81,
+              "ADR": 216.3,
+              "HS%": 0.222,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "abstracq",
+              "Agent": "Neon",
+              "R1.0": 1.091,
+              "ACS": 232,
+              "K": 17,
+              "D": 17,
+              "A": 9,
+              "PlusMinus": 0,
+              "KAST": 0.762,
+              "ADR": 147.1,
+              "HS%": 0.145,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "masao",
+              "Agent": "Fade",
+              "R1.0": 0.771,
+              "ACS": 181,
+              "K": 13,
+              "D": 19,
+              "A": 3,
+              "PlusMinus": -6,
+              "KAST": 0.571,
+              "ADR": 127.2,
+              "HS%": 0.208,
+              "FK": 3,
+              "FD": 2,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Krspy",
+              "Agent": "Sage",
+              "R1.0": 0.612,
+              "ACS": 137,
+              "K": 10,
+              "D": 17,
+              "A": 4,
+              "PlusMinus": -7,
+              "KAST": 0.476,
+              "ADR": 85.9,
+              "HS%": 0.32,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "timothy",
+              "Agent": "Harbor",
+              "R1.0": 0.465,
+              "ACS": 78,
+              "K": 5,
+              "D": 19,
+              "A": 11,
+              "PlusMinus": -14,
+              "KAST": 0.619,
+              "ADR": 47.7,
+              "HS%": 0.08,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "TANK",
+            "teamName": "TANKERS",
+            "players": [
+              {
+                "Player": "Ahsum",
+                "Agent": "Chamber",
+                "R1.0": 1.99,
+                "ACS": 421,
+                "K": 16,
+                "D": 4,
+                "A": 0,
+                "PlusMinus": 12,
+                "KAST": 1.0,
+                "ADR": 240.1,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "kaydeg",
+                "Agent": "Harbor",
+                "R1.0": 1.559,
+                "ACS": 309,
+                "K": 10,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": 5,
+                "KAST": 0.889,
+                "ADR": 216.9,
+                "HS%": 0.308,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 9
+              },
+              {
+                "Player": "linus",
+                "Agent": "KAY/O",
+                "R1.0": 1.185,
+                "ACS": 154,
+                "K": 4,
+                "D": 4,
+                "A": 11,
+                "PlusMinus": 0,
+                "KAST": 0.778,
+                "ADR": 126.7,
+                "HS%": 0.263,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 9
+              },
+              {
+                "Player": "angus",
+                "Agent": "Neon",
+                "R1.0": 1.174,
+                "ACS": 233,
+                "K": 7,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.889,
+                "ADR": 146.0,
+                "HS%": 0.143,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "androobee",
+                "Agent": "Fade",
+                "R1.0": 0.829,
+                "ACS": 137,
+                "K": 5,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": -1,
+                "KAST": 0.778,
+                "ADR": 89.9,
+                "HS%": 0.222,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              }
+            ]
+          },
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 1.981,
+                "ACS": 478,
+                "K": 21,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 13,
+                "KAST": 0.917,
+                "ADR": 276.6,
+                "HS%": 0.204,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "abstracq",
+                "Agent": "Neon",
+                "R1.0": 1.16,
+                "ACS": 232,
+                "K": 10,
+                "D": 8,
+                "A": 7,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 132.0,
+                "HS%": 0.146,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Sage",
+                "R1.0": 0.759,
+                "ACS": 168,
+                "K": 7,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.5,
+                "ADR": 110.1,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "masao",
+                "Agent": "Fade",
+                "R1.0": 0.738,
+                "ACS": 172,
+                "K": 7,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 120.2,
+                "HS%": 0.25,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Harbor",
+                "R1.0": 0.44,
+                "ACS": 46,
+                "K": 2,
+                "D": 10,
+                "A": 7,
+                "PlusMinus": -8,
+                "KAST": 0.667,
+                "ADR": 29.4,
+                "HS%": 0.125,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "TANK",
+            "teamName": "TANKERS",
+            "players": [
+              {
+                "Player": "kaydeg",
+                "Agent": "Harbor",
+                "R1.0": 1.13,
+                "ACS": 220,
+                "K": 10,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 132.4,
+                "HS%": 0.333,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "androobee",
+                "Agent": "Fade",
+                "R1.0": 1.073,
+                "ACS": 243,
+                "K": 10,
+                "D": 12,
+                "A": 7,
+                "PlusMinus": -2,
+                "KAST": 0.75,
+                "ADR": 155.1,
+                "HS%": 0.345,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ahsum",
+                "Agent": "Chamber",
+                "R1.0": 1.0,
+                "ACS": 216,
+                "K": 10,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.667,
+                "ADR": 123.8,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "linus",
+                "Agent": "KAY/O",
+                "R1.0": 0.997,
+                "ACS": 182,
+                "K": 8,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": 0,
+                "KAST": 0.833,
+                "ADR": 108.2,
+                "HS%": 0.107,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "angus",
+                "Agent": "Neon",
+                "R1.0": 0.97,
+                "ACS": 224,
+                "K": 8,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 158.8,
+                "HS%": 0.152,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "abstracq",
+                "Agent": "Neon",
+                "R1.0": 1.0,
+                "ACS": 232,
+                "K": 7,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.778,
+                "ADR": 167.3,
+                "HS%": 0.143,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              },
+              {
+                "Player": "masao",
+                "Agent": "Fade",
+                "R1.0": 0.815,
+                "ACS": 194,
+                "K": 6,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": -2,
+                "KAST": 0.556,
+                "ADR": 136.4,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 9
+              },
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 0.813,
+                "ACS": 188,
+                "K": 5,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 135.9,
+                "HS%": 0.286,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 9
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Harbor",
+                "R1.0": 0.499,
+                "ACS": 119,
+                "K": 3,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -6,
+                "KAST": 0.556,
+                "ADR": 72.0,
+                "HS%": 0.059,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Sage",
+                "R1.0": 0.416,
+                "ACS": 96,
+                "K": 3,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": -5,
+                "KAST": 0.444,
+                "ADR": 53.6,
+                "HS%": 0.286,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 9
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lotus",
+      "score1": 13,
+      "score2": 11,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 21,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 24,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "TANK",
+          "teamName": "TANKERS",
+          "players": [
+            {
+              "Player": "Ahsum",
+              "Agent": "Vyse",
+              "R1.0": 1.326,
+              "ACS": 249,
+              "K": 21,
+              "D": 15,
+              "A": 15,
+              "PlusMinus": 6,
+              "KAST": 0.792,
+              "ADR": 173.0,
+              "HS%": 0.225,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "angus",
+              "Agent": "Neon",
+              "R1.0": 1.29,
+              "ACS": 280,
+              "K": 23,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": 7,
+              "KAST": 0.75,
+              "ADR": 187.0,
+              "HS%": 0.259,
+              "FK": 5,
+              "FD": 3,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "kaydeg",
+              "Agent": "Viper",
+              "R1.0": 0.999,
+              "ACS": 234,
+              "K": 20,
+              "D": 19,
+              "A": 5,
+              "PlusMinus": 1,
+              "KAST": 0.667,
+              "ADR": 133.8,
+              "HS%": 0.244,
+              "FK": 7,
+              "FD": 3,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "androobee",
+              "Agent": "Fade",
+              "R1.0": 0.841,
+              "ACS": 171,
+              "K": 15,
+              "D": 20,
+              "A": 12,
+              "PlusMinus": -5,
+              "KAST": 0.667,
+              "ADR": 96.8,
+              "HS%": 0.174,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "linus",
+              "Agent": "Omen",
+              "R1.0": 0.772,
+              "ACS": 123,
+              "K": 10,
+              "D": 17,
+              "A": 9,
+              "PlusMinus": -7,
+              "KAST": 0.792,
+              "ADR": 89.2,
+              "HS%": 0.268,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            }
+          ]
+        },
+        {
+          "team": "GENG",
+          "teamName": "Generally Goofy",
+          "players": [
+            {
+              "Player": "derpid",
+              "Agent": "Chamber",
+              "R1.0": 1.267,
+              "ACS": 276,
+              "K": 23,
+              "D": 16,
+              "A": 5,
+              "PlusMinus": 7,
+              "KAST": 0.75,
+              "ADR": 181.4,
+              "HS%": 0.214,
+              "FK": 6,
+              "FD": 2,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "masao",
+              "Agent": "Fade",
+              "R1.0": 1.245,
+              "ACS": 245,
+              "K": 21,
+              "D": 16,
+              "A": 10,
+              "PlusMinus": 5,
+              "KAST": 0.833,
+              "ADR": 161.6,
+              "HS%": 0.309,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "abstracq",
+              "Agent": "Raze",
+              "R1.0": 1.151,
+              "ACS": 243,
+              "K": 19,
+              "D": 17,
+              "A": 8,
+              "PlusMinus": 2,
+              "KAST": 0.75,
+              "ADR": 167.5,
+              "HS%": 0.16,
+              "FK": 2,
+              "FD": 4,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "timothy",
+              "Agent": "Viper",
+              "R1.0": 0.757,
+              "ACS": 153,
+              "K": 12,
+              "D": 19,
+              "A": 8,
+              "PlusMinus": -7,
+              "KAST": 0.667,
+              "ADR": 98.9,
+              "HS%": 0.098,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "Krspy",
+              "Agent": "Omen",
+              "R1.0": 0.693,
+              "ACS": 141,
+              "K": 12,
+              "D": 21,
+              "A": 6,
+              "PlusMinus": -9,
+              "KAST": 0.708,
+              "ADR": 90.0,
+              "HS%": 0.15,
+              "FK": 1,
+              "FD": 4,
+              "PlusMinus2": -3
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "TANK",
+            "teamName": "TANKERS",
+            "players": [
+              {
+                "Player": "Ahsum",
+                "Agent": "Vyse",
+                "R1.0": 1.59,
+                "ACS": 329,
+                "K": 14,
+                "D": 6,
+                "A": 4,
+                "PlusMinus": 8,
+                "KAST": 0.917,
+                "ADR": 203.8,
+                "HS%": 0.214,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "angus",
+                "Agent": "Neon",
+                "R1.0": 1.365,
+                "ACS": 314,
+                "K": 13,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 193.8,
+                "HS%": 0.255,
+                "FK": 4,
+                "FD": 2,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 0.863,
+                "ACS": 140,
+                "K": 5,
+                "D": 8,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 104.6,
+                "HS%": 0.348,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "androobee",
+                "Agent": "Fade",
+                "R1.0": 0.687,
+                "ACS": 115,
+                "K": 5,
+                "D": 9,
+                "A": 7,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 69.4,
+                "HS%": 0.176,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "kaydeg",
+                "Agent": "Viper",
+                "R1.0": 0.481,
+                "ACS": 111,
+                "K": 5,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -5,
+                "KAST": 0.417,
+                "ADR": 60.2,
+                "HS%": 0.133,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "masao",
+                "Agent": "Fade",
+                "R1.0": 1.352,
+                "ACS": 294,
+                "K": 13,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 173.2,
+                "HS%": 0.375,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 0.958,
+                "ACS": 200,
+                "K": 8,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.583,
+                "ADR": 138.9,
+                "HS%": 0.222,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Viper",
+                "R1.0": 0.866,
+                "ACS": 175,
+                "K": 7,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -2,
+                "KAST": 0.75,
+                "ADR": 106.4,
+                "HS%": 0.12,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Omen",
+                "R1.0": 0.853,
+                "ACS": 201,
+                "K": 9,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 119.4,
+                "HS%": 0.227,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "abstracq",
+                "Agent": "Raze",
+                "R1.0": 0.807,
+                "ACS": 209,
+                "K": 8,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.583,
+                "ADR": 115.1,
+                "HS%": 0.093,
+                "FK": 0,
+                "FD": 4,
+                "PlusMinus2": -4,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "TANK",
+            "teamName": "TANKERS",
+            "players": [
+              {
+                "Player": "kaydeg",
+                "Agent": "Viper",
+                "R1.0": 1.517,
+                "ACS": 356,
+                "K": 15,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": 6,
+                "KAST": 0.917,
+                "ADR": 207.4,
+                "HS%": 0.3,
+                "FK": 7,
+                "FD": 0,
+                "PlusMinus2": 7,
+                "Rounds": 12
+              },
+              {
+                "Player": "angus",
+                "Agent": "Neon",
+                "R1.0": 1.215,
+                "ACS": 246,
+                "K": 10,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.667,
+                "ADR": 180.2,
+                "HS%": 0.265,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ahsum",
+                "Agent": "Vyse",
+                "R1.0": 1.063,
+                "ACS": 168,
+                "K": 7,
+                "D": 9,
+                "A": 11,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 142.3,
+                "HS%": 0.241,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "androobee",
+                "Agent": "Fade",
+                "R1.0": 0.994,
+                "ACS": 227,
+                "K": 10,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 124.2,
+                "HS%": 0.172,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 0.681,
+                "ACS": 105,
+                "K": 5,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.833,
+                "ADR": 73.8,
+                "HS%": 0.167,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 1.575,
+                "ACS": 352,
+                "K": 15,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 7,
+                "KAST": 0.917,
+                "ADR": 223.8,
+                "HS%": 0.208,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "abstracq",
+                "Agent": "Raze",
+                "R1.0": 1.495,
+                "ACS": 276,
+                "K": 11,
+                "D": 7,
+                "A": 6,
+                "PlusMinus": 4,
+                "KAST": 0.917,
+                "ADR": 220.0,
+                "HS%": 0.216,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "masao",
+                "Agent": "Fade",
+                "R1.0": 1.138,
+                "ACS": 195,
+                "K": 8,
+                "D": 7,
+                "A": 5,
+                "PlusMinus": 1,
+                "KAST": 0.833,
+                "ADR": 150.0,
+                "HS%": 0.258,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Viper",
+                "R1.0": 0.649,
+                "ACS": 131,
+                "K": 5,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -5,
+                "KAST": 0.583,
+                "ADR": 91.4,
+                "HS%": 0.077,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Omen",
+                "R1.0": 0.532,
+                "ACS": 81,
+                "K": 3,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -7,
+                "KAST": 0.75,
+                "ADR": 60.5,
+                "HS%": 0.056,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }

@@ -1241,8 +1241,8 @@
   "GENG": {
     "team": "GENG",
     "teamName": "Generally Goofy",
-    "overallAtkPct": 0.571,
-    "overallDefPct": 0.531,
+    "overallAtkPct": 0.538,
+    "overallDefPct": 0.453,
     "maps": [
       {
         "map": "Abyss",
@@ -1273,7 +1273,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1325,7 +1325,7 @@
       {
         "map": "Haven",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1352,14 +1352,14 @@
         "map": "Lotus",
         "pick": 0,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 20,
-        "roundsWon": 7,
-        "roundPct": 0.35,
+        "rounds": 44,
+        "roundsWon": 18,
+        "roundPct": 0.409,
         "atkPct": 0.5,
-        "defPct": 0.25
+        "defPct": 0.333
       },
       {
         "map": "Pearl",
@@ -1389,16 +1389,16 @@
       },
       {
         "map": "Summit",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "winPct": 1.0,
-        "rounds": 20,
-        "roundsWon": 13,
-        "roundPct": 0.65,
+        "winPct": 0.5,
+        "rounds": 41,
+        "roundsWon": 21,
+        "roundPct": 0.512,
         "atkPct": 0.5,
-        "defPct": 0.75
+        "defPct": 0.524
       },
       {
         "map": "Sunset",
@@ -2303,13 +2303,13 @@
   "TANK": {
     "team": "TANK",
     "teamName": "TANKERS",
-    "overallAtkPct": 0.483,
-    "overallDefPct": 0.607,
+    "overallAtkPct": 0.56,
+    "overallDefPct": 0.558,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2412,16 +2412,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 0,
+        "pick": 1,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 24,
+        "roundsWon": 13,
+        "roundPct": 0.542,
+        "atkPct": 0.583,
+        "defPct": 0.5
       },
       {
         "map": "Pearl",
@@ -2453,19 +2453,19 @@
         "map": "Summit",
         "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 23,
-        "roundsWon": 13,
-        "roundPct": 0.565,
-        "atkPct": 0.333,
-        "defPct": 0.818
+        "rounds": 44,
+        "roundsWon": 26,
+        "roundPct": 0.591,
+        "atkPct": 0.524,
+        "defPct": 0.652
       },
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
