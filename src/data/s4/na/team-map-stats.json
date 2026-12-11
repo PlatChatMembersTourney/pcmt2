@@ -1064,13 +1064,13 @@
   "FNC": {
     "team": "FNC",
     "teamName": "Freaks Need Caesparz",
-    "overallAtkPct": 0.542,
-    "overallDefPct": 0.929,
+    "overallAtkPct": 0.464,
+    "overallDefPct": 0.596,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1096,7 +1096,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1149,14 +1149,14 @@
         "map": "Haven",
         "pick": 0,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 23,
+        "roundsWon": 10,
+        "roundPct": 0.435,
+        "atkPct": 0.636,
+        "defPct": 0.25
       },
       {
         "map": "Icebox",
@@ -1175,14 +1175,14 @@
         "map": "Lotus",
         "pick": 0,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 17,
-        "roundsWon": 13,
-        "roundPct": 0.765,
-        "atkPct": 0.667,
-        "defPct": 1.0
+        "rounds": 45,
+        "roundsWon": 28,
+        "roundPct": 0.622,
+        "atkPct": 0.462,
+        "defPct": 0.842
       },
       {
         "map": "Pearl",
@@ -1225,16 +1225,16 @@
       },
       {
         "map": "Sunset",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 19,
+        "roundsWon": 6,
+        "roundPct": 0.316,
+        "atkPct": 0.286,
+        "defPct": 0.333
       }
     ]
   },
@@ -2126,8 +2126,8 @@
   "SRG": {
     "team": "SRG",
     "teamName": "Shaymins Really Good",
-    "overallAtkPct": 0.667,
-    "overallDefPct": 0.556,
+    "overallAtkPct": 0.581,
+    "overallDefPct": 0.58,
     "maps": [
       {
         "map": "Abyss",
@@ -2184,7 +2184,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2211,14 +2211,14 @@
         "map": "Haven",
         "pick": 0,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 23,
+        "roundsWon": 13,
+        "roundPct": 0.565,
+        "atkPct": 0.75,
+        "defPct": 0.364
       },
       {
         "map": "Icebox",
@@ -2235,16 +2235,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 0,
+        "pick": 1,
         "ban": 1,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 28,
+        "roundsWon": 13,
+        "roundPct": 0.464,
+        "atkPct": 0.214,
+        "defPct": 0.714
       },
       {
         "map": "Pearl",
@@ -2275,7 +2275,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2289,14 +2289,14 @@
         "map": "Sunset",
         "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 21,
-        "roundsWon": 13,
-        "roundPct": 0.619,
-        "atkPct": 0.75,
-        "defPct": 0.444
+        "rounds": 40,
+        "roundsWon": 26,
+        "roundPct": 0.65,
+        "atkPct": 0.708,
+        "defPct": 0.562
       }
     ]
   },

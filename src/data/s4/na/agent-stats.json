@@ -368,45 +368,65 @@
     }
   },
   "Haven": {
-    "mapsPlayed": 1,
-    "recordedComps": 2,
-    "atkPct": 0.559,
-    "defPct": 0.441,
+    "mapsPlayed": 2,
+    "recordedComps": 4,
+    "atkPct": 0.614,
+    "defPct": 0.386,
     "agents": [
       {
-        "agent": "Omen",
-        "comps": 2,
+        "agent": "Sova",
+        "comps": 4,
         "pickPct": 1.0
+      },
+      {
+        "agent": "Chamber",
+        "comps": 3,
+        "pickPct": 0.75
+      },
+      {
+        "agent": "Omen",
+        "comps": 3,
+        "pickPct": 0.75
+      },
+      {
+        "agent": "Neon",
+        "comps": 2,
+        "pickPct": 0.5
       },
       {
         "agent": "Phoenix",
         "comps": 2,
-        "pickPct": 1.0
+        "pickPct": 0.5
       },
       {
-        "agent": "Sova",
-        "comps": 2,
-        "pickPct": 1.0
+        "agent": "Waylay",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Yoru",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Clove",
+        "comps": 1,
+        "pickPct": 0.25
+      },
+      {
+        "agent": "Iso",
+        "comps": 1,
+        "pickPct": 0.25
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.5
+        "pickPct": 0.25
       },
       {
         "agent": "Hush",
         "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Chamber",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Neon",
-        "comps": 1,
-        "pickPct": 0.5
+        "pickPct": 0.25
       }
     ],
     "teams": {
@@ -418,6 +438,28 @@
           "Hush",
           "Omen",
           "Phoenix",
+          "Sova"
+        ]
+      },
+      "FNC": {
+        "team": "FNC",
+        "teamName": "Freaks Need Caesparz",
+        "agents": [
+          "Chamber",
+          "Clove",
+          "Sova",
+          "Waylay",
+          "Yoru"
+        ]
+      },
+      "SRG": {
+        "team": "SRG",
+        "teamName": "Shaymins Really Good",
+        "agents": [
+          "Chamber",
+          "Iso",
+          "Neon",
+          "Omen",
           "Sova"
         ]
       },
@@ -435,85 +477,85 @@
     }
   },
   "Lotus": {
-    "mapsPlayed": 7,
-    "recordedComps": 14,
-    "atkPct": 0.453,
-    "defPct": 0.547,
+    "mapsPlayed": 8,
+    "recordedComps": 16,
+    "atkPct": 0.418,
+    "defPct": 0.582,
     "agents": [
       {
         "agent": "Fade",
-        "comps": 14,
+        "comps": 16,
         "pickPct": 1.0
       },
       {
         "agent": "Omen",
-        "comps": 13,
-        "pickPct": 0.929
+        "comps": 14,
+        "pickPct": 0.875
       },
       {
         "agent": "Neon",
+        "comps": 10,
+        "pickPct": 0.625
+      },
+      {
+        "agent": "Chamber",
         "comps": 9,
-        "pickPct": 0.643
+        "pickPct": 0.562
+      },
+      {
+        "agent": "Raze",
+        "comps": 7,
+        "pickPct": 0.438
       },
       {
         "agent": "Vyse",
         "comps": 7,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Chamber",
-        "comps": 7,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Raze",
-        "comps": 6,
-        "pickPct": 0.429
+        "pickPct": 0.438
       },
       {
         "agent": "Viper",
-        "comps": 4,
-        "pickPct": 0.286
+        "comps": 5,
+        "pickPct": 0.312
       },
       {
         "agent": "Yoru",
+        "comps": 3,
+        "pickPct": 0.188
+      },
+      {
+        "agent": "Clove",
         "comps": 2,
-        "pickPct": 0.143
+        "pickPct": 0.125
       },
       {
         "agent": "Hush",
         "comps": 2,
-        "pickPct": 0.143
+        "pickPct": 0.125
       },
       {
         "agent": "Breach",
         "comps": 1,
-        "pickPct": 0.071
+        "pickPct": 0.062
       },
       {
         "agent": "Cypher",
         "comps": 1,
-        "pickPct": 0.071
-      },
-      {
-        "agent": "Clove",
-        "comps": 1,
-        "pickPct": 0.071
+        "pickPct": 0.062
       },
       {
         "agent": "Astra",
         "comps": 1,
-        "pickPct": 0.071
+        "pickPct": 0.062
       },
       {
         "agent": "Phoenix",
         "comps": 1,
-        "pickPct": 0.071
+        "pickPct": 0.062
       },
       {
         "agent": "Jett",
         "comps": 1,
-        "pickPct": 0.071
+        "pickPct": 0.062
       }
     ],
     "teams": {
@@ -565,11 +607,14 @@
         "team": "FNC",
         "teamName": "Freaks Need Caesparz",
         "agents": [
+          "Chamber",
+          "Clove",
           "Fade",
           "Jett",
           "Omen",
           "Raze",
-          "Vyse"
+          "Vyse",
+          "Yoru"
         ]
       },
       "GENG": {
@@ -615,6 +660,17 @@
           "Neon",
           "Omen",
           "Vyse"
+        ]
+      },
+      "SRG": {
+        "team": "SRG",
+        "teamName": "Shaymins Really Good",
+        "agents": [
+          "Chamber",
+          "Fade",
+          "Neon",
+          "Omen",
+          "Viper"
         ]
       },
       "TANK": {
@@ -813,90 +869,90 @@
     }
   },
   "Sunset": {
-    "mapsPlayed": 6,
-    "recordedComps": 12,
-    "atkPct": 0.534,
-    "defPct": 0.466,
+    "mapsPlayed": 7,
+    "recordedComps": 14,
+    "atkPct": 0.533,
+    "defPct": 0.467,
     "agents": [
+      {
+        "agent": "Neon",
+        "comps": 8,
+        "pickPct": 0.571
+      },
       {
         "agent": "Omen",
         "comps": 8,
-        "pickPct": 0.667
+        "pickPct": 0.571
       },
       {
-        "agent": "Neon",
-        "comps": 6,
+        "agent": "Chamber",
+        "comps": 7,
         "pickPct": 0.5
       },
       {
         "agent": "Sova",
-        "comps": 6,
+        "comps": 7,
         "pickPct": 0.5
       },
       {
         "agent": "Fade",
-        "comps": 6,
+        "comps": 7,
         "pickPct": 0.5
       },
       {
-        "agent": "Chamber",
-        "comps": 5,
-        "pickPct": 0.417
-      },
-      {
         "agent": "Sage",
-        "comps": 5,
-        "pickPct": 0.417
+        "comps": 6,
+        "pickPct": 0.429
       },
       {
         "agent": "Cypher",
         "comps": 5,
-        "pickPct": 0.417
+        "pickPct": 0.357
       },
       {
         "agent": "Hush",
         "comps": 4,
-        "pickPct": 0.333
+        "pickPct": 0.286
+      },
+      {
+        "agent": "Clove",
+        "comps": 3,
+        "pickPct": 0.214
+      },
+      {
+        "agent": "Astra",
+        "comps": 3,
+        "pickPct": 0.214
       },
       {
         "agent": "Raze",
         "comps": 3,
-        "pickPct": 0.25
+        "pickPct": 0.214
       },
       {
         "agent": "Breach",
         "comps": 3,
-        "pickPct": 0.25
+        "pickPct": 0.214
       },
       {
-        "agent": "Astra",
+        "agent": "Yoru",
         "comps": 2,
-        "pickPct": 0.167
+        "pickPct": 0.143
       },
       {
         "agent": "Harbor",
         "comps": 2,
-        "pickPct": 0.167
-      },
-      {
-        "agent": "Clove",
-        "comps": 2,
-        "pickPct": 0.167
+        "pickPct": 0.143
       },
       {
         "agent": "Phoenix",
         "comps": 1,
-        "pickPct": 0.083
+        "pickPct": 0.071
       },
       {
         "agent": "Waylay",
         "comps": 1,
-        "pickPct": 0.083
-      },
-      {
-        "agent": "Yoru",
-        "comps": 1,
-        "pickPct": 0.083
+        "pickPct": 0.071
       }
     ],
     "teams": {
@@ -931,6 +987,17 @@
           "Omen",
           "Sage",
           "Sova"
+        ]
+      },
+      "FNC": {
+        "team": "FNC",
+        "teamName": "Freaks Need Caesparz",
+        "agents": [
+          "Chamber",
+          "Clove",
+          "Neon",
+          "Sova",
+          "Yoru"
         ]
       },
       "GENG": {
@@ -998,7 +1065,8 @@
           "Chamber",
           "Fade",
           "Hush",
-          "Neon"
+          "Neon",
+          "Sage"
         ]
       },
       "XLG": {

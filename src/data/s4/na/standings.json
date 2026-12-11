@@ -14,17 +14,30 @@
       "rndDiff": 12
     },
     {
+      "abbr": "SRG",
+      "name": "Shaymins Really Good",
+      "matchW": 2,
+      "matchL": 0,
+      "mapW": 4,
+      "mapL": 1,
+      "rndW": 65,
+      "rndL": 47,
+      "rank": 2,
+      "mapDiff": 3,
+      "rndDiff": 18
+    },
+    {
       "abbr": "FNC",
       "name": "Freaks Need Caesparz",
       "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 12,
-      "rank": 2,
-      "mapDiff": 2,
-      "rndDiff": 14
+      "matchL": 1,
+      "mapW": 3,
+      "mapL": 2,
+      "rndW": 57,
+      "rndL": 51,
+      "rank": 3,
+      "mapDiff": 1,
+      "rndDiff": 6
     },
     {
       "abbr": "NBR",
@@ -35,7 +48,7 @@
       "mapL": 1,
       "rndW": 34,
       "rndL": 29,
-      "rank": 3,
+      "rank": 4,
       "mapDiff": 1,
       "rndDiff": 5
     },
@@ -48,22 +61,9 @@
       "mapL": 0,
       "rndW": 26,
       "rndL": 11,
-      "rank": 4,
-      "mapDiff": 2,
-      "rndDiff": 15
-    },
-    {
-      "abbr": "SRG",
-      "name": "Shaymins Really Good",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 16,
       "rank": 5,
       "mapDiff": 2,
-      "rndDiff": 10
+      "rndDiff": 15
     },
     {
       "abbr": "EDM",
@@ -211,30 +211,30 @@
   ],
   "Group A": [
     {
+      "abbr": "SRG",
+      "name": "Shaymins Really Good",
+      "matchW": 2,
+      "matchL": 0,
+      "mapW": 4,
+      "mapL": 1,
+      "rndW": 65,
+      "rndL": 47,
+      "rank": 1,
+      "mapDiff": 3,
+      "rndDiff": 18
+    },
+    {
       "abbr": "FNC",
       "name": "Freaks Need Caesparz",
       "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 12,
-      "rank": 1,
-      "mapDiff": 2,
-      "rndDiff": 14
-    },
-    {
-      "abbr": "SRG",
-      "name": "Shaymins Really Good",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 16,
+      "matchL": 1,
+      "mapW": 3,
+      "mapL": 2,
+      "rndW": 57,
+      "rndL": 51,
       "rank": 2,
-      "mapDiff": 2,
-      "rndDiff": 10
+      "mapDiff": 1,
+      "rndDiff": 6
     },
     {
       "abbr": "WBG",

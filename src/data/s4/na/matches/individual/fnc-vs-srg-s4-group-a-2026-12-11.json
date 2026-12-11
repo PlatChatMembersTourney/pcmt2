@@ -4,10 +4,2283 @@
   "team2": "SRG",
   "team1Name": "Freaks Need Caesparz",
   "team2Name": "Shaymins Really Good",
-  "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score1": 1,
+  "score2": 2,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-11T03:00:00Z",
-  "stage": "Group A"
+  "stage": "Group A",
+  "veto": "FNC bans Abyss, SRG bans Corrode, FNC picks Sunset, SRG picks Lotus, FNC bans Bind, SRG bans Summit, Haven remains",
+  "maps": [
+    {
+      "name": "Sunset",
+      "score1": 6,
+      "score2": 13
+    },
+    {
+      "name": "Lotus",
+      "score1": 15,
+      "score2": 13
+    },
+    {
+      "name": "Haven",
+      "score1": 10,
+      "score2": 13
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "FNC",
+      "teamName": "Freaks Need Caesparz",
+      "players": [
+        {
+          "Player": "claps",
+          "R1.0": 1.289,
+          "ACS": 275,
+          "K": 71,
+          "D": 59,
+          "A": 30,
+          "PlusMinus": 12,
+          "KAST": 0.829,
+          "ADR": 178.8,
+          "HS%": 0.194,
+          "FK": 7,
+          "FD": 4,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "psyclone",
+          "R1.0": 1.03,
+          "ACS": 229,
+          "K": 56,
+          "D": 50,
+          "A": 10,
+          "PlusMinus": 6,
+          "KAST": 0.671,
+          "ADR": 145.8,
+          "HS%": 0.263,
+          "FK": 18,
+          "FD": 10,
+          "PlusMinus2": 8
+        },
+        {
+          "Player": "teklo",
+          "R1.0": 0.928,
+          "ACS": 176,
+          "K": 33,
+          "D": 34,
+          "A": 12,
+          "PlusMinus": -1,
+          "KAST": 0.706,
+          "ADR": 117.2,
+          "HS%": 0.265,
+          "FK": 6,
+          "FD": 4,
+          "PlusMinus2": 2
+        },
+        {
+          "Player": "radical",
+          "R1.0": 0.914,
+          "ACS": 187,
+          "K": 44,
+          "D": 54,
+          "A": 21,
+          "PlusMinus": -10,
+          "KAST": 0.786,
+          "ADR": 118.1,
+          "HS%": 0.144,
+          "FK": 8,
+          "FD": 6,
+          "PlusMinus2": 2
+        },
+        {
+          "Player": "nameless",
+          "R1.0": 0.745,
+          "ACS": 133,
+          "K": 30,
+          "D": 54,
+          "A": 30,
+          "PlusMinus": -24,
+          "KAST": 0.686,
+          "ADR": 94.9,
+          "HS%": 0.278,
+          "FK": 3,
+          "FD": 3,
+          "PlusMinus2": 0
+        },
+        {
+          "Player": "sylos",
+          "R1.0": 0.706,
+          "ACS": 145,
+          "K": 10,
+          "D": 15,
+          "A": 3,
+          "PlusMinus": -5,
+          "KAST": 0.579,
+          "ADR": 99.2,
+          "HS%": 0.1,
+          "FK": 0,
+          "FD": 1,
+          "PlusMinus2": -1
+        }
+      ]
+    },
+    {
+      "team": "SRG",
+      "teamName": "Shaymins Really Good",
+      "players": [
+        {
+          "Player": "Pumpkin",
+          "R1.0": 1.376,
+          "ACS": 275,
+          "K": 69,
+          "D": 40,
+          "A": 24,
+          "PlusMinus": 29,
+          "KAST": 0.8,
+          "ADR": 184.0,
+          "HS%": 0.267,
+          "FK": 3,
+          "FD": 2,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "colt",
+          "R1.0": 1.207,
+          "ACS": 271,
+          "K": 68,
+          "D": 53,
+          "A": 14,
+          "PlusMinus": 15,
+          "KAST": 0.7,
+          "ADR": 177.5,
+          "HS%": 0.464,
+          "FK": 16,
+          "FD": 14,
+          "PlusMinus2": 2
+        },
+        {
+          "Player": "Pieta",
+          "R1.0": 1.12,
+          "ACS": 213,
+          "K": 53,
+          "D": 48,
+          "A": 27,
+          "PlusMinus": 5,
+          "KAST": 0.757,
+          "ADR": 153.1,
+          "HS%": 0.304,
+          "FK": 4,
+          "FD": 7,
+          "PlusMinus2": -3
+        },
+        {
+          "Player": "platinum",
+          "R1.0": 0.975,
+          "ACS": 202,
+          "K": 50,
+          "D": 50,
+          "A": 22,
+          "PlusMinus": 0,
+          "KAST": 0.643,
+          "ADR": 130.3,
+          "HS%": 0.17,
+          "FK": 4,
+          "FD": 8,
+          "PlusMinus2": -4
+        },
+        {
+          "Player": "paul",
+          "R1.0": 0.642,
+          "ACS": 113,
+          "K": 25,
+          "D": 53,
+          "A": 25,
+          "PlusMinus": -28,
+          "KAST": 0.671,
+          "ADR": 75.3,
+          "HS%": 0.106,
+          "FK": 1,
+          "FD": 11,
+          "PlusMinus2": -10
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Sunset",
+      "score1": 6,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "FNC",
+          "teamName": "Freaks Need Caesparz",
+          "players": [
+            {
+              "Player": "claps",
+              "Agent": "Clove",
+              "R1.0": 1.368,
+              "ACS": 329,
+              "K": 23,
+              "D": 18,
+              "A": 6,
+              "PlusMinus": 5,
+              "KAST": 0.737,
+              "ADR": 207.1,
+              "HS%": 0.189,
+              "FK": 6,
+              "FD": 2,
+              "PlusMinus2": 4
+            },
+            {
+              "Player": "psyclone",
+              "Agent": "Chamber",
+              "R1.0": 0.968,
+              "ACS": 228,
+              "K": 14,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": -1,
+              "KAST": 0.632,
+              "ADR": 151.1,
+              "HS%": 0.333,
+              "FK": 5,
+              "FD": 0,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "sylos",
+              "Agent": "Neon",
+              "R1.0": 0.706,
+              "ACS": 145,
+              "K": 10,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": -5,
+              "KAST": 0.579,
+              "ADR": 99.2,
+              "HS%": 0.1,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "radical",
+              "Agent": "Yoru",
+              "R1.0": 0.696,
+              "ACS": 123,
+              "K": 8,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": -8,
+              "KAST": 0.895,
+              "ADR": 73.6,
+              "HS%": 0.088,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "nameless",
+              "Agent": "Sova",
+              "R1.0": 0.385,
+              "ACS": 91,
+              "K": 4,
+              "D": 19,
+              "A": 6,
+              "PlusMinus": -15,
+              "KAST": 0.526,
+              "ADR": 68.8,
+              "HS%": 0.353,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            }
+          ]
+        },
+        {
+          "team": "SRG",
+          "teamName": "Shaymins Really Good",
+          "players": [
+            {
+              "Player": "Pumpkin",
+              "Agent": "Astra",
+              "R1.0": 1.733,
+              "ACS": 337,
+              "K": 23,
+              "D": 6,
+              "A": 9,
+              "PlusMinus": 17,
+              "KAST": 0.895,
+              "ADR": 209.4,
+              "HS%": 0.148,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "colt",
+              "Agent": "Chamber",
+              "R1.0": 1.309,
+              "ACS": 288,
+              "K": 19,
+              "D": 13,
+              "A": 5,
+              "PlusMinus": 6,
+              "KAST": 0.842,
+              "ADR": 175.7,
+              "HS%": 0.355,
+              "FK": 3,
+              "FD": 3,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Pieta",
+              "Agent": "Sage",
+              "R1.0": 1.261,
+              "ACS": 224,
+              "K": 17,
+              "D": 13,
+              "A": 6,
+              "PlusMinus": 4,
+              "KAST": 0.842,
+              "ADR": 174.7,
+              "HS%": 0.412,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "paul",
+              "Agent": "Neon",
+              "R1.0": 0.892,
+              "ACS": 176,
+              "K": 13,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": -1,
+              "KAST": 0.684,
+              "ADR": 107.1,
+              "HS%": 0.18,
+              "FK": 0,
+              "FD": 6,
+              "PlusMinus2": -6
+            },
+            {
+              "Player": "platinum",
+              "Agent": "Fade",
+              "R1.0": 0.818,
+              "ACS": 160,
+              "K": 11,
+              "D": 13,
+              "A": 4,
+              "PlusMinus": -2,
+              "KAST": 0.632,
+              "ADR": 102.7,
+              "HS%": 0.217,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 1.443,
+                "ACS": 348,
+                "K": 8,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 3,
+                "KAST": 0.714,
+                "ADR": 230.3,
+                "HS%": 0.533,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 7
+              },
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 1.13,
+                "ACS": 257,
+                "K": 7,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.571,
+                "ADR": 177.7,
+                "HS%": 0.174,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              },
+              {
+                "Player": "sylos",
+                "Agent": "Neon",
+                "R1.0": 0.699,
+                "ACS": 132,
+                "K": 4,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.571,
+                "ADR": 76.0,
+                "HS%": 0.071,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "radical",
+                "Agent": "Yoru",
+                "R1.0": 0.612,
+                "ACS": 121,
+                "K": 3,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.857,
+                "ADR": 73.0,
+                "HS%": 0.143,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              },
+              {
+                "Player": "nameless",
+                "Agent": "Sova",
+                "R1.0": 0.416,
+                "ACS": 76,
+                "K": 1,
+                "D": 7,
+                "A": 4,
+                "PlusMinus": -6,
+                "KAST": 0.714,
+                "ADR": 49.3,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "Pumpkin",
+                "Agent": "Astra",
+                "R1.0": 1.819,
+                "ACS": 353,
+                "K": 15,
+                "D": 4,
+                "A": 6,
+                "PlusMinus": 11,
+                "KAST": 1.0,
+                "ADR": 222.8,
+                "HS%": 0.17,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Sage",
+                "R1.0": 1.439,
+                "ACS": 242,
+                "K": 12,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": 4,
+                "KAST": 0.917,
+                "ADR": 201.5,
+                "HS%": 0.391,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 1.411,
+                "ACS": 298,
+                "K": 13,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 6,
+                "KAST": 0.833,
+                "ADR": 183.0,
+                "HS%": 0.364,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 0.772,
+                "ACS": 146,
+                "K": 7,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 94.6,
+                "HS%": 0.238,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "platinum",
+                "Agent": "Fade",
+                "R1.0": 0.722,
+                "ACS": 123,
+                "K": 5,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 88.8,
+                "HS%": 0.353,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 1.506,
+                "ACS": 371,
+                "K": 16,
+                "D": 11,
+                "A": 3,
+                "PlusMinus": 5,
+                "KAST": 0.833,
+                "ADR": 224.2,
+                "HS%": 0.196,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "radical",
+                "Agent": "Yoru",
+                "R1.0": 0.746,
+                "ACS": 125,
+                "K": 5,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.917,
+                "ADR": 73.9,
+                "HS%": 0.05,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "sylos",
+                "Agent": "Neon",
+                "R1.0": 0.71,
+                "ACS": 152,
+                "K": 6,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 112.8,
+                "HS%": 0.111,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 0.69,
+                "ACS": 158,
+                "K": 6,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.583,
+                "ADR": 104.8,
+                "HS%": 0.167,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "nameless",
+                "Agent": "Sova",
+                "R1.0": 0.367,
+                "ACS": 100,
+                "K": 3,
+                "D": 12,
+                "A": 2,
+                "PlusMinus": -9,
+                "KAST": 0.417,
+                "ADR": 80.2,
+                "HS%": 0.308,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "Pumpkin",
+                "Agent": "Astra",
+                "R1.0": 1.584,
+                "ACS": 310,
+                "K": 8,
+                "D": 2,
+                "A": 3,
+                "PlusMinus": 6,
+                "KAST": 0.714,
+                "ADR": 186.4,
+                "HS%": 0.114,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 1.134,
+                "ACS": 271,
+                "K": 6,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": 0,
+                "KAST": 0.857,
+                "ADR": 163.3,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 1.097,
+                "ACS": 228,
+                "K": 6,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.714,
+                "ADR": 128.4,
+                "HS%": 0.138,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 7
+              },
+              {
+                "Player": "platinum",
+                "Agent": "Fade",
+                "R1.0": 0.982,
+                "ACS": 224,
+                "K": 6,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 1,
+                "KAST": 0.571,
+                "ADR": 126.4,
+                "HS%": 0.138,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Sage",
+                "R1.0": 0.955,
+                "ACS": 192,
+                "K": 5,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.714,
+                "ADR": 128.9,
+                "HS%": 0.455,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lotus",
+      "score1": 15,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 25,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 26,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 27,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 28,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "FNC",
+          "teamName": "Freaks Need Caesparz",
+          "players": [
+            {
+              "Player": "claps",
+              "Agent": "Clove",
+              "R1.0": 1.447,
+              "ACS": 289,
+              "K": 31,
+              "D": 21,
+              "A": 14,
+              "PlusMinus": 10,
+              "KAST": 0.929,
+              "ADR": 186.4,
+              "HS%": 0.176,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "psyclone",
+              "Agent": "Chamber",
+              "R1.0": 1.124,
+              "ACS": 235,
+              "K": 25,
+              "D": 19,
+              "A": 4,
+              "PlusMinus": 6,
+              "KAST": 0.714,
+              "ADR": 151.1,
+              "HS%": 0.273,
+              "FK": 6,
+              "FD": 5,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "teklo",
+              "Agent": "Yoru",
+              "R1.0": 1.041,
+              "ACS": 204,
+              "K": 21,
+              "D": 19,
+              "A": 8,
+              "PlusMinus": 2,
+              "KAST": 0.714,
+              "ADR": 136.5,
+              "HS%": 0.31,
+              "FK": 3,
+              "FD": 3,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "radical",
+              "Agent": "Raze",
+              "R1.0": 0.992,
+              "ACS": 205,
+              "K": 18,
+              "D": 20,
+              "A": 9,
+              "PlusMinus": -2,
+              "KAST": 0.786,
+              "ADR": 134.0,
+              "HS%": 0.206,
+              "FK": 4,
+              "FD": 4,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "nameless",
+              "Agent": "Fade",
+              "R1.0": 0.776,
+              "ACS": 133,
+              "K": 12,
+              "D": 21,
+              "A": 14,
+              "PlusMinus": -9,
+              "KAST": 0.75,
+              "ADR": 89.2,
+              "HS%": 0.297,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            }
+          ]
+        },
+        {
+          "team": "SRG",
+          "teamName": "Shaymins Really Good",
+          "players": [
+            {
+              "Player": "Pumpkin",
+              "Agent": "Viper",
+              "R1.0": 1.418,
+              "ACS": 283,
+              "K": 29,
+              "D": 17,
+              "A": 9,
+              "PlusMinus": 12,
+              "KAST": 0.821,
+              "ADR": 195.4,
+              "HS%": 0.333,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Pieta",
+              "Agent": "Fade",
+              "R1.0": 1.054,
+              "ACS": 217,
+              "K": 19,
+              "D": 20,
+              "A": 14,
+              "PlusMinus": -1,
+              "KAST": 0.679,
+              "ADR": 148.2,
+              "HS%": 0.242,
+              "FK": 3,
+              "FD": 3,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "colt",
+              "Agent": "Chamber",
+              "R1.0": 1.046,
+              "ACS": 242,
+              "K": 25,
+              "D": 23,
+              "A": 3,
+              "PlusMinus": 2,
+              "KAST": 0.607,
+              "ADR": 161.4,
+              "HS%": 0.488,
+              "FK": 7,
+              "FD": 7,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "platinum",
+              "Agent": "Omen",
+              "R1.0": 0.843,
+              "ACS": 200,
+              "K": 19,
+              "D": 24,
+              "A": 8,
+              "PlusMinus": -5,
+              "KAST": 0.571,
+              "ADR": 121.7,
+              "HS%": 0.141,
+              "FK": 2,
+              "FD": 4,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "paul",
+              "Agent": "Neon",
+              "R1.0": 0.574,
+              "ACS": 107,
+              "K": 8,
+              "D": 23,
+              "A": 9,
+              "PlusMinus": -15,
+              "KAST": 0.714,
+              "ADR": 73.0,
+              "HS%": 0.052,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 1.267,
+                "ACS": 285,
+                "K": 13,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": 0,
+                "KAST": 0.929,
+                "ADR": 197.5,
+                "HS%": 0.157,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 1.116,
+                "ACS": 209,
+                "K": 13,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": 3,
+                "KAST": 0.714,
+                "ADR": 152.8,
+                "HS%": 0.375,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 14
+              },
+              {
+                "Player": "radical",
+                "Agent": "Raze",
+                "R1.0": 0.874,
+                "ACS": 196,
+                "K": 8,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.714,
+                "ADR": 127.4,
+                "HS%": 0.226,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Yoru",
+                "R1.0": 0.716,
+                "ACS": 149,
+                "K": 7,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": -6,
+                "KAST": 0.714,
+                "ADR": 91.4,
+                "HS%": 0.172,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 14
+              },
+              {
+                "Player": "nameless",
+                "Agent": "Fade",
+                "R1.0": 0.488,
+                "ACS": 98,
+                "K": 4,
+                "D": 12,
+                "A": 5,
+                "PlusMinus": -8,
+                "KAST": 0.571,
+                "ADR": 59.2,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "Pumpkin",
+                "Agent": "Viper",
+                "R1.0": 1.023,
+                "ACS": 223,
+                "K": 11,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": 0,
+                "KAST": 0.714,
+                "ADR": 152.9,
+                "HS%": 0.385,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Fade",
+                "R1.0": 0.904,
+                "ACS": 210,
+                "K": 9,
+                "D": 13,
+                "A": 7,
+                "PlusMinus": -4,
+                "KAST": 0.571,
+                "ADR": 146.6,
+                "HS%": 0.407,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 0.707,
+                "ACS": 154,
+                "K": 5,
+                "D": 13,
+                "A": 7,
+                "PlusMinus": -8,
+                "KAST": 0.714,
+                "ADR": 112.6,
+                "HS%": 0.073,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 0.697,
+                "ACS": 166,
+                "K": 8,
+                "D": 12,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.5,
+                "ADR": 115.1,
+                "HS%": 0.412,
+                "FK": 2,
+                "FD": 5,
+                "PlusMinus2": -3,
+                "Rounds": 14
+              },
+              {
+                "Player": "platinum",
+                "Agent": "Omen",
+                "R1.0": 0.659,
+                "ACS": 186,
+                "K": 8,
+                "D": 13,
+                "A": 1,
+                "PlusMinus": -5,
+                "KAST": 0.5,
+                "ADR": 112.4,
+                "HS%": 0.16,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 1.627,
+                "ACS": 292,
+                "K": 18,
+                "D": 8,
+                "A": 9,
+                "PlusMinus": 10,
+                "KAST": 0.929,
+                "ADR": 175.4,
+                "HS%": 0.2,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Yoru",
+                "R1.0": 1.367,
+                "ACS": 260,
+                "K": 14,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": 8,
+                "KAST": 0.714,
+                "ADR": 181.6,
+                "HS%": 0.448,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 14
+              },
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 1.132,
+                "ACS": 261,
+                "K": 12,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.714,
+                "ADR": 149.4,
+                "HS%": 0.15,
+                "FK": 6,
+                "FD": 3,
+                "PlusMinus2": 3,
+                "Rounds": 14
+              },
+              {
+                "Player": "radical",
+                "Agent": "Raze",
+                "R1.0": 1.109,
+                "ACS": 213,
+                "K": 10,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": 1,
+                "KAST": 0.857,
+                "ADR": 140.6,
+                "HS%": 0.189,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              },
+              {
+                "Player": "nameless",
+                "Agent": "Fade",
+                "R1.0": 1.064,
+                "ACS": 169,
+                "K": 8,
+                "D": 9,
+                "A": 9,
+                "PlusMinus": -1,
+                "KAST": 0.929,
+                "ADR": 119.1,
+                "HS%": 0.32,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "Pumpkin",
+                "Agent": "Viper",
+                "R1.0": 1.813,
+                "ACS": 343,
+                "K": 18,
+                "D": 6,
+                "A": 7,
+                "PlusMinus": 12,
+                "KAST": 0.929,
+                "ADR": 237.9,
+                "HS%": 0.302,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 1.394,
+                "ACS": 318,
+                "K": 17,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": 6,
+                "KAST": 0.714,
+                "ADR": 207.6,
+                "HS%": 0.538,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3,
+                "Rounds": 14
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Fade",
+                "R1.0": 1.204,
+                "ACS": 224,
+                "K": 10,
+                "D": 7,
+                "A": 7,
+                "PlusMinus": 3,
+                "KAST": 0.786,
+                "ADR": 149.8,
+                "HS%": 0.128,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 14
+              },
+              {
+                "Player": "platinum",
+                "Agent": "Omen",
+                "R1.0": 1.027,
+                "ACS": 215,
+                "K": 11,
+                "D": 11,
+                "A": 7,
+                "PlusMinus": 0,
+                "KAST": 0.643,
+                "ADR": 131.0,
+                "HS%": 0.128,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 14
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 0.442,
+                "ACS": 59,
+                "K": 3,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.714,
+                "ADR": 33.4,
+                "HS%": 0.0,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 14
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Haven",
+      "score1": 10,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        }
+      ],
+      "stats": [
+        {
+          "team": "FNC",
+          "teamName": "Freaks Need Caesparz",
+          "players": [
+            {
+              "Player": "claps",
+              "Agent": "Clove",
+              "R1.0": 1.033,
+              "ACS": 214,
+              "K": 17,
+              "D": 20,
+              "A": 10,
+              "PlusMinus": -3,
+              "KAST": 0.783,
+              "ADR": 146.3,
+              "HS%": 0.22,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "nameless",
+              "Agent": "Sova",
+              "R1.0": 1.003,
+              "ACS": 169,
+              "K": 14,
+              "D": 14,
+              "A": 10,
+              "PlusMinus": 0,
+              "KAST": 0.739,
+              "ADR": 123.3,
+              "HS%": 0.194,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "radical",
+              "Agent": "Yoru",
+              "R1.0": 1.0,
+              "ACS": 219,
+              "K": 18,
+              "D": 18,
+              "A": 6,
+              "PlusMinus": 0,
+              "KAST": 0.696,
+              "ADR": 135.5,
+              "HS%": 0.115,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "psyclone",
+              "Agent": "Chamber",
+              "R1.0": 0.969,
+              "ACS": 223,
+              "K": 17,
+              "D": 16,
+              "A": 3,
+              "PlusMinus": 1,
+              "KAST": 0.652,
+              "ADR": 135.0,
+              "HS%": 0.194,
+              "FK": 7,
+              "FD": 5,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "teklo",
+              "Agent": "Waylay",
+              "R1.0": 0.79,
+              "ACS": 142,
+              "K": 12,
+              "D": 15,
+              "A": 4,
+              "PlusMinus": -3,
+              "KAST": 0.696,
+              "ADR": 93.7,
+              "HS%": 0.211,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            }
+          ]
+        },
+        {
+          "team": "SRG",
+          "teamName": "Shaymins Really Good",
+          "players": [
+            {
+              "Player": "colt",
+              "Agent": "Chamber",
+              "R1.0": 1.32,
+              "ACS": 292,
+              "K": 24,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": 7,
+              "KAST": 0.696,
+              "ADR": 198.7,
+              "HS%": 0.525,
+              "FK": 6,
+              "FD": 4,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "platinum",
+              "Agent": "Omen",
+              "R1.0": 1.266,
+              "ACS": 239,
+              "K": 20,
+              "D": 13,
+              "A": 10,
+              "PlusMinus": 7,
+              "KAST": 0.739,
+              "ADR": 163.7,
+              "HS%": 0.167,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Pieta",
+              "Agent": "Sova",
+              "R1.0": 1.085,
+              "ACS": 200,
+              "K": 17,
+              "D": 15,
+              "A": 7,
+              "PlusMinus": 2,
+              "KAST": 0.783,
+              "ADR": 141.3,
+              "HS%": 0.289,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "Pumpkin",
+              "Agent": "Iso",
+              "R1.0": 1.029,
+              "ACS": 214,
+              "K": 17,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": 0,
+              "KAST": 0.696,
+              "ADR": 149.0,
+              "HS%": 0.286,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "paul",
+              "Agent": "Neon",
+              "R1.0": 0.517,
+              "ACS": 69,
+              "K": 4,
+              "D": 16,
+              "A": 11,
+              "PlusMinus": -12,
+              "KAST": 0.609,
+              "ADR": 51.7,
+              "HS%": 0.111,
+              "FK": 1,
+              "FD": 4,
+              "PlusMinus2": -3
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 1.17,
+                "ACS": 213,
+                "K": 9,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.727,
+                "ADR": 149.6,
+                "HS%": 0.2,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 11
+              },
+              {
+                "Player": "radical",
+                "Agent": "Yoru",
+                "R1.0": 1.148,
+                "ACS": 245,
+                "K": 11,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 3,
+                "KAST": 0.727,
+                "ADR": 140.7,
+                "HS%": 0.172,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 11
+              },
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 1.108,
+                "ACS": 223,
+                "K": 9,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.818,
+                "ADR": 145.0,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 11
+              },
+              {
+                "Player": "nameless",
+                "Agent": "Sova",
+                "R1.0": 0.971,
+                "ACS": 148,
+                "K": 5,
+                "D": 6,
+                "A": 6,
+                "PlusMinus": -1,
+                "KAST": 0.727,
+                "ADR": 124.7,
+                "HS%": 0.158,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 0.938,
+                "ACS": 186,
+                "K": 7,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.636,
+                "ADR": 116.2,
+                "HS%": 0.167,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "platinum",
+                "Agent": "Omen",
+                "R1.0": 1.513,
+                "ACS": 277,
+                "K": 13,
+                "D": 5,
+                "A": 6,
+                "PlusMinus": 8,
+                "KAST": 0.833,
+                "ADR": 172.1,
+                "HS%": 0.163,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Pumpkin",
+                "Agent": "Iso",
+                "R1.0": 1.477,
+                "ACS": 317,
+                "K": 13,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 223.4,
+                "HS%": 0.256,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Sova",
+                "R1.0": 1.2,
+                "ACS": 229,
+                "K": 10,
+                "D": 7,
+                "A": 4,
+                "PlusMinus": 3,
+                "KAST": 0.75,
+                "ADR": 156.2,
+                "HS%": 0.294,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 1.17,
+                "ACS": 213,
+                "K": 10,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 158.6,
+                "HS%": 0.474,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 0.471,
+                "ACS": 63,
+                "K": 2,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": -6,
+                "KAST": 0.583,
+                "ADR": 38.8,
+                "HS%": 0.0,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "FNC",
+            "teamName": "Freaks Need Caesparz",
+            "players": [
+              {
+                "Player": "nameless",
+                "Agent": "Sova",
+                "R1.0": 1.033,
+                "ACS": 189,
+                "K": 9,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.75,
+                "ADR": 122.1,
+                "HS%": 0.235,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "psyclone",
+                "Agent": "Chamber",
+                "R1.0": 0.999,
+                "ACS": 257,
+                "K": 10,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.667,
+                "ADR": 152.3,
+                "HS%": 0.211,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "claps",
+                "Agent": "Clove",
+                "R1.0": 0.999,
+                "ACS": 205,
+                "K": 8,
+                "D": 11,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.75,
+                "ADR": 147.6,
+                "HS%": 0.269,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "radical",
+                "Agent": "Yoru",
+                "R1.0": 0.865,
+                "ACS": 195,
+                "K": 7,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 130.8,
+                "HS%": 0.062,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 0.441,
+                "ACS": 77,
+                "K": 3,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": -6,
+                "KAST": 0.667,
+                "ADR": 42.5,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "SRG",
+            "teamName": "Shaymins Really Good",
+            "players": [
+              {
+                "Player": "colt",
+                "Agent": "Chamber",
+                "R1.0": 1.484,
+                "ACS": 378,
+                "K": 14,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": 5,
+                "KAST": 0.636,
+                "ADR": 242.4,
+                "HS%": 0.571,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3,
+                "Rounds": 11
+              },
+              {
+                "Player": "platinum",
+                "Agent": "Omen",
+                "R1.0": 0.996,
+                "ACS": 197,
+                "K": 7,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.636,
+                "ADR": 154.5,
+                "HS%": 0.171,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "Pieta",
+                "Agent": "Sova",
+                "R1.0": 0.959,
+                "ACS": 168,
+                "K": 7,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.818,
+                "ADR": 125.2,
+                "HS%": 0.286,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "paul",
+                "Agent": "Neon",
+                "R1.0": 0.566,
+                "ACS": 75,
+                "K": 2,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": -6,
+                "KAST": 0.636,
+                "ADR": 65.6,
+                "HS%": 0.235,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "Pumpkin",
+                "Agent": "Iso",
+                "R1.0": 0.539,
+                "ACS": 101,
+                "K": 4,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.545,
+                "ADR": 67.8,
+                "HS%": 0.4,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=OfmgL_YxpNc"
 }
