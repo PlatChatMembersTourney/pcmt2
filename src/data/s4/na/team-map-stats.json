@@ -1595,8 +1595,8 @@
   "NBR": {
     "team": "NBR",
     "teamName": "Namebrand Ramyeon",
-    "overallAtkPct": 0.567,
-    "overallDefPct": 0.515,
+    "overallAtkPct": 0.481,
+    "overallDefPct": 0.438,
     "maps": [
       {
         "map": "Abyss",
@@ -1628,14 +1628,14 @@
         "map": "Bind",
         "pick": 0,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 19,
+        "roundsWon": 6,
+        "roundPct": 0.316,
+        "atkPct": 0.25,
+        "defPct": 0.429
       },
       {
         "map": "Breeze",
@@ -1653,7 +1653,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1705,7 +1705,7 @@
       {
         "map": "Lotus",
         "pick": 1,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -1756,29 +1756,29 @@
       },
       {
         "map": "Sunset",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "winPct": 1.0,
-        "rounds": 24,
-        "roundsWon": 13,
-        "roundPct": 0.542,
-        "atkPct": 0.75,
-        "defPct": 0.333
+        "winPct": 0.5,
+        "rounds": 44,
+        "roundsWon": 20,
+        "roundPct": 0.455,
+        "atkPct": 0.625,
+        "defPct": 0.25
       }
     ]
   },
   "NRG": {
     "team": "NRG",
     "teamName": "Not Really Good",
-    "overallAtkPct": 0.639,
-    "overallDefPct": 0.565,
+    "overallAtkPct": 0.667,
+    "overallDefPct": 0.596,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1803,16 +1803,16 @@
       },
       {
         "map": "Bind",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 19,
-        "roundsWon": 13,
+        "rounds": 38,
+        "roundsWon": 26,
         "roundPct": 0.684,
-        "atkPct": 0.75,
-        "defPct": 0.571
+        "atkPct": 0.684,
+        "defPct": 0.684
       },
       {
         "map": "Breeze",
@@ -1921,7 +1921,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1935,14 +1935,14 @@
         "map": "Sunset",
         "pick": 0,
         "ban": 0,
-        "played": 1,
-        "won": 0,
-        "winPct": 0.0,
-        "rounds": 23,
-        "roundsWon": 10,
-        "roundPct": 0.435,
-        "atkPct": 0.25,
-        "defPct": 0.636
+        "played": 2,
+        "won": 1,
+        "winPct": 0.5,
+        "rounds": 43,
+        "roundsWon": 23,
+        "roundPct": 0.535,
+        "atkPct": 0.5,
+        "defPct": 0.565
       }
     ]
   },

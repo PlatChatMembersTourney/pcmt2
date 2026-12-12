@@ -14,6 +14,19 @@
       "rndDiff": 12
     },
     {
+      "abbr": "NRG",
+      "name": "Not Really Good",
+      "matchW": 2,
+      "matchL": 0,
+      "mapW": 4,
+      "mapL": 1,
+      "rndW": 62,
+      "rndL": 36,
+      "rank": 2,
+      "mapDiff": 3,
+      "rndDiff": 26
+    },
+    {
       "abbr": "SRG",
       "name": "Shaymins Really Good",
       "matchW": 2,
@@ -22,7 +35,7 @@
       "mapL": 1,
       "rndW": 65,
       "rndL": 47,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": 3,
       "rndDiff": 18
     },
@@ -35,7 +48,7 @@
       "mapL": 2,
       "rndW": 57,
       "rndL": 51,
-      "rank": 3,
+      "rank": 4,
       "mapDiff": 1,
       "rndDiff": 6
     },
@@ -43,14 +56,14 @@
       "abbr": "NBR",
       "name": "Namebrand Ramyeon",
       "matchW": 1,
-      "matchL": 0,
+      "matchL": 1,
       "mapW": 2,
-      "mapL": 1,
-      "rndW": 34,
-      "rndL": 29,
-      "rank": 4,
-      "mapDiff": 1,
-      "rndDiff": 5
+      "mapL": 3,
+      "rndW": 47,
+      "rndL": 55,
+      "rank": 5,
+      "mapDiff": -1,
+      "rndDiff": -8
     },
     {
       "abbr": "DEI",
@@ -61,7 +74,7 @@
       "mapL": 0,
       "rndW": 26,
       "rndL": 11,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": 2,
       "rndDiff": 15
     },
@@ -74,22 +87,9 @@
       "mapL": 0,
       "rndW": 29,
       "rndL": 20,
-      "rank": 6,
+      "rank": 7,
       "mapDiff": 2,
       "rndDiff": 9
-    },
-    {
-      "abbr": "NRG",
-      "name": "Not Really Good",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 1,
-      "rndW": 36,
-      "rndL": 23,
-      "rank": 7,
-      "mapDiff": 1,
-      "rndDiff": 13
     },
     {
       "abbr": "WBG",
@@ -319,30 +319,30 @@
   ],
   "Group C": [
     {
+      "abbr": "NRG",
+      "name": "Not Really Good",
+      "matchW": 2,
+      "matchL": 0,
+      "mapW": 4,
+      "mapL": 1,
+      "rndW": 62,
+      "rndL": 36,
+      "rank": 1,
+      "mapDiff": 3,
+      "rndDiff": 26
+    },
+    {
       "abbr": "NBR",
       "name": "Namebrand Ramyeon",
       "matchW": 1,
-      "matchL": 0,
+      "matchL": 1,
       "mapW": 2,
-      "mapL": 1,
-      "rndW": 34,
-      "rndL": 29,
-      "rank": 1,
-      "mapDiff": 1,
-      "rndDiff": 5
-    },
-    {
-      "abbr": "NRG",
-      "name": "Not Really Good",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 1,
-      "rndW": 36,
-      "rndL": 23,
+      "mapL": 3,
+      "rndW": 47,
+      "rndL": 55,
       "rank": 2,
-      "mapDiff": 1,
-      "rndDiff": 13
+      "mapDiff": -1,
+      "rndDiff": -8
     },
     {
       "abbr": "PRX",
