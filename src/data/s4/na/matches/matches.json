@@ -1,5 +1,22 @@
 [
   {
+    "id": "nbr-vs-prx-s4-group-c-2026-12-20",
+    "team1": "NBR",
+    "team2": "PRX",
+    "team1Name": "Namebrand Ramyeon",
+    "team2Name": "Perfect RetaXe",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-20T20:00:00Z",
+    "stage": "Group C",
+    "winChance": {
+      "team1": 0.466,
+      "team2": 0.534
+    }
+  },
+  {
     "id": "blg-vs-xlg-s4-group-d-2026-12-20",
     "team1": "BLG",
     "team2": "XLG",
