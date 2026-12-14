@@ -4,10 +4,2310 @@
   "team2": "EDM",
   "team1Name": "Doofenshmirtz Evil Inc.",
   "team2Name": "Everybody Dance Meow",
-  "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score1": 1,
+  "score2": 2,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-14T00:30:00Z",
-  "stage": "Group B"
+  "stage": "Group B",
+  "veto": "EDM bans Bind, DEI bans Haven, EDM picks Sunset, DEI picks Lotus, EDM bans Corrode, DEI bans Summit, Abyss remains",
+  "maps": [
+    {
+      "name": "Sunset",
+      "score1": 18,
+      "score2": 16
+    },
+    {
+      "name": "Lotus",
+      "score1": 6,
+      "score2": 13
+    },
+    {
+      "name": "Abyss",
+      "score1": 11,
+      "score2": 13
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "DEI",
+      "teamName": "Doofenshmirtz Evil Inc.",
+      "players": [
+        {
+          "Player": "haych",
+          "R1.0": 1.453,
+          "ACS": 320,
+          "K": 86,
+          "D": 51,
+          "A": 21,
+          "PlusMinus": 35,
+          "KAST": 0.727,
+          "ADR": 217.5,
+          "HS%": 0.348,
+          "FK": 18,
+          "FD": 12,
+          "PlusMinus2": 6
+        },
+        {
+          "Player": "slow",
+          "R1.0": 0.992,
+          "ACS": 194,
+          "K": 54,
+          "D": 54,
+          "A": 24,
+          "PlusMinus": 0,
+          "KAST": 0.766,
+          "ADR": 122.6,
+          "HS%": 0.226,
+          "FK": 2,
+          "FD": 3,
+          "PlusMinus2": -1
+        },
+        {
+          "Player": "snowfall",
+          "R1.0": 0.966,
+          "ACS": 191,
+          "K": 53,
+          "D": 59,
+          "A": 26,
+          "PlusMinus": -6,
+          "KAST": 0.792,
+          "ADR": 120.6,
+          "HS%": 0.361,
+          "FK": 5,
+          "FD": 10,
+          "PlusMinus2": -5
+        },
+        {
+          "Player": "LazyNotTired",
+          "R1.0": 0.951,
+          "ACS": 200,
+          "K": 51,
+          "D": 59,
+          "A": 27,
+          "PlusMinus": -8,
+          "KAST": 0.688,
+          "ADR": 132.0,
+          "HS%": 0.288,
+          "FK": 5,
+          "FD": 4,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "teklo",
+          "R1.0": 0.609,
+          "ACS": 119,
+          "K": 30,
+          "D": 63,
+          "A": 20,
+          "PlusMinus": -33,
+          "KAST": 0.598,
+          "ADR": 83.7,
+          "HS%": 0.195,
+          "FK": 6,
+          "FD": 12,
+          "PlusMinus2": -6
+        }
+      ]
+    },
+    {
+      "team": "EDM",
+      "teamName": "Everybody Dance Meow",
+      "players": [
+        {
+          "Player": "james",
+          "R1.0": 1.518,
+          "ACS": 314,
+          "K": 87,
+          "D": 52,
+          "A": 38,
+          "PlusMinus": 35,
+          "KAST": 0.753,
+          "ADR": 219.5,
+          "HS%": 0.424,
+          "FK": 9,
+          "FD": 9,
+          "PlusMinus2": 0
+        },
+        {
+          "Player": "jaypee",
+          "R1.0": 1.191,
+          "ACS": 252,
+          "K": 65,
+          "D": 57,
+          "A": 28,
+          "PlusMinus": 8,
+          "KAST": 0.753,
+          "ADR": 174.3,
+          "HS%": 0.304,
+          "FK": 16,
+          "FD": 9,
+          "PlusMinus2": 7
+        },
+        {
+          "Player": "li",
+          "R1.0": 0.895,
+          "ACS": 169,
+          "K": 48,
+          "D": 51,
+          "A": 19,
+          "PlusMinus": -3,
+          "KAST": 0.714,
+          "ADR": 106.5,
+          "HS%": 0.195,
+          "FK": 8,
+          "FD": 4,
+          "PlusMinus2": 4
+        },
+        {
+          "Player": "corina",
+          "R1.0": 0.891,
+          "ACS": 176,
+          "K": 47,
+          "D": 61,
+          "A": 32,
+          "PlusMinus": -14,
+          "KAST": 0.688,
+          "ADR": 117.9,
+          "HS%": 0.269,
+          "FK": 7,
+          "FD": 7,
+          "PlusMinus2": 0
+        },
+        {
+          "Player": "hascan",
+          "R1.0": 0.788,
+          "ACS": 145,
+          "K": 39,
+          "D": 53,
+          "A": 26,
+          "PlusMinus": -14,
+          "KAST": 0.662,
+          "ADR": 92.0,
+          "HS%": 0.19,
+          "FK": 1,
+          "FD": 7,
+          "PlusMinus2": -6
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Sunset",
+      "score1": 18,
+      "score2": 16,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 25,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 26,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 27,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 28,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 29,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 30,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 31,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 32,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 33,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 34,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "DEI",
+          "teamName": "Doofenshmirtz Evil Inc.",
+          "players": [
+            {
+              "Player": "haych",
+              "Agent": "Reyna",
+              "R1.0": 1.771,
+              "ACS": 407,
+              "K": 48,
+              "D": 22,
+              "A": 8,
+              "PlusMinus": 26,
+              "KAST": 0.824,
+              "ADR": 268.6,
+              "HS%": 0.323,
+              "FK": 13,
+              "FD": 5,
+              "PlusMinus2": 8
+            },
+            {
+              "Player": "snowfall",
+              "Agent": "Deadlock",
+              "R1.0": 1.097,
+              "ACS": 229,
+              "K": 28,
+              "D": 26,
+              "A": 10,
+              "PlusMinus": 2,
+              "KAST": 0.824,
+              "ADR": 143.1,
+              "HS%": 0.41,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "slow",
+              "Agent": "Omen",
+              "R1.0": 0.989,
+              "ACS": 174,
+              "K": 22,
+              "D": 22,
+              "A": 15,
+              "PlusMinus": 0,
+              "KAST": 0.794,
+              "ADR": 108.6,
+              "HS%": 0.197,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "LazyNotTired",
+              "Agent": "Fade",
+              "R1.0": 0.885,
+              "ACS": 184,
+              "K": 21,
+              "D": 26,
+              "A": 10,
+              "PlusMinus": -5,
+              "KAST": 0.676,
+              "ADR": 121.8,
+              "HS%": 0.345,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "teklo",
+              "Agent": "Waylay",
+              "R1.0": 0.759,
+              "ACS": 139,
+              "K": 17,
+              "D": 26,
+              "A": 8,
+              "PlusMinus": -9,
+              "KAST": 0.706,
+              "ADR": 99.0,
+              "HS%": 0.255,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            }
+          ]
+        },
+        {
+          "team": "EDM",
+          "teamName": "Everybody Dance Meow",
+          "players": [
+            {
+              "Player": "james",
+              "Agent": "Omen",
+              "R1.0": 1.405,
+              "ACS": 301,
+              "K": 37,
+              "D": 26,
+              "A": 16,
+              "PlusMinus": 11,
+              "KAST": 0.706,
+              "ADR": 207.1,
+              "HS%": 0.391,
+              "FK": 3,
+              "FD": 6,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "jaypee",
+              "Agent": "Hush",
+              "R1.0": 1.019,
+              "ACS": 210,
+              "K": 22,
+              "D": 27,
+              "A": 16,
+              "PlusMinus": -5,
+              "KAST": 0.765,
+              "ADR": 146.9,
+              "HS%": 0.362,
+              "FK": 6,
+              "FD": 3,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "corina",
+              "Agent": "Neon",
+              "R1.0": 0.913,
+              "ACS": 188,
+              "K": 22,
+              "D": 29,
+              "A": 17,
+              "PlusMinus": -7,
+              "KAST": 0.676,
+              "ADR": 123.4,
+              "HS%": 0.232,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "li",
+              "Agent": "Cypher",
+              "R1.0": 0.893,
+              "ACS": 175,
+              "K": 22,
+              "D": 26,
+              "A": 14,
+              "PlusMinus": -4,
+              "KAST": 0.676,
+              "ADR": 107.8,
+              "HS%": 0.182,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "hascan",
+              "Agent": "Fade",
+              "R1.0": 0.774,
+              "ACS": 157,
+              "K": 19,
+              "D": 28,
+              "A": 12,
+              "PlusMinus": -9,
+              "KAST": 0.676,
+              "ADR": 95.4,
+              "HS%": 0.127,
+              "FK": 1,
+              "FD": 4,
+              "PlusMinus2": -3
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "haych",
+                "Agent": "Reyna",
+                "R1.0": 1.707,
+                "ACS": 372,
+                "K": 23,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": 13,
+                "KAST": 0.765,
+                "ADR": 253.1,
+                "HS%": 0.303,
+                "FK": 6,
+                "FD": 3,
+                "PlusMinus2": 3,
+                "Rounds": 17
+              },
+              {
+                "Player": "snowfall",
+                "Agent": "Deadlock",
+                "R1.0": 1.335,
+                "ACS": 279,
+                "K": 18,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": 5,
+                "KAST": 0.882,
+                "ADR": 174.1,
+                "HS%": 0.368,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "slow",
+                "Agent": "Omen",
+                "R1.0": 1.253,
+                "ACS": 204,
+                "K": 14,
+                "D": 8,
+                "A": 8,
+                "PlusMinus": 6,
+                "KAST": 0.882,
+                "ADR": 131.2,
+                "HS%": 0.171,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 17
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Fade",
+                "R1.0": 1.042,
+                "ACS": 212,
+                "K": 11,
+                "D": 12,
+                "A": 9,
+                "PlusMinus": -1,
+                "KAST": 0.765,
+                "ADR": 135.4,
+                "HS%": 0.355,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 0.776,
+                "ACS": 147,
+                "K": 8,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": -5,
+                "KAST": 0.706,
+                "ADR": 106.9,
+                "HS%": 0.212,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 17
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "james",
+                "Agent": "Omen",
+                "R1.0": 1.637,
+                "ACS": 325,
+                "K": 21,
+                "D": 12,
+                "A": 10,
+                "PlusMinus": 9,
+                "KAST": 0.765,
+                "ADR": 239.1,
+                "HS%": 0.431,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 17
+              },
+              {
+                "Player": "li",
+                "Agent": "Cypher",
+                "R1.0": 1.106,
+                "ACS": 214,
+                "K": 14,
+                "D": 11,
+                "A": 8,
+                "PlusMinus": 3,
+                "KAST": 0.765,
+                "ADR": 117.6,
+                "HS%": 0.19,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 17
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Hush",
+                "R1.0": 1.078,
+                "ACS": 221,
+                "K": 12,
+                "D": 12,
+                "A": 8,
+                "PlusMinus": 0,
+                "KAST": 0.647,
+                "ADR": 156.9,
+                "HS%": 0.31,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1,
+                "Rounds": 17
+              },
+              {
+                "Player": "corina",
+                "Agent": "Neon",
+                "R1.0": 1.036,
+                "ACS": 206,
+                "K": 12,
+                "D": 14,
+                "A": 10,
+                "PlusMinus": -2,
+                "KAST": 0.765,
+                "ADR": 135.4,
+                "HS%": 0.222,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 17
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Fade",
+                "R1.0": 0.781,
+                "ACS": 132,
+                "K": 7,
+                "D": 13,
+                "A": 10,
+                "PlusMinus": -6,
+                "KAST": 0.765,
+                "ADR": 87.4,
+                "HS%": 0.154,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 17
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "haych",
+                "Agent": "Reyna",
+                "R1.0": 1.835,
+                "ACS": 442,
+                "K": 25,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": 13,
+                "KAST": 0.882,
+                "ADR": 284.2,
+                "HS%": 0.344,
+                "FK": 7,
+                "FD": 2,
+                "PlusMinus2": 5,
+                "Rounds": 17
+              },
+              {
+                "Player": "snowfall",
+                "Agent": "Deadlock",
+                "R1.0": 0.859,
+                "ACS": 179,
+                "K": 10,
+                "D": 13,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.765,
+                "ADR": 112.1,
+                "HS%": 0.478,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 17
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 0.742,
+                "ACS": 131,
+                "K": 9,
+                "D": 13,
+                "A": 3,
+                "PlusMinus": -4,
+                "KAST": 0.706,
+                "ADR": 91.0,
+                "HS%": 0.318,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Fade",
+                "R1.0": 0.728,
+                "ACS": 155,
+                "K": 10,
+                "D": 14,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.588,
+                "ADR": 108.2,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "slow",
+                "Agent": "Omen",
+                "R1.0": 0.725,
+                "ACS": 144,
+                "K": 8,
+                "D": 14,
+                "A": 7,
+                "PlusMinus": -6,
+                "KAST": 0.706,
+                "ADR": 85.9,
+                "HS%": 0.233,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 17
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "james",
+                "Agent": "Omen",
+                "R1.0": 1.174,
+                "ACS": 277,
+                "K": 16,
+                "D": 14,
+                "A": 6,
+                "PlusMinus": 2,
+                "KAST": 0.647,
+                "ADR": 175.1,
+                "HS%": 0.341,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0,
+                "Rounds": 17
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Hush",
+                "R1.0": 0.96,
+                "ACS": 199,
+                "K": 10,
+                "D": 15,
+                "A": 8,
+                "PlusMinus": -5,
+                "KAST": 0.882,
+                "ADR": 136.9,
+                "HS%": 0.444,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 17
+              },
+              {
+                "Player": "corina",
+                "Agent": "Neon",
+                "R1.0": 0.791,
+                "ACS": 171,
+                "K": 10,
+                "D": 15,
+                "A": 7,
+                "PlusMinus": -5,
+                "KAST": 0.588,
+                "ADR": 111.4,
+                "HS%": 0.243,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Fade",
+                "R1.0": 0.768,
+                "ACS": 183,
+                "K": 12,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.588,
+                "ADR": 103.4,
+                "HS%": 0.108,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              },
+              {
+                "Player": "li",
+                "Agent": "Cypher",
+                "R1.0": 0.679,
+                "ACS": 136,
+                "K": 8,
+                "D": 15,
+                "A": 6,
+                "PlusMinus": -7,
+                "KAST": 0.588,
+                "ADR": 97.9,
+                "HS%": 0.171,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 17
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lotus",
+      "score1": 6,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "DEI",
+          "teamName": "Doofenshmirtz Evil Inc.",
+          "players": [
+            {
+              "Player": "haych",
+              "Agent": "Vyse",
+              "R1.0": 1.141,
+              "ACS": 266,
+              "K": 18,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": 3,
+              "KAST": 0.579,
+              "ADR": 180.7,
+              "HS%": 0.45,
+              "FK": 3,
+              "FD": 5,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "snowfall",
+              "Agent": "Breach",
+              "R1.0": 0.845,
+              "ACS": 146,
+              "K": 10,
+              "D": 16,
+              "A": 11,
+              "PlusMinus": -6,
+              "KAST": 0.842,
+              "ADR": 92.6,
+              "HS%": 0.296,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "slow",
+              "Agent": "Omen",
+              "R1.0": 0.823,
+              "ACS": 162,
+              "K": 11,
+              "D": 15,
+              "A": 6,
+              "PlusMinus": -4,
+              "KAST": 0.684,
+              "ADR": 107.1,
+              "HS%": 0.286,
+              "FK": 0,
+              "FD": 0,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "LazyNotTired",
+              "Agent": "Fade",
+              "R1.0": 0.799,
+              "ACS": 172,
+              "K": 11,
+              "D": 16,
+              "A": 7,
+              "PlusMinus": -5,
+              "KAST": 0.632,
+              "ADR": 108.1,
+              "HS%": 0.257,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "teklo",
+              "Agent": "Yoru",
+              "R1.0": 0.572,
+              "ACS": 134,
+              "K": 8,
+              "D": 17,
+              "A": 5,
+              "PlusMinus": -9,
+              "KAST": 0.474,
+              "ADR": 90.5,
+              "HS%": 0.158,
+              "FK": 2,
+              "FD": 4,
+              "PlusMinus2": -2
+            }
+          ]
+        },
+        {
+          "team": "EDM",
+          "teamName": "Everybody Dance Meow",
+          "players": [
+            {
+              "Player": "james",
+              "Agent": "Omen",
+              "R1.0": 1.436,
+              "ACS": 255,
+              "K": 19,
+              "D": 10,
+              "A": 12,
+              "PlusMinus": 9,
+              "KAST": 0.684,
+              "ADR": 185.5,
+              "HS%": 0.5,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "corina",
+              "Agent": "Neon",
+              "R1.0": 1.297,
+              "ACS": 259,
+              "K": 18,
+              "D": 13,
+              "A": 8,
+              "PlusMinus": 5,
+              "KAST": 0.842,
+              "ADR": 168.2,
+              "HS%": 0.286,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "jaypee",
+              "Agent": "Raze",
+              "R1.0": 1.203,
+              "ACS": 244,
+              "K": 16,
+              "D": 14,
+              "A": 6,
+              "PlusMinus": 2,
+              "KAST": 0.737,
+              "ADR": 185.4,
+              "HS%": 0.275,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "li",
+              "Agent": "Chamber",
+              "R1.0": 1.068,
+              "ACS": 218,
+              "K": 15,
+              "D": 11,
+              "A": 1,
+              "PlusMinus": 4,
+              "KAST": 0.684,
+              "ADR": 146.4,
+              "HS%": 0.259,
+              "FK": 6,
+              "FD": 1,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "hascan",
+              "Agent": "Fade",
+              "R1.0": 1.022,
+              "ACS": 170,
+              "K": 11,
+              "D": 10,
+              "A": 11,
+              "PlusMinus": 1,
+              "KAST": 0.737,
+              "ADR": 110.2,
+              "HS%": 0.262,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "haych",
+                "Agent": "Vyse",
+                "R1.0": 1.087,
+                "ACS": 263,
+                "K": 11,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.583,
+                "ADR": 164.9,
+                "HS%": 0.4,
+                "FK": 2,
+                "FD": 5,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "slow",
+                "Agent": "Omen",
+                "R1.0": 0.748,
+                "ACS": 176,
+                "K": 7,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": -5,
+                "KAST": 0.667,
+                "ADR": 113.2,
+                "HS%": 0.292,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "snowfall",
+                "Agent": "Breach",
+                "R1.0": 0.561,
+                "ACS": 86,
+                "K": 4,
+                "D": 12,
+                "A": 6,
+                "PlusMinus": -8,
+                "KAST": 0.833,
+                "ADR": 57.2,
+                "HS%": 0.273,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Fade",
+                "R1.0": 0.539,
+                "ACS": 141,
+                "K": 5,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": -7,
+                "KAST": 0.583,
+                "ADR": 83.9,
+                "HS%": 0.13,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Yoru",
+                "R1.0": 0.478,
+                "ACS": 117,
+                "K": 4,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": -8,
+                "KAST": 0.417,
+                "ADR": 91.2,
+                "HS%": 0.148,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "corina",
+                "Agent": "Neon",
+                "R1.0": 1.151,
+                "ACS": 282,
+                "K": 6,
+                "D": 6,
+                "A": 2,
+                "PlusMinus": 0,
+                "KAST": 0.714,
+                "ADR": 187.9,
+                "HS%": 0.304,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Raze",
+                "R1.0": 0.856,
+                "ACS": 162,
+                "K": 5,
+                "D": 5,
+                "A": 0,
+                "PlusMinus": 0,
+                "KAST": 0.429,
+                "ADR": 138.3,
+                "HS%": 0.455,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 7
+              },
+              {
+                "Player": "li",
+                "Agent": "Chamber",
+                "R1.0": 0.778,
+                "ACS": 163,
+                "K": 4,
+                "D": 5,
+                "A": 0,
+                "PlusMinus": -1,
+                "KAST": 0.714,
+                "ADR": 102.7,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Fade",
+                "R1.0": 0.732,
+                "ACS": 166,
+                "K": 3,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": -3,
+                "KAST": 0.714,
+                "ADR": 101.1,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              },
+              {
+                "Player": "james",
+                "Agent": "Omen",
+                "R1.0": 0.665,
+                "ACS": 136,
+                "K": 3,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.429,
+                "ADR": 85.4,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 7
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "snowfall",
+                "Agent": "Breach",
+                "R1.0": 1.331,
+                "ACS": 248,
+                "K": 6,
+                "D": 4,
+                "A": 5,
+                "PlusMinus": 2,
+                "KAST": 0.857,
+                "ADR": 153.3,
+                "HS%": 0.312,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Fade",
+                "R1.0": 1.244,
+                "ACS": 226,
+                "K": 6,
+                "D": 4,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.714,
+                "ADR": 149.6,
+                "HS%": 0.5,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              },
+              {
+                "Player": "haych",
+                "Agent": "Vyse",
+                "R1.0": 1.231,
+                "ACS": 270,
+                "K": 7,
+                "D": 5,
+                "A": 0,
+                "PlusMinus": 2,
+                "KAST": 0.571,
+                "ADR": 207.7,
+                "HS%": 0.533,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              },
+              {
+                "Player": "slow",
+                "Agent": "Omen",
+                "R1.0": 0.952,
+                "ACS": 138,
+                "K": 4,
+                "D": 3,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.714,
+                "ADR": 96.4,
+                "HS%": 0.273,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 7
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Yoru",
+                "R1.0": 0.733,
+                "ACS": 163,
+                "K": 4,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.571,
+                "ADR": 89.3,
+                "HS%": 0.182,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 7
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "james",
+                "Agent": "Omen",
+                "R1.0": 1.886,
+                "ACS": 324,
+                "K": 16,
+                "D": 5,
+                "A": 9,
+                "PlusMinus": 11,
+                "KAST": 0.833,
+                "ADR": 243.9,
+                "HS%": 0.567,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Raze",
+                "R1.0": 1.405,
+                "ACS": 292,
+                "K": 11,
+                "D": 9,
+                "A": 6,
+                "PlusMinus": 2,
+                "KAST": 0.917,
+                "ADR": 212.8,
+                "HS%": 0.225,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "corina",
+                "Agent": "Neon",
+                "R1.0": 1.383,
+                "ACS": 245,
+                "K": 12,
+                "D": 7,
+                "A": 6,
+                "PlusMinus": 5,
+                "KAST": 0.917,
+                "ADR": 156.8,
+                "HS%": 0.269,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "li",
+                "Agent": "Chamber",
+                "R1.0": 1.238,
+                "ACS": 251,
+                "K": 11,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": 5,
+                "KAST": 0.667,
+                "ADR": 171.8,
+                "HS%": 0.222,
+                "FK": 5,
+                "FD": 1,
+                "PlusMinus2": 4,
+                "Rounds": 12
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Fade",
+                "R1.0": 1.191,
+                "ACS": 172,
+                "K": 8,
+                "D": 4,
+                "A": 8,
+                "PlusMinus": 4,
+                "KAST": 0.75,
+                "ADR": 115.5,
+                "HS%": 0.333,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Abyss",
+      "score1": 11,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "def",
+          "endType": "Round timer expired"
+        },
+        {
+          "round": 24,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "DEI",
+          "teamName": "Doofenshmirtz Evil Inc.",
+          "players": [
+            {
+              "Player": "haych",
+              "Agent": "Astra",
+              "R1.0": 1.251,
+              "ACS": 241,
+              "K": 20,
+              "D": 14,
+              "A": 10,
+              "PlusMinus": 6,
+              "KAST": 0.708,
+              "ADR": 174.2,
+              "HS%": 0.304,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "LazyNotTired",
+              "Agent": "Sova",
+              "R1.0": 1.165,
+              "ACS": 244,
+              "K": 19,
+              "D": 17,
+              "A": 10,
+              "PlusMinus": 2,
+              "KAST": 0.75,
+              "ADR": 165.5,
+              "HS%": 0.231,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "slow",
+              "Agent": "Phoenix",
+              "R1.0": 1.13,
+              "ACS": 248,
+              "K": 21,
+              "D": 17,
+              "A": 3,
+              "PlusMinus": 4,
+              "KAST": 0.792,
+              "ADR": 154.7,
+              "HS%": 0.22,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "snowfall",
+              "Agent": "Veto",
+              "R1.0": 0.877,
+              "ACS": 174,
+              "K": 15,
+              "D": 17,
+              "A": 5,
+              "PlusMinus": -2,
+              "KAST": 0.708,
+              "ADR": 111.0,
+              "HS%": 0.343,
+              "FK": 2,
+              "FD": 6,
+              "PlusMinus2": -4
+            },
+            {
+              "Player": "teklo",
+              "Agent": "Waylay",
+              "R1.0": 0.425,
+              "ACS": 79,
+              "K": 5,
+              "D": 20,
+              "A": 7,
+              "PlusMinus": -15,
+              "KAST": 0.542,
+              "ADR": 56.5,
+              "HS%": 0.139,
+              "FK": 1,
+              "FD": 4,
+              "PlusMinus2": -3
+            }
+          ]
+        },
+        {
+          "team": "EDM",
+          "teamName": "Everybody Dance Meow",
+          "players": [
+            {
+              "Player": "james",
+              "Agent": "Phoenix",
+              "R1.0": 1.742,
+              "ACS": 380,
+              "K": 31,
+              "D": 16,
+              "A": 10,
+              "PlusMinus": 15,
+              "KAST": 0.875,
+              "ADR": 264.0,
+              "HS%": 0.41,
+              "FK": 4,
+              "FD": 2,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "jaypee",
+              "Agent": "Waylay",
+              "R1.0": 1.424,
+              "ACS": 317,
+              "K": 27,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": 11,
+              "KAST": 0.75,
+              "ADR": 204.2,
+              "HS%": 0.244,
+              "FK": 9,
+              "FD": 4,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "li",
+              "Agent": "Harbor",
+              "R1.0": 0.762,
+              "ACS": 123,
+              "K": 11,
+              "D": 14,
+              "A": 4,
+              "PlusMinus": -3,
+              "KAST": 0.792,
+              "ADR": 73.2,
+              "HS%": 0.162,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "hascan",
+              "Agent": "Sova",
+              "R1.0": 0.622,
+              "ACS": 108,
+              "K": 9,
+              "D": 15,
+              "A": 3,
+              "PlusMinus": -6,
+              "KAST": 0.583,
+              "ADR": 72.7,
+              "HS%": 0.222,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "corina",
+              "Agent": "Vyse",
+              "R1.0": 0.536,
+              "ACS": 94,
+              "K": 7,
+              "D": 19,
+              "A": 7,
+              "PlusMinus": -12,
+              "KAST": 0.583,
+              "ADR": 70.2,
+              "HS%": 0.308,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "slow",
+                "Agent": "Phoenix",
+                "R1.0": 1.532,
+                "ACS": 333,
+                "K": 15,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 7,
+                "KAST": 1.0,
+                "ADR": 203.9,
+                "HS%": 0.2,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Sova",
+                "R1.0": 1.422,
+                "ACS": 272,
+                "K": 12,
+                "D": 7,
+                "A": 5,
+                "PlusMinus": 5,
+                "KAST": 0.917,
+                "ADR": 180.2,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "haych",
+                "Agent": "Astra",
+                "R1.0": 1.228,
+                "ACS": 222,
+                "K": 9,
+                "D": 6,
+                "A": 6,
+                "PlusMinus": 3,
+                "KAST": 0.833,
+                "ADR": 145.9,
+                "HS%": 0.28,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "snowfall",
+                "Agent": "Veto",
+                "R1.0": 0.95,
+                "ACS": 180,
+                "K": 8,
+                "D": 8,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.75,
+                "ADR": 114.8,
+                "HS%": 0.35,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 0.574,
+                "ACS": 98,
+                "K": 3,
+                "D": 10,
+                "A": 5,
+                "PlusMinus": -7,
+                "KAST": 0.667,
+                "ADR": 80.1,
+                "HS%": 0.087,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "james",
+                "Agent": "Phoenix",
+                "R1.0": 1.925,
+                "ACS": 397,
+                "K": 17,
+                "D": 6,
+                "A": 6,
+                "PlusMinus": 11,
+                "KAST": 0.917,
+                "ADR": 267.9,
+                "HS%": 0.5,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Waylay",
+                "R1.0": 1.716,
+                "ACS": 384,
+                "K": 16,
+                "D": 7,
+                "A": 5,
+                "PlusMinus": 9,
+                "KAST": 0.75,
+                "ADR": 245.6,
+                "HS%": 0.289,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3,
+                "Rounds": 12
+              },
+              {
+                "Player": "li",
+                "Agent": "Harbor",
+                "R1.0": 0.909,
+                "ACS": 119,
+                "K": 6,
+                "D": 5,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.917,
+                "ADR": 63.2,
+                "HS%": 0.133,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Sova",
+                "R1.0": 0.562,
+                "ACS": 85,
+                "K": 4,
+                "D": 6,
+                "A": 0,
+                "PlusMinus": -2,
+                "KAST": 0.5,
+                "ADR": 57.9,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "corina",
+                "Agent": "Vyse",
+                "R1.0": 0.514,
+                "ACS": 78,
+                "K": 3,
+                "D": 9,
+                "A": 6,
+                "PlusMinus": -6,
+                "KAST": 0.583,
+                "ADR": 44.5,
+                "HS%": 0.6,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "DEI",
+            "teamName": "Doofenshmirtz Evil Inc.",
+            "players": [
+              {
+                "Player": "haych",
+                "Agent": "Astra",
+                "R1.0": 1.273,
+                "ACS": 260,
+                "K": 11,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 3,
+                "KAST": 0.583,
+                "ADR": 202.6,
+                "HS%": 0.323,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "LazyNotTired",
+                "Agent": "Sova",
+                "R1.0": 0.908,
+                "ACS": 216,
+                "K": 7,
+                "D": 10,
+                "A": 5,
+                "PlusMinus": -3,
+                "KAST": 0.583,
+                "ADR": 150.9,
+                "HS%": 0.208,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "snowfall",
+                "Agent": "Veto",
+                "R1.0": 0.804,
+                "ACS": 168,
+                "K": 7,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 107.2,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "slow",
+                "Agent": "Phoenix",
+                "R1.0": 0.728,
+                "ACS": 163,
+                "K": 6,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.583,
+                "ADR": 105.5,
+                "HS%": 0.263,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "teklo",
+                "Agent": "Waylay",
+                "R1.0": 0.275,
+                "ACS": 59,
+                "K": 2,
+                "D": 10,
+                "A": 2,
+                "PlusMinus": -8,
+                "KAST": 0.417,
+                "ADR": 32.8,
+                "HS%": 0.231,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "EDM",
+            "teamName": "Everybody Dance Meow",
+            "players": [
+              {
+                "Player": "james",
+                "Agent": "Phoenix",
+                "R1.0": 1.56,
+                "ACS": 362,
+                "K": 14,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 260.1,
+                "HS%": 0.333,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "jaypee",
+                "Agent": "Waylay",
+                "R1.0": 1.133,
+                "ACS": 249,
+                "K": 11,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 162.8,
+                "HS%": 0.189,
+                "FK": 4,
+                "FD": 2,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "hascan",
+                "Agent": "Sova",
+                "R1.0": 0.682,
+                "ACS": 132,
+                "K": 5,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 87.5,
+                "HS%": 0.2,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "li",
+                "Agent": "Harbor",
+                "R1.0": 0.614,
+                "ACS": 127,
+                "K": 5,
+                "D": 9,
+                "A": 0,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 83.1,
+                "HS%": 0.182,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "corina",
+                "Agent": "Vyse",
+                "R1.0": 0.557,
+                "ACS": 111,
+                "K": 4,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": -6,
+                "KAST": 0.583,
+                "ADR": 95.9,
+                "HS%": 0.238,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=Ojl65YtML98"
 }

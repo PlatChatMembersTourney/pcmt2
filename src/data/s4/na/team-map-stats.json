@@ -356,21 +356,21 @@
   "DEI": {
     "team": "DEI",
     "teamName": "Doofenshmirtz Evil Inc.",
-    "overallAtkPct": 0.471,
-    "overallDefPct": 0.9,
+    "overallAtkPct": 0.483,
+    "overallDefPct": 0.589,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 24,
+        "roundsWon": 11,
+        "roundPct": 0.458,
+        "atkPct": 0.583,
+        "defPct": 0.333
       },
       {
         "map": "Ascent",
@@ -440,7 +440,7 @@
       {
         "map": "Haven",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -465,16 +465,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "winPct": 1.0,
-        "rounds": 20,
-        "roundsWon": 13,
-        "roundPct": 0.65,
-        "atkPct": 0.417,
-        "defPct": 1.0
+        "winPct": 0.5,
+        "rounds": 39,
+        "roundsWon": 19,
+        "roundPct": 0.487,
+        "atkPct": 0.292,
+        "defPct": 0.8
       },
       {
         "map": "Pearl",
@@ -505,7 +505,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -519,14 +519,14 @@
         "map": "Sunset",
         "pick": 0,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 17,
-        "roundsWon": 13,
-        "roundPct": 0.765,
-        "atkPct": 0.6,
-        "defPct": 0.833
+        "rounds": 51,
+        "roundsWon": 31,
+        "roundPct": 0.608,
+        "atkPct": 0.636,
+        "defPct": 0.586
       }
     ]
   },
@@ -887,21 +887,21 @@
   "EDM": {
     "team": "EDM",
     "teamName": "Everybody Dance Meow",
-    "overallAtkPct": 0.591,
-    "overallDefPct": 0.593,
+    "overallAtkPct": 0.586,
+    "overallDefPct": 0.544,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 24,
+        "roundsWon": 13,
+        "roundPct": 0.542,
+        "atkPct": 0.667,
+        "defPct": 0.417
       },
       {
         "map": "Ascent",
@@ -919,7 +919,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -945,7 +945,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 1,
         "winPct": 1.0,
@@ -998,14 +998,14 @@
         "map": "Lotus",
         "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 19,
-        "roundsWon": 13,
+        "rounds": 38,
+        "roundsWon": 26,
         "roundPct": 0.684,
-        "atkPct": 0.857,
-        "defPct": 0.583
+        "atkPct": 0.643,
+        "defPct": 0.708
       },
       {
         "map": "Pearl",
@@ -1048,16 +1048,16 @@
       },
       {
         "map": "Sunset",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 34,
+        "roundsWon": 16,
+        "roundPct": 0.471,
+        "atkPct": 0.588,
+        "defPct": 0.353
       }
     ]
   },
