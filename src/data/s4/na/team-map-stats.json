@@ -179,8 +179,8 @@
   "CR": {
     "team": "CR",
     "teamName": "CRazy Zigzagoon",
-    "overallAtkPct": 0.407,
-    "overallDefPct": 0.409,
+    "overallAtkPct": 0.353,
+    "overallDefPct": 0.405,
     "maps": [
       {
         "map": "Abyss",
@@ -236,16 +236,16 @@
       },
       {
         "map": "Corrode",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 30,
-        "roundsWon": 14,
-        "roundPct": 0.467,
-        "atkPct": 0.4,
-        "defPct": 0.533
+        "rounds": 52,
+        "roundsWon": 23,
+        "roundPct": 0.442,
+        "atkPct": 0.333,
+        "defPct": 0.56
       },
       {
         "map": "Fracture",
@@ -290,14 +290,14 @@
         "map": "Lotus",
         "pick": 0,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 19,
-        "roundsWon": 6,
-        "roundPct": 0.316,
-        "atkPct": 0.417,
-        "defPct": 0.143
+        "rounds": 36,
+        "roundsWon": 10,
+        "roundPct": 0.278,
+        "atkPct": 0.375,
+        "defPct": 0.083
       },
       {
         "map": "Pearl",
@@ -328,7 +328,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -341,7 +341,7 @@
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -710,13 +710,13 @@
   "EDG": {
     "team": "EDG",
     "teamName": "EggheaD Gaming",
-    "overallAtkPct": 0.1,
-    "overallDefPct": 0.529,
+    "overallAtkPct": 0.314,
+    "overallDefPct": 0.634,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -742,7 +742,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -769,14 +769,14 @@
         "map": "Corrode",
         "pick": 0,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 22,
+        "roundsWon": 13,
+        "roundPct": 0.591,
+        "atkPct": 0.4,
+        "defPct": 0.75
       },
       {
         "map": "Fracture",
@@ -819,16 +819,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 1,
-        "won": 0,
-        "winPct": 0.0,
-        "rounds": 20,
-        "roundsWon": 7,
-        "roundPct": 0.35,
-        "atkPct": 0.0,
-        "defPct": 0.583
+        "played": 2,
+        "won": 1,
+        "winPct": 0.5,
+        "rounds": 37,
+        "roundsWon": 20,
+        "roundPct": 0.541,
+        "atkPct": 0.385,
+        "defPct": 0.625
       },
       {
         "map": "Pearl",

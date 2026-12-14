@@ -40,6 +40,19 @@
       "rndDiff": 18
     },
     {
+      "abbr": "DEI",
+      "name": "Doofenshmirtz Evil Inc.",
+      "matchW": 1,
+      "matchL": 0,
+      "mapW": 2,
+      "mapL": 0,
+      "rndW": 26,
+      "rndL": 11,
+      "rank": 4,
+      "mapDiff": 2,
+      "rndDiff": 15
+    },
+    {
       "abbr": "FNC",
       "name": "Freaks Need Caesparz",
       "matchW": 1,
@@ -48,7 +61,7 @@
       "mapL": 2,
       "rndW": 57,
       "rndL": 51,
-      "rank": 4,
+      "rank": 5,
       "mapDiff": 1,
       "rndDiff": 6
     },
@@ -61,22 +74,9 @@
       "mapL": 3,
       "rndW": 47,
       "rndL": 55,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": -1,
       "rndDiff": -8
-    },
-    {
-      "abbr": "DEI",
-      "name": "Doofenshmirtz Evil Inc.",
-      "matchW": 1,
-      "matchL": 0,
-      "mapW": 2,
-      "mapL": 0,
-      "rndW": 26,
-      "rndL": 11,
-      "rank": 6,
-      "mapDiff": 2,
-      "rndDiff": 15
     },
     {
       "abbr": "EDM",
@@ -105,6 +105,19 @@
       "rndDiff": -1
     },
     {
+      "abbr": "EDG",
+      "name": "EggheaD Gaming",
+      "matchW": 1,
+      "matchL": 1,
+      "mapW": 2,
+      "mapL": 2,
+      "rndW": 37,
+      "rndL": 39,
+      "rank": 9,
+      "mapDiff": 0,
+      "rndDiff": -2
+    },
+    {
       "abbr": "PRX",
       "name": "Perfect RetaXe",
       "matchW": 1,
@@ -113,7 +126,7 @@
       "mapL": 3,
       "rndW": 63,
       "rndL": 66,
-      "rank": 9,
+      "rank": 10,
       "mapDiff": 0,
       "rndDiff": -3
     },
@@ -126,7 +139,7 @@
       "mapL": 3,
       "rndW": 52,
       "rndL": 53,
-      "rank": 10,
+      "rank": 11,
       "mapDiff": -1,
       "rndDiff": -1
     },
@@ -139,7 +152,7 @@
       "mapL": 2,
       "rndW": 27,
       "rndL": 33,
-      "rank": 11,
+      "rank": 12,
       "mapDiff": -1,
       "rndDiff": -6
     },
@@ -152,35 +165,9 @@
       "mapL": 2,
       "rndW": 26,
       "rndL": 31,
-      "rank": 12,
-      "mapDiff": -2,
-      "rndDiff": -5
-    },
-    {
-      "abbr": "CR",
-      "name": "CRazy Zigzagoon",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 20,
-      "rndL": 29,
       "rank": 13,
       "mapDiff": -2,
-      "rndDiff": -9
-    },
-    {
-      "abbr": "EDG",
-      "name": "EggheaD Gaming",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 11,
-      "rndL": 26,
-      "rank": 14,
-      "mapDiff": -2,
-      "rndDiff": -15
+      "rndDiff": -5
     },
     {
       "abbr": "DRX",
@@ -191,9 +178,22 @@
       "mapL": 4,
       "rndW": 55,
       "rndL": 70,
-      "rank": 15,
+      "rank": 14,
       "mapDiff": -2,
       "rndDiff": -15
+    },
+    {
+      "abbr": "CR",
+      "name": "CRazy Zigzagoon",
+      "matchW": 0,
+      "matchL": 2,
+      "mapW": 0,
+      "mapL": 4,
+      "rndW": 33,
+      "rndL": 55,
+      "rank": 15,
+      "mapDiff": -4,
+      "rndDiff": -22
     },
     {
       "abbr": "LOUD",
@@ -291,30 +291,30 @@
       "rndDiff": 9
     },
     {
+      "abbr": "EDG",
+      "name": "EggheaD Gaming",
+      "matchW": 1,
+      "matchL": 1,
+      "mapW": 2,
+      "mapL": 2,
+      "rndW": 37,
+      "rndL": 39,
+      "rank": 3,
+      "mapDiff": 0,
+      "rndDiff": -2
+    },
+    {
       "abbr": "CR",
       "name": "CRazy Zigzagoon",
       "matchW": 0,
-      "matchL": 1,
+      "matchL": 2,
       "mapW": 0,
-      "mapL": 2,
-      "rndW": 20,
-      "rndL": 29,
-      "rank": 3,
-      "mapDiff": -2,
-      "rndDiff": -9
-    },
-    {
-      "abbr": "EDG",
-      "name": "EggheaD Gaming",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 11,
-      "rndL": 26,
+      "mapL": 4,
+      "rndW": 33,
+      "rndL": 55,
       "rank": 4,
-      "mapDiff": -2,
-      "rndDiff": -15
+      "mapDiff": -4,
+      "rndDiff": -22
     }
   ],
   "Group C": [
