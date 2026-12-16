@@ -403,17 +403,12 @@
         "pickPct": 0.2
       },
       {
-        "agent": "Tejo",
-        "comps": 1,
-        "pickPct": 0.1
-      },
-      {
         "agent": "Veto",
         "comps": 1,
         "pickPct": 0.1
       },
       {
-        "agent": "Yoru",
+        "agent": "Tejo",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -423,12 +418,17 @@
         "pickPct": 0.1
       },
       {
-        "agent": "Raze",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.1
       },
       {
         "agent": "Skye",
+        "comps": 1,
+        "pickPct": 0.1
+      },
+      {
+        "agent": "Raze",
         "comps": 1,
         "pickPct": 0.1
       },
@@ -547,12 +547,12 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Vyse",
+        "agent": "Neon",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Neon",
+        "agent": "Vyse",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -567,7 +567,7 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Yoru",
+        "agent": "Jett",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -582,7 +582,7 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Jett",
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.5
       }
@@ -689,12 +689,12 @@
         "pickPct": 0.038
       },
       {
-        "agent": "Waylay",
+        "agent": "Reyna",
         "comps": 1,
         "pickPct": 0.038
       },
       {
-        "agent": "Reyna",
+        "agent": "Waylay",
         "comps": 1,
         "pickPct": 0.038
       }
@@ -1067,12 +1067,12 @@
         "pickPct": 0.312
       },
       {
-        "agent": "Yoru",
+        "agent": "Astra",
         "comps": 5,
         "pickPct": 0.312
       },
       {
-        "agent": "Astra",
+        "agent": "Yoru",
         "comps": 5,
         "pickPct": 0.312
       },
@@ -1257,12 +1257,12 @@
         "pickPct": 0.625
       },
       {
-        "agent": "Neon",
+        "agent": "Omen",
         "comps": 9,
         "pickPct": 0.562
       },
       {
-        "agent": "Omen",
+        "agent": "Neon",
         "comps": 9,
         "pickPct": 0.562
       },
