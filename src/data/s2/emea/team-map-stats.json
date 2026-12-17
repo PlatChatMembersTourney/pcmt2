@@ -356,8 +356,8 @@
   "HOT": {
     "team": "HOT",
     "teamName": "Honestly Outrageous Temperatures",
-    "overallAtkPct": 0.522,
-    "overallDefPct": 0.553,
+    "overallAtkPct": 0.51,
+    "overallDefPct": 0.565,
     "maps": [
       {
         "map": "Abyss",
@@ -499,8 +499,8 @@
         "rounds": 46,
         "roundsWon": 25,
         "roundPct": 0.543,
-        "atkPct": 0.591,
-        "defPct": 0.5
+        "atkPct": 0.462,
+        "defPct": 0.65
       },
       {
         "map": "Summit",
@@ -887,8 +887,8 @@
   "NIP": {
     "team": "NIP",
     "teamName": "Name in Progress",
-    "overallAtkPct": 0.502,
-    "overallDefPct": 0.527,
+    "overallAtkPct": 0.488,
+    "overallDefPct": 0.542,
     "maps": [
       {
         "map": "Abyss",
@@ -1030,8 +1030,8 @@
         "rounds": 63,
         "roundsWon": 33,
         "roundPct": 0.524,
-        "atkPct": 0.515,
-        "defPct": 0.533
+        "atkPct": 0.414,
+        "defPct": 0.618
       },
       {
         "map": "Summit",
