@@ -5,16 +5,3577 @@
     "team2": "HOT",
     "team1Name": "Name in Progress",
     "team2Name": "Honestly Outrageous Temperatures",
-    "score1": 0,
-    "score2": 0,
-    "completed": false,
+    "score1": 2,
+    "score2": 3,
+    "completed": true,
     "bestOf": 5,
     "date": "2026-12-16T19:00:00Z",
     "stage": "Playoffs",
-    "winChance": {
-      "team1": 0.424,
-      "team2": 0.576
-    }
+    "veto": "NIP bans Abyss, HOT bans Lotus, NIP picks Ascent, HOT picks Haven, NIP picks Sunset, HOT picks Split, Summit remains",
+    "maps": [
+      {
+        "name": "Ascent",
+        "score1": 13,
+        "score2": 7
+      },
+      {
+        "name": "Haven",
+        "score1": 9,
+        "score2": 13
+      },
+      {
+        "name": "Sunset",
+        "score1": 13,
+        "score2": 5
+      },
+      {
+        "name": "Split",
+        "score1": 7,
+        "score2": 13
+      },
+      {
+        "name": "Summit",
+        "score1": 7,
+        "score2": 13
+      }
+    ],
+    "combinedStats": [
+      {
+        "team": "NIP",
+        "teamName": "Name in Progress",
+        "players": [
+          {
+            "Player": "Kai",
+            "R1.0": 1.391,
+            "ACS": 267,
+            "K": 114,
+            "D": 61,
+            "A": 27,
+            "PlusMinus": 53,
+            "KAST": 0.8,
+            "ADR": 169.5,
+            "HS%": 0.29,
+            "FK": 18,
+            "FD": 7,
+            "PlusMinus2": 11
+          },
+          {
+            "Player": "Jamit",
+            "R1.0": 1.234,
+            "ACS": 239,
+            "K": 100,
+            "D": 70,
+            "A": 23,
+            "PlusMinus": 30,
+            "KAST": 0.76,
+            "ADR": 161.8,
+            "HS%": 0.348,
+            "FK": 9,
+            "FD": 11,
+            "PlusMinus2": -2
+          },
+          {
+            "Player": "goofy",
+            "R1.0": 0.784,
+            "ACS": 117,
+            "K": 46,
+            "D": 61,
+            "A": 24,
+            "PlusMinus": -15,
+            "KAST": 0.775,
+            "ADR": 77.7,
+            "HS%": 0.251,
+            "FK": 1,
+            "FD": 6,
+            "PlusMinus2": -5
+          },
+          {
+            "Player": "MitskiFan",
+            "R1.0": 0.75,
+            "ACS": 132,
+            "K": 52,
+            "D": 80,
+            "A": 31,
+            "PlusMinus": -28,
+            "KAST": 0.73,
+            "ADR": 87.1,
+            "HS%": 0.182,
+            "FK": 7,
+            "FD": 14,
+            "PlusMinus2": -7
+          },
+          {
+            "Player": "jinno",
+            "R1.0": 0.678,
+            "ACS": 110,
+            "K": 41,
+            "D": 73,
+            "A": 33,
+            "PlusMinus": -32,
+            "KAST": 0.7,
+            "ADR": 72.5,
+            "HS%": 0.375,
+            "FK": 1,
+            "FD": 9,
+            "PlusMinus2": -8
+          },
+          {
+            "Player": "otaka",
+            "R1.0": 0.562,
+            "ACS": 85,
+            "K": 5,
+            "D": 15,
+            "A": 6,
+            "PlusMinus": -10,
+            "KAST": 0.7,
+            "ADR": 67.4,
+            "HS%": 0.167,
+            "FK": 0,
+            "FD": 1,
+            "PlusMinus2": -1
+          }
+        ]
+      },
+      {
+        "team": "HOT",
+        "teamName": "Honestly Outrageous Temperatures",
+        "players": [
+          {
+            "Player": "shipty",
+            "R1.0": 1.163,
+            "ACS": 227,
+            "K": 94,
+            "D": 75,
+            "A": 22,
+            "PlusMinus": 19,
+            "KAST": 0.81,
+            "ADR": 149.7,
+            "HS%": 0.308,
+            "FK": 23,
+            "FD": 12,
+            "PlusMinus2": 11
+          },
+          {
+            "Player": "Tonnoman",
+            "R1.0": 1.109,
+            "ACS": 204,
+            "K": 84,
+            "D": 71,
+            "A": 39,
+            "PlusMinus": 13,
+            "KAST": 0.83,
+            "ADR": 125.3,
+            "HS%": 0.272,
+            "FK": 7,
+            "FD": 0,
+            "PlusMinus2": 7
+          },
+          {
+            "Player": "bi0",
+            "R1.0": 0.928,
+            "ACS": 146,
+            "K": 66,
+            "D": 68,
+            "A": 34,
+            "PlusMinus": -2,
+            "KAST": 0.79,
+            "ADR": 96.8,
+            "HS%": 0.194,
+            "FK": 4,
+            "FD": 5,
+            "PlusMinus2": -1
+          },
+          {
+            "Player": "Duck",
+            "R1.0": 0.927,
+            "ACS": 161,
+            "K": 64,
+            "D": 67,
+            "A": 32,
+            "PlusMinus": -3,
+            "KAST": 0.72,
+            "ADR": 109.5,
+            "HS%": 0.076,
+            "FK": 8,
+            "FD": 16,
+            "PlusMinus2": -8
+          },
+          {
+            "Player": "Hioz",
+            "R1.0": 0.759,
+            "ACS": 117,
+            "K": 52,
+            "D": 77,
+            "A": 25,
+            "PlusMinus": -25,
+            "KAST": 0.77,
+            "ADR": 86.2,
+            "HS%": 0.374,
+            "FK": 6,
+            "FD": 3,
+            "PlusMinus2": 3
+          }
+        ]
+      }
+    ],
+    "mapDetails": [
+      {
+        "name": "Ascent",
+        "score1": 13,
+        "score2": 7,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 8,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 20,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Kai",
+                "Agent": "Jett",
+                "R1.0": 1.832,
+                "ACS": 372,
+                "K": 29,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": 21,
+                "KAST": 0.85,
+                "ADR": 241.6,
+                "HS%": 0.34,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "Jamit",
+                "Agent": "Killjoy",
+                "R1.0": 1.33,
+                "ACS": 275,
+                "K": 20,
+                "D": 12,
+                "A": 4,
+                "PlusMinus": 8,
+                "KAST": 0.75,
+                "ADR": 186.8,
+                "HS%": 0.216,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Omen",
+                "R1.0": 1.053,
+                "ACS": 194,
+                "K": 13,
+                "D": 14,
+                "A": 10,
+                "PlusMinus": -1,
+                "KAST": 0.75,
+                "ADR": 142.7,
+                "HS%": 0.235,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "MitskiFan",
+                "Agent": "Phoenix",
+                "R1.0": 0.731,
+                "ACS": 128,
+                "K": 8,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": -5,
+                "KAST": 0.75,
+                "ADR": 83.0,
+                "HS%": 0.318,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 0.591,
+                "ACS": 80,
+                "K": 7,
+                "D": 15,
+                "A": 4,
+                "PlusMinus": -8,
+                "KAST": 0.8,
+                "ADR": 53.5,
+                "HS%": 0.294,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              }
+            ]
+          },
+          {
+            "team": "HOT",
+            "teamName": "Honestly Outrageous Temperatures",
+            "players": [
+              {
+                "Player": "shipty",
+                "Agent": "Yoru",
+                "R1.0": 1.155,
+                "ACS": 236,
+                "K": 18,
+                "D": 15,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.75,
+                "ADR": 169.5,
+                "HS%": 0.436,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "Tonnoman",
+                "Agent": "Omen",
+                "R1.0": 1.065,
+                "ACS": 214,
+                "K": 15,
+                "D": 16,
+                "A": 7,
+                "PlusMinus": -1,
+                "KAST": 0.9,
+                "ADR": 137.8,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "bi0",
+                "Agent": "Sova",
+                "R1.0": 1.03,
+                "ACS": 186,
+                "K": 13,
+                "D": 14,
+                "A": 9,
+                "PlusMinus": -1,
+                "KAST": 0.9,
+                "ADR": 119.2,
+                "HS%": 0.222,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Hioz",
+                "Agent": "Cypher",
+                "R1.0": 0.777,
+                "ACS": 158,
+                "K": 11,
+                "D": 16,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.65,
+                "ADR": 115.9,
+                "HS%": 0.314,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Duck",
+                "Agent": "Jett",
+                "R1.0": 0.517,
+                "ACS": 102,
+                "K": 5,
+                "D": 16,
+                "A": 7,
+                "PlusMinus": -11,
+                "KAST": 0.55,
+                "ADR": 72.0,
+                "HS%": 0.024,
+                "FK": 1,
+                "FD": 6,
+                "PlusMinus2": -5
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Jett",
+                  "R1.0": 1.391,
+                  "ACS": 278,
+                  "K": 12,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 6,
+                  "KAST": 0.75,
+                  "ADR": 189.1,
+                  "HS%": 0.345,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Killjoy",
+                  "R1.0": 1.142,
+                  "ACS": 252,
+                  "K": 11,
+                  "D": 8,
+                  "A": 1,
+                  "PlusMinus": 3,
+                  "KAST": 0.667,
+                  "ADR": 162.5,
+                  "HS%": 0.211,
+                  "FK": 2,
+                  "FD": 2,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.983,
+                  "ACS": 192,
+                  "K": 8,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 142.4,
+                  "HS%": 0.25,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Phoenix",
+                  "R1.0": 0.729,
+                  "ACS": 135,
+                  "K": 5,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 0.75,
+                  "ADR": 81.3,
+                  "HS%": 0.188,
+                  "FK": 2,
+                  "FD": 3,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.448,
+                  "ACS": 78,
+                  "K": 4,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": -6,
+                  "KAST": 0.667,
+                  "ADR": 41.8,
+                  "HS%": 0.5,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 0.991,
+                  "ACS": 225,
+                  "K": 6,
+                  "D": 8,
+                  "A": 1,
+                  "PlusMinus": -2,
+                  "KAST": 0.875,
+                  "ADR": 166.8,
+                  "HS%": 0.375,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 0.843,
+                  "ACS": 177,
+                  "K": 5,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 117.4,
+                  "HS%": 0.364,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sova",
+                  "R1.0": 0.799,
+                  "ACS": 146,
+                  "K": 4,
+                  "D": 7,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.875,
+                  "ADR": 88.6,
+                  "HS%": 0.167,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Cypher",
+                  "R1.0": 0.64,
+                  "ACS": 144,
+                  "K": 4,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.625,
+                  "ADR": 102.1,
+                  "HS%": 0.364,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.366,
+                  "ACS": 114,
+                  "K": 2,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": -6,
+                  "KAST": 0.375,
+                  "ADR": 77.5,
+                  "HS%": 0.0,
+                  "FK": 1,
+                  "FD": 4,
+                  "PlusMinus2": -3,
+                  "Rounds": 8
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Jett",
+                  "R1.0": 2.493,
+                  "ACS": 512,
+                  "K": 17,
+                  "D": 2,
+                  "A": 1,
+                  "PlusMinus": 15,
+                  "KAST": 1.0,
+                  "ADR": 320.2,
+                  "HS%": 0.333,
+                  "FK": 4,
+                  "FD": 0,
+                  "PlusMinus2": 4,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Killjoy",
+                  "R1.0": 1.612,
+                  "ACS": 309,
+                  "K": 9,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": 5,
+                  "KAST": 0.875,
+                  "ADR": 223.2,
+                  "HS%": 0.222,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 1.158,
+                  "ACS": 197,
+                  "K": 5,
+                  "D": 5,
+                  "A": 7,
+                  "PlusMinus": 0,
+                  "KAST": 0.75,
+                  "ADR": 143.0,
+                  "HS%": 0.217,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.805,
+                  "ACS": 83,
+                  "K": 3,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": -2,
+                  "KAST": 1.0,
+                  "ADR": 70.9,
+                  "HS%": 0.182,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Phoenix",
+                  "R1.0": 0.734,
+                  "ACS": 116,
+                  "K": 3,
+                  "D": 5,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 85.4,
+                  "HS%": 0.667,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 1.364,
+                  "ACS": 275,
+                  "K": 13,
+                  "D": 8,
+                  "A": 1,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 204.2,
+                  "HS%": 0.464,
+                  "FK": 4,
+                  "FD": 1,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sova",
+                  "R1.0": 1.184,
+                  "ACS": 213,
+                  "K": 9,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": 2,
+                  "KAST": 0.917,
+                  "ADR": 139.5,
+                  "HS%": 0.25,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 1.114,
+                  "ACS": 207,
+                  "K": 9,
+                  "D": 8,
+                  "A": 6,
+                  "PlusMinus": 1,
+                  "KAST": 0.917,
+                  "ADR": 118.6,
+                  "HS%": 0.304,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Cypher",
+                  "R1.0": 0.868,
+                  "ACS": 167,
+                  "K": 7,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -2,
+                  "KAST": 0.667,
+                  "ADR": 125.1,
+                  "HS%": 0.292,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.617,
+                  "ACS": 95,
+                  "K": 3,
+                  "D": 8,
+                  "A": 5,
+                  "PlusMinus": -5,
+                  "KAST": 0.667,
+                  "ADR": 68.4,
+                  "HS%": 0.042,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Haven",
+        "score1": 9,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 13,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 21,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 22,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Jamit",
+                "Agent": "Killjoy",
+                "R1.0": 1.218,
+                "ACS": 295,
+                "K": 20,
+                "D": 19,
+                "A": 6,
+                "PlusMinus": 1,
+                "KAST": 0.727,
+                "ADR": 204.0,
+                "HS%": 0.247,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Kai",
+                "Agent": "Yoru",
+                "R1.0": 1.027,
+                "ACS": 223,
+                "K": 18,
+                "D": 15,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.636,
+                "ADR": 139.7,
+                "HS%": 0.22,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 0.705,
+                "ACS": 130,
+                "K": 10,
+                "D": 17,
+                "A": 7,
+                "PlusMinus": -7,
+                "KAST": 0.591,
+                "ADR": 95.3,
+                "HS%": 0.194,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Omen",
+                "R1.0": 0.703,
+                "ACS": 146,
+                "K": 12,
+                "D": 16,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.591,
+                "ADR": 91.8,
+                "HS%": 0.238,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "MitskiFan",
+                "Agent": "Neon",
+                "R1.0": 0.609,
+                "ACS": 117,
+                "K": 10,
+                "D": 18,
+                "A": 5,
+                "PlusMinus": -8,
+                "KAST": 0.5,
+                "ADR": 84.5,
+                "HS%": 0.109,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3
+              }
+            ]
+          },
+          {
+            "team": "HOT",
+            "teamName": "Honestly Outrageous Temperatures",
+            "players": [
+              {
+                "Player": "Duck",
+                "Agent": "Jett",
+                "R1.0": 1.657,
+                "ACS": 332,
+                "K": 27,
+                "D": 11,
+                "A": 9,
+                "PlusMinus": 16,
+                "KAST": 0.818,
+                "ADR": 222.8,
+                "HS%": 0.1,
+                "FK": 4,
+                "FD": 2,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "Tonnoman",
+                "Agent": "Omen",
+                "R1.0": 1.417,
+                "ACS": 290,
+                "K": 23,
+                "D": 14,
+                "A": 13,
+                "PlusMinus": 9,
+                "KAST": 0.818,
+                "ADR": 174.0,
+                "HS%": 0.222,
+                "FK": 4,
+                "FD": 0,
+                "PlusMinus2": 4
+              },
+              {
+                "Player": "shipty",
+                "Agent": "Yoru",
+                "R1.0": 1.127,
+                "ACS": 228,
+                "K": 17,
+                "D": 16,
+                "A": 7,
+                "PlusMinus": 1,
+                "KAST": 0.864,
+                "ADR": 152.3,
+                "HS%": 0.25,
+                "FK": 4,
+                "FD": 3,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "bi0",
+                "Agent": "Sova",
+                "R1.0": 0.771,
+                "ACS": 127,
+                "K": 9,
+                "D": 12,
+                "A": 6,
+                "PlusMinus": -3,
+                "KAST": 0.682,
+                "ADR": 85.0,
+                "HS%": 0.098,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "Hioz",
+                "Agent": "Cypher",
+                "R1.0": 0.573,
+                "ACS": 99,
+                "K": 9,
+                "D": 17,
+                "A": 2,
+                "PlusMinus": -8,
+                "KAST": 0.636,
+                "ADR": 67.6,
+                "HS%": 0.24,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Jamit",
+                  "Agent": "Killjoy",
+                  "R1.0": 1.067,
+                  "ACS": 258,
+                  "K": 7,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": -2,
+                  "KAST": 0.7,
+                  "ADR": 187.3,
+                  "HS%": 0.219,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Yoru",
+                  "R1.0": 0.786,
+                  "ACS": 204,
+                  "K": 7,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": -2,
+                  "KAST": 0.5,
+                  "ADR": 127.6,
+                  "HS%": 0.389,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.412,
+                  "ACS": 84,
+                  "K": 3,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": -6,
+                  "KAST": 0.4,
+                  "ADR": 78.1,
+                  "HS%": 0.273,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Neon",
+                  "R1.0": 0.32,
+                  "ACS": 80,
+                  "K": 3,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": -7,
+                  "KAST": 0.4,
+                  "ADR": 58.6,
+                  "HS%": 0.059,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.242,
+                  "ACS": 81,
+                  "K": 3,
+                  "D": 10,
+                  "A": 0,
+                  "PlusMinus": -7,
+                  "KAST": 0.3,
+                  "ADR": 48.9,
+                  "HS%": 0.091,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 10
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 1.652,
+                  "ACS": 360,
+                  "K": 16,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": 9,
+                  "KAST": 0.75,
+                  "ADR": 219.8,
+                  "HS%": 0.068,
+                  "FK": 2,
+                  "FD": 2,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 0.95,
+                  "ACS": 205,
+                  "K": 8,
+                  "D": 10,
+                  "A": 4,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 136.1,
+                  "HS%": 0.269,
+                  "FK": 3,
+                  "FD": 2,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 0.815,
+                  "ACS": 178,
+                  "K": 6,
+                  "D": 11,
+                  "A": 8,
+                  "PlusMinus": -5,
+                  "KAST": 0.667,
+                  "ADR": 113.4,
+                  "HS%": 0.217,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sova",
+                  "R1.0": 0.775,
+                  "ACS": 159,
+                  "K": 6,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.667,
+                  "ADR": 99.3,
+                  "HS%": 0.071,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Cypher",
+                  "R1.0": 0.243,
+                  "ACS": 44,
+                  "K": 2,
+                  "D": 11,
+                  "A": 1,
+                  "PlusMinus": -9,
+                  "KAST": 0.5,
+                  "ADR": 31.5,
+                  "HS%": 0.4,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Jamit",
+                  "Agent": "Killjoy",
+                  "R1.0": 1.345,
+                  "ACS": 327,
+                  "K": 13,
+                  "D": 10,
+                  "A": 2,
+                  "PlusMinus": 3,
+                  "KAST": 0.75,
+                  "ADR": 218.0,
+                  "HS%": 0.265,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Yoru",
+                  "R1.0": 1.228,
+                  "ACS": 239,
+                  "K": 11,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 149.8,
+                  "HS%": 0.087,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 1.087,
+                  "ACS": 201,
+                  "K": 9,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 3,
+                  "KAST": 0.833,
+                  "ADR": 127.5,
+                  "HS%": 0.29,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.948,
+                  "ACS": 169,
+                  "K": 7,
+                  "D": 8,
+                  "A": 6,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 109.7,
+                  "HS%": 0.16,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Neon",
+                  "R1.0": 0.849,
+                  "ACS": 149,
+                  "K": 7,
+                  "D": 8,
+                  "A": 4,
+                  "PlusMinus": -1,
+                  "KAST": 0.583,
+                  "ADR": 106.0,
+                  "HS%": 0.138,
+                  "FK": 1,
+                  "FD": 3,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 2.14,
+                  "ACS": 425,
+                  "K": 17,
+                  "D": 3,
+                  "A": 5,
+                  "PlusMinus": 14,
+                  "KAST": 1.0,
+                  "ADR": 246.8,
+                  "HS%": 0.224,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 1.663,
+                  "ACS": 300,
+                  "K": 11,
+                  "D": 4,
+                  "A": 4,
+                  "PlusMinus": 7,
+                  "KAST": 0.9,
+                  "ADR": 226.4,
+                  "HS%": 0.19,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 1.339,
+                  "ACS": 256,
+                  "K": 9,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 3,
+                  "KAST": 1.0,
+                  "ADR": 171.8,
+                  "HS%": 0.231,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Cypher",
+                  "R1.0": 0.969,
+                  "ACS": 166,
+                  "K": 7,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 1,
+                  "KAST": 0.8,
+                  "ADR": 110.9,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sova",
+                  "R1.0": 0.765,
+                  "ACS": 89,
+                  "K": 3,
+                  "D": 4,
+                  "A": 4,
+                  "PlusMinus": -1,
+                  "KAST": 0.7,
+                  "ADR": 67.7,
+                  "HS%": 0.154,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 10
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Sunset",
+        "score1": 13,
+        "score2": 5,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Kai",
+                "Agent": "Neon",
+                "R1.0": 1.919,
+                "ACS": 434,
+                "K": 28,
+                "D": 10,
+                "A": 7,
+                "PlusMinus": 18,
+                "KAST": 0.889,
+                "ADR": 258.4,
+                "HS%": 0.262,
+                "FK": 5,
+                "FD": 1,
+                "PlusMinus2": 4
+              },
+              {
+                "Player": "Jamit",
+                "Agent": "Cypher",
+                "R1.0": 1.494,
+                "ACS": 285,
+                "K": 18,
+                "D": 9,
+                "A": 9,
+                "PlusMinus": 9,
+                "KAST": 0.833,
+                "ADR": 197.5,
+                "HS%": 0.262,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 1.123,
+                "ACS": 200,
+                "K": 14,
+                "D": 11,
+                "A": 6,
+                "PlusMinus": 3,
+                "KAST": 0.833,
+                "ADR": 132.2,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "MitskiFan",
+                "Agent": "Raze",
+                "R1.0": 1.031,
+                "ACS": 215,
+                "K": 14,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": 1,
+                "KAST": 0.722,
+                "ADR": 128.5,
+                "HS%": 0.107,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Omen",
+                "R1.0": 0.541,
+                "ACS": 94,
+                "K": 5,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": -8,
+                "KAST": 0.667,
+                "ADR": 54.2,
+                "HS%": 0.143,
+                "FK": 0,
+                "FD": 4,
+                "PlusMinus2": -4
+              }
+            ]
+          },
+          {
+            "team": "HOT",
+            "teamName": "Honestly Outrageous Temperatures",
+            "players": [
+              {
+                "Player": "Duck",
+                "Agent": "Chamber",
+                "R1.0": 1.117,
+                "ACS": 252,
+                "K": 16,
+                "D": 13,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.667,
+                "ADR": 160.7,
+                "HS%": 0.154,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "Hioz",
+                "Agent": "Sova",
+                "R1.0": 0.929,
+                "ACS": 209,
+                "K": 11,
+                "D": 18,
+                "A": 7,
+                "PlusMinus": -7,
+                "KAST": 0.722,
+                "ADR": 167.2,
+                "HS%": 0.326,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "bi0",
+                "Agent": "Sage",
+                "R1.0": 0.893,
+                "ACS": 190,
+                "K": 12,
+                "D": 15,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 134.0,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Tonnoman",
+                "Agent": "Omen",
+                "R1.0": 0.693,
+                "ACS": 125,
+                "K": 8,
+                "D": 14,
+                "A": 10,
+                "PlusMinus": -6,
+                "KAST": 0.611,
+                "ADR": 69.8,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "shipty",
+                "Agent": "Raze",
+                "R1.0": 0.593,
+                "ACS": 161,
+                "K": 9,
+                "D": 19,
+                "A": 2,
+                "PlusMinus": -10,
+                "KAST": 0.611,
+                "ADR": 106.1,
+                "HS%": 0.147,
+                "FK": 6,
+                "FD": 5,
+                "PlusMinus2": 1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 1.717,
+                  "ACS": 422,
+                  "K": 17,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": 8,
+                  "KAST": 0.833,
+                  "ADR": 261.4,
+                  "HS%": 0.279,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Cypher",
+                  "R1.0": 1.343,
+                  "ACS": 269,
+                  "K": 11,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": 4,
+                  "KAST": 0.75,
+                  "ADR": 187.5,
+                  "HS%": 0.244,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 1.073,
+                  "ACS": 209,
+                  "K": 9,
+                  "D": 9,
+                  "A": 5,
+                  "PlusMinus": 0,
+                  "KAST": 0.833,
+                  "ADR": 134.6,
+                  "HS%": 0.233,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Raze",
+                  "R1.0": 0.687,
+                  "ACS": 139,
+                  "K": 6,
+                  "D": 9,
+                  "A": 2,
+                  "PlusMinus": -3,
+                  "KAST": 0.583,
+                  "ADR": 89.2,
+                  "HS%": 0.167,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.651,
+                  "ACS": 133,
+                  "K": 5,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -4,
+                  "KAST": 0.667,
+                  "ADR": 74.8,
+                  "HS%": 0.167,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Duck",
+                  "Agent": "Chamber",
+                  "R1.0": 0.907,
+                  "ACS": 244,
+                  "K": 4,
+                  "D": 6,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.667,
+                  "ADR": 188.7,
+                  "HS%": 0.15,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sage",
+                  "R1.0": 0.619,
+                  "ACS": 169,
+                  "K": 3,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": -3,
+                  "KAST": 0.5,
+                  "ADR": 115.7,
+                  "HS%": 0.4,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 0.523,
+                  "ACS": 136,
+                  "K": 3,
+                  "D": 6,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 71.5,
+                  "HS%": 0.333,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Raze",
+                  "R1.0": 0.446,
+                  "ACS": 116,
+                  "K": 2,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": -4,
+                  "KAST": 0.5,
+                  "ADR": 83.2,
+                  "HS%": 0.333,
+                  "FK": 1,
+                  "FD": 3,
+                  "PlusMinus2": -2,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Sova",
+                  "R1.0": 0.137,
+                  "ACS": 62,
+                  "K": 1,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -6,
+                  "KAST": 0.5,
+                  "ADR": 40.3,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 6
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 2.323,
+                  "ACS": 457,
+                  "K": 11,
+                  "D": 1,
+                  "A": 4,
+                  "PlusMinus": 10,
+                  "KAST": 1.0,
+                  "ADR": 252.3,
+                  "HS%": 0.227,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Cypher",
+                  "R1.0": 1.798,
+                  "ACS": 318,
+                  "K": 7,
+                  "D": 2,
+                  "A": 4,
+                  "PlusMinus": 5,
+                  "KAST": 1.0,
+                  "ADR": 217.5,
+                  "HS%": 0.3,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Raze",
+                  "R1.0": 1.719,
+                  "ACS": 367,
+                  "K": 8,
+                  "D": 4,
+                  "A": 4,
+                  "PlusMinus": 4,
+                  "KAST": 1.0,
+                  "ADR": 207.2,
+                  "HS%": 0.062,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 1.224,
+                  "ACS": 182,
+                  "K": 5,
+                  "D": 2,
+                  "A": 1,
+                  "PlusMinus": 3,
+                  "KAST": 0.833,
+                  "ADR": 127.3,
+                  "HS%": 0.3,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 6
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Omen",
+                  "R1.0": 0.323,
+                  "ACS": 17,
+                  "K": 0,
+                  "D": 4,
+                  "A": 2,
+                  "PlusMinus": -4,
+                  "KAST": 0.667,
+                  "ADR": 13.0,
+                  "HS%": 0.0,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 6
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Hioz",
+                  "Agent": "Sova",
+                  "R1.0": 1.324,
+                  "ACS": 282,
+                  "K": 10,
+                  "D": 11,
+                  "A": 7,
+                  "PlusMinus": -1,
+                  "KAST": 0.833,
+                  "ADR": 230.7,
+                  "HS%": 0.341,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Chamber",
+                  "R1.0": 1.222,
+                  "ACS": 256,
+                  "K": 12,
+                  "D": 7,
+                  "A": 3,
+                  "PlusMinus": 5,
+                  "KAST": 0.667,
+                  "ADR": 146.7,
+                  "HS%": 0.156,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Sage",
+                  "R1.0": 1.03,
+                  "ACS": 200,
+                  "K": 9,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": 0,
+                  "KAST": 0.75,
+                  "ADR": 143.2,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 0.779,
+                  "ACS": 120,
+                  "K": 5,
+                  "D": 8,
+                  "A": 10,
+                  "PlusMinus": -3,
+                  "KAST": 0.583,
+                  "ADR": 68.9,
+                  "HS%": 0.214,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Raze",
+                  "R1.0": 0.666,
+                  "ACS": 183,
+                  "K": 7,
+                  "D": 13,
+                  "A": 1,
+                  "PlusMinus": -6,
+                  "KAST": 0.667,
+                  "ADR": 117.5,
+                  "HS%": 0.107,
+                  "FK": 5,
+                  "FD": 2,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Split",
+        "score1": 7,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 6,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 13,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 14,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Jamit",
+                "Agent": "Viper",
+                "R1.0": 0.895,
+                "ACS": 48,
+                "K": 21,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": 6,
+                "KAST": 0.75,
+                "ADR": 37.1,
+                "HS%": 0.444,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Kai",
+                "Agent": "Neon",
+                "R1.0": 0.814,
+                "ACS": 38,
+                "K": 15,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": 2,
+                "KAST": 0.8,
+                "ADR": 28.7,
+                "HS%": 0.214,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "goofy",
+                "Agent": "Tejo",
+                "R1.0": 0.761,
+                "ACS": 65,
+                "K": 15,
+                "D": 18,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.9,
+                "ADR": 33.6,
+                "HS%": 0.273,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "MitskiFan",
+                "Agent": "Raze",
+                "R1.0": 0.663,
+                "ACS": 52,
+                "K": 9,
+                "D": 17,
+                "A": 10,
+                "PlusMinus": -8,
+                "KAST": 0.85,
+                "ADR": 44.3,
+                "HS%": 0.143,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Astra",
+                "R1.0": 0.462,
+                "ACS": 26,
+                "K": 6,
+                "D": 15,
+                "A": 3,
+                "PlusMinus": -9,
+                "KAST": 0.8,
+                "ADR": 17.6,
+                "HS%": 1.0,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              }
+            ]
+          },
+          {
+            "team": "HOT",
+            "teamName": "Honestly Outrageous Temperatures",
+            "players": [
+              {
+                "Player": "shipty",
+                "Agent": "Yoru",
+                "R1.0": 1.309,
+                "ACS": 208,
+                "K": 24,
+                "D": 14,
+                "A": 2,
+                "PlusMinus": 10,
+                "KAST": 1.0,
+                "ADR": 129.6,
+                "HS%": 0.387,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "bi0",
+                "Agent": "Fade",
+                "R1.0": 0.966,
+                "ACS": 66,
+                "K": 15,
+                "D": 13,
+                "A": 10,
+                "PlusMinus": 2,
+                "KAST": 1.0,
+                "ADR": 46.1,
+                "HS%": 0.095,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Tonnoman",
+                "Agent": "Viper",
+                "R1.0": 0.87,
+                "ACS": 82,
+                "K": 16,
+                "D": 14,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.95,
+                "ADR": 52.8,
+                "HS%": 0.2,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Hioz",
+                "Agent": "Brimstone",
+                "R1.0": 0.78,
+                "ACS": 26,
+                "K": 12,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.95,
+                "ADR": 20.9,
+                "HS%": 0.5,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Duck",
+                "Agent": "Jett",
+                "R1.0": 0.757,
+                "ACS": 50,
+                "K": 11,
+                "D": 14,
+                "A": 8,
+                "PlusMinus": -3,
+                "KAST": 0.9,
+                "ADR": 36.5,
+                "HS%": 0.0,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Jamit",
+                  "Agent": "Viper",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Raze",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Astra",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 2.405,
+                  "ACS": 521,
+                  "K": 16,
+                  "D": 2,
+                  "A": 0,
+                  "PlusMinus": 14,
+                  "KAST": 1.0,
+                  "ADR": 323.9,
+                  "HS%": 0.387,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Viper",
+                  "R1.0": 1.175,
+                  "ACS": 204,
+                  "K": 6,
+                  "D": 3,
+                  "A": 1,
+                  "PlusMinus": 3,
+                  "KAST": 0.875,
+                  "ADR": 131.9,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Fade",
+                  "R1.0": 1.038,
+                  "ACS": 166,
+                  "K": 4,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 115.2,
+                  "HS%": 0.095,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.897,
+                  "ACS": 124,
+                  "K": 4,
+                  "D": 3,
+                  "A": 1,
+                  "PlusMinus": 1,
+                  "KAST": 0.75,
+                  "ADR": 91.2,
+                  "HS%": 0.0,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Brimstone",
+                  "R1.0": 0.785,
+                  "ACS": 64,
+                  "K": 2,
+                  "D": 2,
+                  "A": 2,
+                  "PlusMinus": 0,
+                  "KAST": 0.875,
+                  "ADR": 52.2,
+                  "HS%": 0.5,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "goofy",
+                  "Agent": "Tejo",
+                  "R1.0": 0.76,
+                  "ACS": 163,
+                  "K": 5,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 84.1,
+                  "HS%": 0.273,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Raze",
+                  "R1.0": 0.667,
+                  "ACS": 130,
+                  "K": 2,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": -5,
+                  "KAST": 0.625,
+                  "ADR": 110.8,
+                  "HS%": 0.143,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Viper",
+                  "R1.0": 0.525,
+                  "ACS": 120,
+                  "K": 3,
+                  "D": 6,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.375,
+                  "ADR": 92.9,
+                  "HS%": 0.444,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Neon",
+                  "R1.0": 0.499,
+                  "ACS": 96,
+                  "K": 2,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": -4,
+                  "KAST": 0.5,
+                  "ADR": 71.8,
+                  "HS%": 0.214,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Astra",
+                  "R1.0": 0.373,
+                  "ACS": 65,
+                  "K": 2,
+                  "D": 6,
+                  "A": 0,
+                  "PlusMinus": -4,
+                  "KAST": 0.5,
+                  "ADR": 43.9,
+                  "HS%": 1.0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Hioz",
+                  "Agent": "Brimstone",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Viper",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Fade",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 0.608,
+                  "ACS": 0,
+                  "K": 0,
+                  "D": 0,
+                  "A": 0,
+                  "PlusMinus": 0,
+                  "KAST": 1.0,
+                  "ADR": 0.0,
+                  "HS%": 0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Summit",
+        "score1": 7,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 2,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 20,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NIP",
+            "teamName": "Name in Progress",
+            "players": [
+              {
+                "Player": "Kai",
+                "Agent": "Reyna",
+                "R1.0": 1.45,
+                "ACS": 288,
+                "K": 24,
+                "D": 15,
+                "A": 7,
+                "PlusMinus": 9,
+                "KAST": 0.85,
+                "ADR": 191.0,
+                "HS%": 0.42,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "Jamit",
+                "Agent": "Vyse",
+                "R1.0": 1.259,
+                "ACS": 291,
+                "K": 21,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": 6,
+                "KAST": 0.75,
+                "ADR": 182.8,
+                "HS%": 0.571,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "MitskiFan",
+                "Agent": "Neon",
+                "R1.0": 0.756,
+                "ACS": 156,
+                "K": 11,
+                "D": 19,
+                "A": 5,
+                "PlusMinus": -8,
+                "KAST": 0.85,
+                "ADR": 99.7,
+                "HS%": 0.235,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "jinno",
+                "Agent": "Harbor",
+                "R1.0": 0.616,
+                "ACS": 83,
+                "K": 5,
+                "D": 15,
+                "A": 14,
+                "PlusMinus": -10,
+                "KAST": 0.7,
+                "ADR": 52.2,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "otaka",
+                "Agent": "Tejo",
+                "R1.0": 0.562,
+                "ACS": 85,
+                "K": 5,
+                "D": 15,
+                "A": 6,
+                "PlusMinus": -10,
+                "KAST": 0.7,
+                "ADR": 67.4,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              }
+            ]
+          },
+          {
+            "team": "HOT",
+            "teamName": "Honestly Outrageous Temperatures",
+            "players": [
+              {
+                "Player": "shipty",
+                "Agent": "Yoru",
+                "R1.0": 1.577,
+                "ACS": 294,
+                "K": 26,
+                "D": 11,
+                "A": 8,
+                "PlusMinus": 15,
+                "KAST": 0.8,
+                "ADR": 186.6,
+                "HS%": 0.308,
+                "FK": 5,
+                "FD": 2,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "Tonnoman",
+                "Agent": "Omen",
+                "R1.0": 1.427,
+                "ACS": 290,
+                "K": 22,
+                "D": 13,
+                "A": 8,
+                "PlusMinus": 9,
+                "KAST": 0.85,
+                "ADR": 181.5,
+                "HS%": 0.358,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "bi0",
+                "Agent": "Vyse",
+                "R1.0": 0.995,
+                "ACS": 167,
+                "K": 17,
+                "D": 14,
+                "A": 5,
+                "PlusMinus": 3,
+                "KAST": 0.7,
+                "ADR": 104.7,
+                "HS%": 0.32,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Hioz",
+                "Agent": "Fade",
+                "R1.0": 0.774,
+                "ACS": 103,
+                "K": 9,
+                "D": 15,
+                "A": 9,
+                "PlusMinus": -6,
+                "KAST": 0.9,
+                "ADR": 69.5,
+                "HS%": 0.5,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Duck",
+                "Agent": "Jett",
+                "R1.0": 0.534,
+                "ACS": 60,
+                "K": 5,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": -8,
+                "KAST": 0.65,
+                "ADR": 49.4,
+                "HS%": 0.105,
+                "FK": 0,
+                "FD": 6,
+                "PlusMinus2": -6
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "Kai",
+                  "Agent": "Reyna",
+                  "R1.0": 1.558,
+                  "ACS": 349,
+                  "K": 14,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 8,
+                  "KAST": 0.833,
+                  "ADR": 216.7,
+                  "HS%": 0.516,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Vyse",
+                  "R1.0": 1.336,
+                  "ACS": 296,
+                  "K": 12,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": 5,
+                  "KAST": 0.833,
+                  "ADR": 178.9,
+                  "HS%": 0.524,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Harbor",
+                  "R1.0": 0.467,
+                  "ACS": 55,
+                  "K": 2,
+                  "D": 7,
+                  "A": 3,
+                  "PlusMinus": -5,
+                  "KAST": 0.583,
+                  "ADR": 37.9,
+                  "HS%": 0.4,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "otaka",
+                  "Agent": "Tejo",
+                  "R1.0": 0.396,
+                  "ACS": 46,
+                  "K": 1,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": -7,
+                  "KAST": 0.667,
+                  "ADR": 39.2,
+                  "HS%": 0.077,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Neon",
+                  "R1.0": 0.394,
+                  "ACS": 55,
+                  "K": 2,
+                  "D": 9,
+                  "A": 0,
+                  "PlusMinus": -7,
+                  "KAST": 0.75,
+                  "ADR": 39.2,
+                  "HS%": 0.167,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 1.475,
+                  "ACS": 318,
+                  "K": 10,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 4,
+                  "KAST": 0.875,
+                  "ADR": 184.5,
+                  "HS%": 0.5,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 1.431,
+                  "ACS": 314,
+                  "K": 9,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": 4,
+                  "KAST": 0.75,
+                  "ADR": 188.2,
+                  "HS%": 0.421,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Vyse",
+                  "R1.0": 0.879,
+                  "ACS": 160,
+                  "K": 5,
+                  "D": 5,
+                  "A": 2,
+                  "PlusMinus": 0,
+                  "KAST": 0.625,
+                  "ADR": 104.2,
+                  "HS%": 0.429,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Fade",
+                  "R1.0": 0.798,
+                  "ACS": 137,
+                  "K": 3,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 1.0,
+                  "ADR": 89.9,
+                  "HS%": 0.444,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.199,
+                  "ACS": 38,
+                  "K": 0,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -8,
+                  "KAST": 0.5,
+                  "ADR": 38.4,
+                  "HS%": 0.0,
+                  "FK": 0,
+                  "FD": 4,
+                  "PlusMinus2": -4,
+                  "Rounds": 8
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NIP",
+              "teamName": "Name in Progress",
+              "players": [
+                {
+                  "Player": "MitskiFan",
+                  "Agent": "Neon",
+                  "R1.0": 1.406,
+                  "ACS": 309,
+                  "K": 9,
+                  "D": 7,
+                  "A": 3,
+                  "PlusMinus": 2,
+                  "KAST": 1.0,
+                  "ADR": 190.5,
+                  "HS%": 0.273,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Jamit",
+                  "Agent": "Vyse",
+                  "R1.0": 1.307,
+                  "ACS": 282,
+                  "K": 9,
+                  "D": 5,
+                  "A": 0,
+                  "PlusMinus": 4,
+                  "KAST": 0.625,
+                  "ADR": 188.5,
+                  "HS%": 0.643,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "Kai",
+                  "Agent": "Reyna",
+                  "R1.0": 1.11,
+                  "ACS": 196,
+                  "K": 5,
+                  "D": 6,
+                  "A": 5,
+                  "PlusMinus": -1,
+                  "KAST": 0.875,
+                  "ADR": 152.5,
+                  "HS%": 0.263,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "jinno",
+                  "Agent": "Harbor",
+                  "R1.0": 0.972,
+                  "ACS": 125,
+                  "K": 3,
+                  "D": 5,
+                  "A": 10,
+                  "PlusMinus": -2,
+                  "KAST": 0.875,
+                  "ADR": 73.6,
+                  "HS%": 0.182,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                },
+                {
+                  "Player": "otaka",
+                  "Agent": "Tejo",
+                  "R1.0": 0.946,
+                  "ACS": 143,
+                  "K": 4,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": 0,
+                  "KAST": 0.75,
+                  "ADR": 109.6,
+                  "HS%": 0.273,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 8
+                }
+              ]
+            },
+            {
+              "team": "HOT",
+              "teamName": "Honestly Outrageous Temperatures",
+              "players": [
+                {
+                  "Player": "shipty",
+                  "Agent": "Yoru",
+                  "R1.0": 1.443,
+                  "ACS": 280,
+                  "K": 12,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": 7,
+                  "KAST": 0.833,
+                  "ADR": 185.4,
+                  "HS%": 0.242,
+                  "FK": 4,
+                  "FD": 1,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tonnoman",
+                  "Agent": "Omen",
+                  "R1.0": 1.41,
+                  "ACS": 271,
+                  "K": 12,
+                  "D": 5,
+                  "A": 2,
+                  "PlusMinus": 7,
+                  "KAST": 0.833,
+                  "ADR": 179.5,
+                  "HS%": 0.286,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "bi0",
+                  "Agent": "Vyse",
+                  "R1.0": 0.86,
+                  "ACS": 172,
+                  "K": 7,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 104.9,
+                  "HS%": 0.278,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Duck",
+                  "Agent": "Jett",
+                  "R1.0": 0.666,
+                  "ACS": 74,
+                  "K": 3,
+                  "D": 5,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 56.7,
+                  "HS%": 0.2,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hioz",
+                  "Agent": "Fade",
+                  "R1.0": 0.581,
+                  "ACS": 80,
+                  "K": 3,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": -5,
+                  "KAST": 0.833,
+                  "ADR": 56.0,
+                  "HS%": 0.571,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "streamLink": "https://www.youtube.com/watch?v=CEziEjkPiyU"
   },
   {
     "id": "hot-vs-seal-s2-playoffs-2026-12-09",
