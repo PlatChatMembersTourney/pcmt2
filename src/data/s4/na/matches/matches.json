@@ -34,23 +34,6 @@
     }
   },
   {
-    "id": "dei-vs-edg-s4-group-b-2026-12-20",
-    "team1": "DEI",
-    "team2": "EDG",
-    "team1Name": "Doofenshmirtz Evil Inc.",
-    "team2Name": "EggheaD Gaming",
-    "score1": 0,
-    "score2": 0,
-    "completed": false,
-    "bestOf": 3,
-    "date": "2026-12-20T02:00:00Z",
-    "stage": "Group B",
-    "winChance": {
-      "team1": 0.527,
-      "team2": 0.473
-    }
-  },
-  {
     "id": "edg-vs-cr-s4-group-b-2026-12-14",
     "team1": "EDG",
     "team2": "CR",
