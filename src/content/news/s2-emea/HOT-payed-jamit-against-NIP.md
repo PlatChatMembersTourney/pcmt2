@@ -6,7 +6,7 @@ summary: NIP's super subs falter against HOT in the worst game of PCMT ever
 event: s2-emea
 matches:
     - nip-vs-hot-s2-playoffs-2026-12-16
-—
+---
 
 ## LOWER BRACKET FINALS: [NIP](https://pcmt.gg/events/s2-emea/teams/name-in-progress) vs [HOT](https://pcmt.gg/events/s2-emea/teams/honestly-outrageous-temperatures)
 > **Seeding**: [NIP](https://pcmt.gg/events/s2-emea/teams/name-in-progress) #1 Alpha (3-1) vs [HOT](https://pcmt.gg/events/s2-emea/teams/honestly-outrageous-temperatures) #5 Alpha (0-4) \
