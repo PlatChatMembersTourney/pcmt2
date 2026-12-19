@@ -86,6 +86,10 @@ Wait, a 5v2? Ahhhh crap, [HOT](https://pcmt.gg/events/s2-emea/teams/honestly-out
 
 IT ALL WENT WRONG. SO WRONG. It started with potentially the round of the tournament, as [NIP](https://pcmt.gg/events/s2-emea/teams/name-in-progress) were in a 5v5 retake, where [HOT](https://pcmt.gg/events/s2-emea/teams/honestly-outrageous-temperatures) completely dismantled the setup and put [goofy](https://pcmt.gg/players/goofy) with a Sheriff in a 1v5 situation thanks to the [bi0](https://pcmt.gg/players/bi0) resurrection. [goofy](https://pcmt.gg/players/goofy) then one-tapped [Hioz](https://pcmt.gg/players/Hioz), got a Guided Salvo kill onto the defuser, and killed [ducky](https://pcmt.gg/players/duck) with more Sheriff shots. Turning this into a 1v2, [goofy](https://pcmt.gg/players/goofy) kills [shipty](https://pcmt.gg/players/shipty) to secure a 1v1, and with all the adrenaline running through his body, swings [tonnoman](https://pcmt.gg/players/tonnoman) on a perfectly timed tap for him, landing the two body shots and securing a nasty 1v5 to end this half at 7-5.
 
+<iframe style="width: 100%; max-width: 720px; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/SyYfv4fDB2A" title="goofy 1v5 test" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+*goofy 1v5 against HOT*
+
+
 From here, it was all downhill. A Flawless pistol round from [NIP](https://pcmt.gg/events/s2-emea/teams/name-in-progress) enforced the idea of [HOT](https://pcmt.gg/events/s2-emea/teams/honestly-outrageous-temperatures)'s struggles, and from here, straight consistency from [NIP](https://pcmt.gg/events/s2-emea/teams/name-in-progress) (and insanity from [kai](https://pcmt.gg/players/kai)) led them to a 13-5 victory. There's not too much to be said; it's just GG go next for these folks.
 
 ### NOTABLE PERFORMANCES:
