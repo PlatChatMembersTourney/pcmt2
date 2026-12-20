@@ -53,17 +53,17 @@
       "rndDiff": 16
     },
     {
-      "abbr": "DEI",
-      "name": "Doofenshmirtz Evil Inc.",
-      "matchW": 1,
+      "abbr": "EDG",
+      "name": "EggheaD Gaming",
+      "matchW": 2,
       "matchL": 1,
-      "mapW": 3,
-      "mapL": 2,
-      "rndW": 61,
-      "rndL": 53,
+      "mapW": 4,
+      "mapL": 3,
+      "rndW": 67,
+      "rndL": 72,
       "rank": 5,
       "mapDiff": 1,
-      "rndDiff": 8
+      "rndDiff": -5
     },
     {
       "abbr": "FNC",
@@ -92,6 +92,19 @@
       "rndDiff": -8
     },
     {
+      "abbr": "DEI",
+      "name": "Doofenshmirtz Evil Inc.",
+      "matchW": 1,
+      "matchL": 2,
+      "mapW": 4,
+      "mapL": 4,
+      "rndW": 94,
+      "rndL": 83,
+      "rank": 8,
+      "mapDiff": 0,
+      "rndDiff": 11
+    },
+    {
       "abbr": "WBG",
       "name": "We Been Gaming",
       "matchW": 1,
@@ -100,22 +113,9 @@
       "mapL": 2,
       "rndW": 38,
       "rndL": 39,
-      "rank": 8,
-      "mapDiff": 0,
-      "rndDiff": -1
-    },
-    {
-      "abbr": "EDG",
-      "name": "EggheaD Gaming",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 2,
-      "rndW": 37,
-      "rndL": 39,
       "rank": 9,
       "mapDiff": 0,
-      "rndDiff": -2
+      "rndDiff": -1
     },
     {
       "abbr": "PRX",
@@ -278,30 +278,30 @@
       "rndDiff": 16
     },
     {
+      "abbr": "EDG",
+      "name": "EggheaD Gaming",
+      "matchW": 2,
+      "matchL": 1,
+      "mapW": 4,
+      "mapL": 3,
+      "rndW": 67,
+      "rndL": 72,
+      "rank": 2,
+      "mapDiff": 1,
+      "rndDiff": -5
+    },
+    {
       "abbr": "DEI",
       "name": "Doofenshmirtz Evil Inc.",
       "matchW": 1,
-      "matchL": 1,
-      "mapW": 3,
-      "mapL": 2,
-      "rndW": 61,
-      "rndL": 53,
-      "rank": 2,
-      "mapDiff": 1,
-      "rndDiff": 8
-    },
-    {
-      "abbr": "EDG",
-      "name": "EggheaD Gaming",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 2,
-      "rndW": 37,
-      "rndL": 39,
+      "matchL": 2,
+      "mapW": 4,
+      "mapL": 4,
+      "rndW": 94,
+      "rndL": 83,
       "rank": 3,
       "mapDiff": 0,
-      "rndDiff": -2
+      "rndDiff": 11
     },
     {
       "abbr": "CR",

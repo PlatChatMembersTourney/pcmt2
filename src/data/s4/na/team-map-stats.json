@@ -356,13 +356,13 @@
   "DEI": {
     "team": "DEI",
     "teamName": "Doofenshmirtz Evil Inc.",
-    "overallAtkPct": 0.483,
-    "overallDefPct": 0.589,
+    "overallAtkPct": 0.558,
+    "overallDefPct": 0.5,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -388,7 +388,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -413,16 +413,16 @@
       },
       {
         "map": "Corrode",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 16,
+        "roundsWon": 13,
+        "roundPct": 0.812,
+        "atkPct": 0.75,
+        "defPct": 1.0
       },
       {
         "map": "Fracture",
@@ -467,14 +467,14 @@
         "map": "Lotus",
         "pick": 2,
         "ban": 0,
-        "played": 2,
+        "played": 3,
         "won": 1,
-        "winPct": 0.5,
-        "rounds": 39,
-        "roundsWon": 19,
-        "roundPct": 0.487,
-        "atkPct": 0.292,
-        "defPct": 0.8
+        "winPct": 0.333,
+        "rounds": 65,
+        "roundsWon": 31,
+        "roundPct": 0.477,
+        "atkPct": 0.432,
+        "defPct": 0.536
       },
       {
         "map": "Pearl",
@@ -506,14 +506,14 @@
         "map": "Summit",
         "pick": 0,
         "ban": 2,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 21,
+        "roundsWon": 8,
+        "roundPct": 0.381,
+        "atkPct": 0.583,
+        "defPct": 0.111
       },
       {
         "map": "Sunset",
@@ -710,8 +710,8 @@
   "EDG": {
     "team": "EDG",
     "teamName": "EggheaD Gaming",
-    "overallAtkPct": 0.314,
-    "overallDefPct": 0.634,
+    "overallAtkPct": 0.475,
+    "overallDefPct": 0.487,
     "maps": [
       {
         "map": "Abyss",
@@ -769,14 +769,14 @@
         "map": "Corrode",
         "pick": 0,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 1,
-        "winPct": 1.0,
-        "rounds": 22,
-        "roundsWon": 13,
-        "roundPct": 0.591,
-        "atkPct": 0.4,
-        "defPct": 0.75
+        "winPct": 0.5,
+        "rounds": 38,
+        "roundsWon": 16,
+        "roundPct": 0.421,
+        "atkPct": 0.286,
+        "defPct": 0.5
       },
       {
         "map": "Fracture",
@@ -794,7 +794,7 @@
       {
         "map": "Haven",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -819,16 +819,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 2,
-        "won": 1,
-        "winPct": 0.5,
-        "rounds": 37,
-        "roundsWon": 20,
-        "roundPct": 0.541,
-        "atkPct": 0.385,
-        "defPct": 0.625
+        "played": 3,
+        "won": 2,
+        "winPct": 0.667,
+        "rounds": 63,
+        "roundsWon": 34,
+        "roundPct": 0.54,
+        "atkPct": 0.577,
+        "defPct": 0.514
       },
       {
         "map": "Pearl",
@@ -860,19 +860,19 @@
         "map": "Summit",
         "pick": 0,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 21,
+        "roundsWon": 13,
+        "roundPct": 0.619,
+        "atkPct": 0.889,
+        "defPct": 0.417
       },
       {
         "map": "Sunset",
         "pick": 1,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
