@@ -53,6 +53,19 @@
       "rndDiff": 16
     },
     {
+      "abbr": "PRX",
+      "name": "Perfect RetaXe",
+      "matchW": 2,
+      "matchL": 1,
+      "mapW": 5,
+      "mapL": 3,
+      "rndW": 89,
+      "rndL": 86,
+      "rank": 5,
+      "mapDiff": 2,
+      "rndDiff": 3
+    },
+    {
       "abbr": "EDG",
       "name": "EggheaD Gaming",
       "matchW": 2,
@@ -61,7 +74,7 @@
       "mapL": 3,
       "rndW": 67,
       "rndL": 72,
-      "rank": 5,
+      "rank": 6,
       "mapDiff": 1,
       "rndDiff": -5
     },
@@ -74,22 +87,9 @@
       "mapL": 2,
       "rndW": 57,
       "rndL": 51,
-      "rank": 6,
+      "rank": 7,
       "mapDiff": 1,
       "rndDiff": 6
-    },
-    {
-      "abbr": "NBR",
-      "name": "Namebrand Ramyeon",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 3,
-      "rndW": 47,
-      "rndL": 55,
-      "rank": 7,
-      "mapDiff": -1,
-      "rndDiff": -8
     },
     {
       "abbr": "DEI",
@@ -118,19 +118,6 @@
       "rndDiff": -1
     },
     {
-      "abbr": "PRX",
-      "name": "Perfect RetaXe",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 3,
-      "mapL": 3,
-      "rndW": 63,
-      "rndL": 66,
-      "rank": 10,
-      "mapDiff": 0,
-      "rndDiff": -3
-    },
-    {
       "abbr": "BLG",
       "name": "Bartho Lomew Gaming",
       "matchW": 1,
@@ -139,7 +126,7 @@
       "mapL": 3,
       "rndW": 64,
       "rndL": 62,
-      "rank": 11,
+      "rank": 10,
       "mapDiff": -1,
       "rndDiff": 2
     },
@@ -152,9 +139,22 @@
       "mapL": 3,
       "rndW": 52,
       "rndL": 53,
-      "rank": 12,
+      "rank": 11,
       "mapDiff": -1,
       "rndDiff": -1
+    },
+    {
+      "abbr": "NBR",
+      "name": "Namebrand Ramyeon",
+      "matchW": 1,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 5,
+      "rndW": 67,
+      "rndL": 81,
+      "rank": 12,
+      "mapDiff": -3,
+      "rndDiff": -14
     },
     {
       "abbr": "XLG",
@@ -332,30 +332,30 @@
       "rndDiff": 26
     },
     {
+      "abbr": "PRX",
+      "name": "Perfect RetaXe",
+      "matchW": 2,
+      "matchL": 1,
+      "mapW": 5,
+      "mapL": 3,
+      "rndW": 89,
+      "rndL": 86,
+      "rank": 2,
+      "mapDiff": 2,
+      "rndDiff": 3
+    },
+    {
       "abbr": "NBR",
       "name": "Namebrand Ramyeon",
       "matchW": 1,
-      "matchL": 1,
+      "matchL": 2,
       "mapW": 2,
-      "mapL": 3,
-      "rndW": 47,
-      "rndL": 55,
-      "rank": 2,
-      "mapDiff": -1,
-      "rndDiff": -8
-    },
-    {
-      "abbr": "PRX",
-      "name": "Perfect RetaXe",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 3,
-      "mapL": 3,
-      "rndW": 63,
-      "rndL": 66,
+      "mapL": 5,
+      "rndW": 67,
+      "rndL": 81,
       "rank": 3,
-      "mapDiff": 0,
-      "rndDiff": -3
+      "mapDiff": -3,
+      "rndDiff": -14
     },
     {
       "abbr": "DRX",

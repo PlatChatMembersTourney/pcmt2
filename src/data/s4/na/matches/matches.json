@@ -6,15 +6,1569 @@
     "team1Name": "Namebrand Ramyeon",
     "team2Name": "Perfect RetaXe",
     "score1": 0,
-    "score2": 0,
-    "completed": false,
+    "score2": 2,
+    "completed": true,
     "bestOf": 3,
     "date": "2026-12-20T20:00:00Z",
     "stage": "Group C",
-    "winChance": {
-      "team1": 0.466,
-      "team2": 0.534
-    }
+    "veto": "PRX bans Summit, NBR bans Corrode, PRX picks Bind, NBR picks Haven, PRX bans Sunset, NBR bans Abyss, Lotus remains",
+    "maps": [
+      {
+        "name": "Bind",
+        "score1": 9,
+        "score2": 13
+      },
+      {
+        "name": "Haven",
+        "score1": 11,
+        "score2": 13
+      }
+    ],
+    "combinedStats": [
+      {
+        "team": "NBR",
+        "teamName": "Namebrand Ramyeon",
+        "players": [
+          {
+            "Player": "Josh",
+            "R1.0": 1.287,
+            "ACS": 257,
+            "K": 44,
+            "D": 26,
+            "A": 11,
+            "PlusMinus": 18,
+            "KAST": 0.739,
+            "ADR": 170.9,
+            "HS%": 0.3,
+            "FK": 3,
+            "FD": 1,
+            "PlusMinus2": 2
+          },
+          {
+            "Player": "platy",
+            "R1.0": 0.919,
+            "ACS": 210,
+            "K": 33,
+            "D": 37,
+            "A": 8,
+            "PlusMinus": -4,
+            "KAST": 0.652,
+            "ADR": 134.3,
+            "HS%": 0.137,
+            "FK": 9,
+            "FD": 7,
+            "PlusMinus2": 2
+          },
+          {
+            "Player": "makya",
+            "R1.0": 0.814,
+            "ACS": 171,
+            "K": 29,
+            "D": 38,
+            "A": 15,
+            "PlusMinus": -9,
+            "KAST": 0.63,
+            "ADR": 104.3,
+            "HS%": 0.275,
+            "FK": 4,
+            "FD": 4,
+            "PlusMinus2": 0
+          },
+          {
+            "Player": "art",
+            "R1.0": 0.806,
+            "ACS": 174,
+            "K": 26,
+            "D": 33,
+            "A": 6,
+            "PlusMinus": -7,
+            "KAST": 0.63,
+            "ADR": 114.1,
+            "HS%": 0.135,
+            "FK": 9,
+            "FD": 5,
+            "PlusMinus2": 4
+          },
+          {
+            "Player": "lore",
+            "R1.0": 0.61,
+            "ACS": 109,
+            "K": 15,
+            "D": 39,
+            "A": 23,
+            "PlusMinus": -24,
+            "KAST": 0.652,
+            "ADR": 74.3,
+            "HS%": 0.069,
+            "FK": 1,
+            "FD": 3,
+            "PlusMinus2": -2
+          }
+        ]
+      },
+      {
+        "team": "PRX",
+        "teamName": "Perfect RetaXe",
+        "players": [
+          {
+            "Player": "MrCrocMan",
+            "R1.0": 1.393,
+            "ACS": 288,
+            "K": 48,
+            "D": 26,
+            "A": 13,
+            "PlusMinus": 22,
+            "KAST": 0.804,
+            "ADR": 182.2,
+            "HS%": 0.322,
+            "FK": 6,
+            "FD": 3,
+            "PlusMinus2": 3
+          },
+          {
+            "Player": "ToastEmUp",
+            "R1.0": 1.362,
+            "ACS": 274,
+            "K": 41,
+            "D": 29,
+            "A": 26,
+            "PlusMinus": 12,
+            "KAST": 0.804,
+            "ADR": 188.7,
+            "HS%": 0.223,
+            "FK": 2,
+            "FD": 4,
+            "PlusMinus2": -2
+          },
+          {
+            "Player": "Jaden",
+            "R1.0": 1.191,
+            "ACS": 256,
+            "K": 44,
+            "D": 28,
+            "A": 4,
+            "PlusMinus": 16,
+            "KAST": 0.695,
+            "ADR": 159.6,
+            "HS%": 0.206,
+            "FK": 8,
+            "FD": 4,
+            "PlusMinus2": 4
+          },
+          {
+            "Player": "Tawngay",
+            "R1.0": 0.847,
+            "ACS": 163,
+            "K": 25,
+            "D": 32,
+            "A": 12,
+            "PlusMinus": -7,
+            "KAST": 0.696,
+            "ADR": 111.4,
+            "HS%": 0.244,
+            "FK": 2,
+            "FD": 8,
+            "PlusMinus2": -6
+          },
+          {
+            "Player": "Hankyjanky",
+            "R1.0": 0.633,
+            "ACS": 111,
+            "K": 15,
+            "D": 32,
+            "A": 13,
+            "PlusMinus": -17,
+            "KAST": 0.565,
+            "ADR": 88.1,
+            "HS%": 0.277,
+            "FK": 2,
+            "FD": 7,
+            "PlusMinus2": -5
+          }
+        ]
+      }
+    ],
+    "mapDetails": [
+      {
+        "name": "Bind",
+        "score1": 9,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 5,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 18,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 2,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 20,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 21,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 22,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NBR",
+            "teamName": "Namebrand Ramyeon",
+            "players": [
+              {
+                "Player": "Josh",
+                "Agent": "Skye",
+                "R1.0": 1.298,
+                "ACS": 265,
+                "K": 22,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": 9,
+                "KAST": 0.727,
+                "ADR": 168.6,
+                "HS%": 0.355,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "platy",
+                "Agent": "Chamber",
+                "R1.0": 0.958,
+                "ACS": 229,
+                "K": 18,
+                "D": 17,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.591,
+                "ADR": 137.8,
+                "HS%": 0.114,
+                "FK": 6,
+                "FD": 5,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "makya",
+                "Agent": "Hush",
+                "R1.0": 0.93,
+                "ACS": 192,
+                "K": 15,
+                "D": 18,
+                "A": 9,
+                "PlusMinus": -3,
+                "KAST": 0.727,
+                "ADR": 118.3,
+                "HS%": 0.28,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "art",
+                "Agent": "Raze",
+                "R1.0": 0.766,
+                "ACS": 143,
+                "K": 10,
+                "D": 14,
+                "A": 5,
+                "PlusMinus": -4,
+                "KAST": 0.682,
+                "ADR": 93.0,
+                "HS%": 0.096,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "lore",
+                "Agent": "Clove",
+                "R1.0": 0.721,
+                "ACS": 137,
+                "K": 10,
+                "D": 19,
+                "A": 9,
+                "PlusMinus": -9,
+                "KAST": 0.773,
+                "ADR": 86.5,
+                "HS%": 0.06,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              }
+            ]
+          },
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Brimstone",
+                "R1.0": 1.221,
+                "ACS": 246,
+                "K": 17,
+                "D": 16,
+                "A": 12,
+                "PlusMinus": 1,
+                "KAST": 0.773,
+                "ADR": 180.7,
+                "HS%": 0.209,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Chamber",
+                "R1.0": 1.136,
+                "ACS": 260,
+                "K": 22,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": 7,
+                "KAST": 0.636,
+                "ADR": 147.6,
+                "HS%": 0.128,
+                "FK": 5,
+                "FD": 3,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Phoenix",
+                "R1.0": 1.131,
+                "ACS": 227,
+                "K": 17,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": 4,
+                "KAST": 0.818,
+                "ADR": 140.5,
+                "HS%": 0.311,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Raze",
+                "R1.0": 0.972,
+                "ACS": 204,
+                "K": 16,
+                "D": 16,
+                "A": 3,
+                "PlusMinus": 0,
+                "KAST": 0.682,
+                "ADR": 139.7,
+                "HS%": 0.229,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Skye",
+                "R1.0": 0.726,
+                "ACS": 134,
+                "K": 9,
+                "D": 15,
+                "A": 7,
+                "PlusMinus": -6,
+                "KAST": 0.591,
+                "ADR": 98.2,
+                "HS%": 0.262,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "Josh",
+                  "Agent": "Skye",
+                  "R1.0": 1.76,
+                  "ACS": 349,
+                  "K": 13,
+                  "D": 3,
+                  "A": 3,
+                  "PlusMinus": 10,
+                  "KAST": 0.8,
+                  "ADR": 225.6,
+                  "HS%": 0.378,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Raze",
+                  "R1.0": 0.843,
+                  "ACS": 126,
+                  "K": 4,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.8,
+                  "ADR": 90.6,
+                  "HS%": 0.091,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "platy",
+                  "Agent": "Chamber",
+                  "R1.0": 0.817,
+                  "ACS": 192,
+                  "K": 7,
+                  "D": 8,
+                  "A": 1,
+                  "PlusMinus": -1,
+                  "KAST": 0.5,
+                  "ADR": 122.6,
+                  "HS%": 0.158,
+                  "FK": 2,
+                  "FD": 3,
+                  "PlusMinus2": -1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 0.81,
+                  "ACS": 163,
+                  "K": 6,
+                  "D": 8,
+                  "A": 4,
+                  "PlusMinus": -2,
+                  "KAST": 0.7,
+                  "ADR": 89.1,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 3,
+                  "PlusMinus2": -2,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Clove",
+                  "R1.0": 0.683,
+                  "ACS": 125,
+                  "K": 3,
+                  "D": 9,
+                  "A": 8,
+                  "PlusMinus": -6,
+                  "KAST": 0.8,
+                  "ADR": 72.4,
+                  "HS%": 0.053,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 10
+                }
+              ]
+            },
+            {
+              "team": "PRX",
+              "teamName": "Perfect RetaXe",
+              "players": [
+                {
+                  "Player": "Jaden",
+                  "Agent": "Chamber",
+                  "R1.0": 1.597,
+                  "ACS": 337,
+                  "K": 16,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": 9,
+                  "KAST": 0.917,
+                  "ADR": 199.8,
+                  "HS%": 0.138,
+                  "FK": 4,
+                  "FD": 1,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "ToastEmUp",
+                  "Agent": "Brimstone",
+                  "R1.0": 1.345,
+                  "ACS": 277,
+                  "K": 10,
+                  "D": 10,
+                  "A": 9,
+                  "PlusMinus": 0,
+                  "KAST": 0.833,
+                  "ADR": 209.3,
+                  "HS%": 0.225,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tawngay",
+                  "Agent": "Raze",
+                  "R1.0": 1.033,
+                  "ACS": 205,
+                  "K": 10,
+                  "D": 9,
+                  "A": 2,
+                  "PlusMinus": 1,
+                  "KAST": 0.667,
+                  "ADR": 143.9,
+                  "HS%": 0.231,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hankyjanky",
+                  "Agent": "Skye",
+                  "R1.0": 0.964,
+                  "ACS": 180,
+                  "K": 7,
+                  "D": 8,
+                  "A": 5,
+                  "PlusMinus": -1,
+                  "KAST": 0.667,
+                  "ADR": 134.0,
+                  "HS%": 0.286,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MrCrocMan",
+                  "Agent": "Phoenix",
+                  "R1.0": 0.774,
+                  "ACS": 131,
+                  "K": 5,
+                  "D": 8,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.75,
+                  "ADR": 91.6,
+                  "HS%": 0.235,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "platy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.076,
+                  "ACS": 260,
+                  "K": 11,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": 2,
+                  "KAST": 0.667,
+                  "ADR": 150.4,
+                  "HS%": 0.08,
+                  "FK": 4,
+                  "FD": 2,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 1.031,
+                  "ACS": 217,
+                  "K": 9,
+                  "D": 10,
+                  "A": 5,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 142.6,
+                  "HS%": 0.314,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Josh",
+                  "Agent": "Skye",
+                  "R1.0": 0.913,
+                  "ACS": 195,
+                  "K": 9,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.667,
+                  "ADR": 121.1,
+                  "HS%": 0.32,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Clove",
+                  "R1.0": 0.752,
+                  "ACS": 147,
+                  "K": 7,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": -3,
+                  "KAST": 0.75,
+                  "ADR": 98.3,
+                  "HS%": 0.065,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Raze",
+                  "R1.0": 0.701,
+                  "ACS": 158,
+                  "K": 6,
+                  "D": 9,
+                  "A": 2,
+                  "PlusMinus": -3,
+                  "KAST": 0.583,
+                  "ADR": 95.0,
+                  "HS%": 0.1,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "PRX",
+              "teamName": "Perfect RetaXe",
+              "players": [
+                {
+                  "Player": "MrCrocMan",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.561,
+                  "ACS": 343,
+                  "K": 12,
+                  "D": 5,
+                  "A": 2,
+                  "PlusMinus": 7,
+                  "KAST": 0.9,
+                  "ADR": 199.3,
+                  "HS%": 0.357,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "ToastEmUp",
+                  "Agent": "Brimstone",
+                  "R1.0": 1.071,
+                  "ACS": 208,
+                  "K": 7,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 1,
+                  "KAST": 0.7,
+                  "ADR": 146.3,
+                  "HS%": 0.185,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Tawngay",
+                  "Agent": "Raze",
+                  "R1.0": 0.899,
+                  "ACS": 202,
+                  "K": 6,
+                  "D": 7,
+                  "A": 1,
+                  "PlusMinus": -1,
+                  "KAST": 0.7,
+                  "ADR": 134.7,
+                  "HS%": 0.227,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Jaden",
+                  "Agent": "Chamber",
+                  "R1.0": 0.583,
+                  "ACS": 167,
+                  "K": 6,
+                  "D": 8,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.3,
+                  "ADR": 85.0,
+                  "HS%": 0.1,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 10
+                },
+                {
+                  "Player": "Hankyjanky",
+                  "Agent": "Skye",
+                  "R1.0": 0.441,
+                  "ACS": 79,
+                  "K": 2,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -5,
+                  "KAST": 0.5,
+                  "ADR": 55.2,
+                  "HS%": 0.214,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 10
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Haven",
+        "score1": 11,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 5,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 21,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 22,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 23,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 24,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NBR",
+            "teamName": "Namebrand Ramyeon",
+            "players": [
+              {
+                "Player": "Josh",
+                "Agent": "Sova",
+                "R1.0": 1.277,
+                "ACS": 249,
+                "K": 22,
+                "D": 13,
+                "A": 5,
+                "PlusMinus": 9,
+                "KAST": 0.75,
+                "ADR": 173.1,
+                "HS%": 0.25,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "platy",
+                "Agent": "Cypher",
+                "R1.0": 0.882,
+                "ACS": 193,
+                "K": 15,
+                "D": 20,
+                "A": 6,
+                "PlusMinus": -5,
+                "KAST": 0.708,
+                "ADR": 131.0,
+                "HS%": 0.159,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "art",
+                "Agent": "Jett",
+                "R1.0": 0.842,
+                "ACS": 203,
+                "K": 16,
+                "D": 19,
+                "A": 1,
+                "PlusMinus": -3,
+                "KAST": 0.583,
+                "ADR": 133.4,
+                "HS%": 0.17,
+                "FK": 7,
+                "FD": 4,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "makya",
+                "Agent": "Hush",
+                "R1.0": 0.708,
+                "ACS": 152,
+                "K": 14,
+                "D": 20,
+                "A": 6,
+                "PlusMinus": -6,
+                "KAST": 0.542,
+                "ADR": 91.5,
+                "HS%": 0.27,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "lore",
+                "Agent": "Clove",
+                "R1.0": 0.508,
+                "ACS": 83,
+                "K": 5,
+                "D": 20,
+                "A": 14,
+                "PlusMinus": -15,
+                "KAST": 0.542,
+                "ADR": 63.1,
+                "HS%": 0.077,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3
+              }
+            ]
+          },
+          {
+            "team": "PRX",
+            "teamName": "Perfect RetaXe",
+            "players": [
+              {
+                "Player": "MrCrocMan",
+                "Agent": "Phoenix",
+                "R1.0": 1.633,
+                "ACS": 343,
+                "K": 31,
+                "D": 13,
+                "A": 7,
+                "PlusMinus": 18,
+                "KAST": 0.792,
+                "ADR": 220.4,
+                "HS%": 0.333,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "ToastEmUp",
+                "Agent": "Omen",
+                "R1.0": 1.492,
+                "ACS": 300,
+                "K": 24,
+                "D": 13,
+                "A": 14,
+                "PlusMinus": 11,
+                "KAST": 0.833,
+                "ADR": 196.0,
+                "HS%": 0.235,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "Jaden",
+                "Agent": "Chamber",
+                "R1.0": 1.242,
+                "ACS": 252,
+                "K": 22,
+                "D": 13,
+                "A": 2,
+                "PlusMinus": 9,
+                "KAST": 0.75,
+                "ADR": 170.6,
+                "HS%": 0.277,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "Tawngay",
+                "Agent": "Sova",
+                "R1.0": 0.732,
+                "ACS": 126,
+                "K": 9,
+                "D": 16,
+                "A": 9,
+                "PlusMinus": -7,
+                "KAST": 0.708,
+                "ADR": 85.5,
+                "HS%": 0.257,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "Hankyjanky",
+                "Agent": "Neon",
+                "R1.0": 0.548,
+                "ACS": 89,
+                "K": 6,
+                "D": 17,
+                "A": 6,
+                "PlusMinus": -11,
+                "KAST": 0.542,
+                "ADR": 78.8,
+                "HS%": 0.29,
+                "FK": 2,
+                "FD": 5,
+                "PlusMinus2": -3
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "Josh",
+                  "Agent": "Sova",
+                  "R1.0": 1.407,
+                  "ACS": 288,
+                  "K": 12,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 6,
+                  "KAST": 0.75,
+                  "ADR": 195.7,
+                  "HS%": 0.3,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 0.915,
+                  "ACS": 186,
+                  "K": 9,
+                  "D": 10,
+                  "A": 5,
+                  "PlusMinus": -1,
+                  "KAST": 0.583,
+                  "ADR": 117.3,
+                  "HS%": 0.138,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "platy",
+                  "Agent": "Cypher",
+                  "R1.0": 0.8,
+                  "ACS": 168,
+                  "K": 6,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 108.7,
+                  "HS%": 0.19,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Jett",
+                  "R1.0": 0.632,
+                  "ACS": 151,
+                  "K": 6,
+                  "D": 9,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.5,
+                  "ADR": 92.8,
+                  "HS%": 0.174,
+                  "FK": 2,
+                  "FD": 3,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Clove",
+                  "R1.0": 0.522,
+                  "ACS": 61,
+                  "K": 2,
+                  "D": 9,
+                  "A": 8,
+                  "PlusMinus": -7,
+                  "KAST": 0.667,
+                  "ADR": 40.2,
+                  "HS%": 0.067,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "PRX",
+              "teamName": "Perfect RetaXe",
+              "players": [
+                {
+                  "Player": "ToastEmUp",
+                  "Agent": "Omen",
+                  "R1.0": 1.634,
+                  "ACS": 305,
+                  "K": 14,
+                  "D": 6,
+                  "A": 7,
+                  "PlusMinus": 8,
+                  "KAST": 0.917,
+                  "ADR": 198.8,
+                  "HS%": 0.25,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "MrCrocMan",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.573,
+                  "ACS": 334,
+                  "K": 15,
+                  "D": 7,
+                  "A": 4,
+                  "PlusMinus": 8,
+                  "KAST": 0.833,
+                  "ADR": 203.8,
+                  "HS%": 0.316,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Jaden",
+                  "Agent": "Chamber",
+                  "R1.0": 1.286,
+                  "ACS": 277,
+                  "K": 11,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": 4,
+                  "KAST": 0.75,
+                  "ADR": 187.5,
+                  "HS%": 0.4,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tawngay",
+                  "Agent": "Sova",
+                  "R1.0": 0.917,
+                  "ACS": 179,
+                  "K": 7,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": -2,
+                  "KAST": 0.833,
+                  "ADR": 116.5,
+                  "HS%": 0.316,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hankyjanky",
+                  "Agent": "Neon",
+                  "R1.0": 0.364,
+                  "ACS": 50,
+                  "K": 2,
+                  "D": 8,
+                  "A": 1,
+                  "PlusMinus": -6,
+                  "KAST": 0.417,
+                  "ADR": 47.1,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 4,
+                  "PlusMinus2": -3,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "Josh",
+                  "Agent": "Sova",
+                  "R1.0": 1.148,
+                  "ACS": 209,
+                  "K": 10,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": 3,
+                  "KAST": 0.75,
+                  "ADR": 150.6,
+                  "HS%": 0.188,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Jett",
+                  "R1.0": 1.053,
+                  "ACS": 254,
+                  "K": 10,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": 0,
+                  "KAST": 0.667,
+                  "ADR": 174.0,
+                  "HS%": 0.167,
+                  "FK": 5,
+                  "FD": 1,
+                  "PlusMinus2": 4,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "platy",
+                  "Agent": "Cypher",
+                  "R1.0": 0.964,
+                  "ACS": 218,
+                  "K": 9,
+                  "D": 11,
+                  "A": 2,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 153.4,
+                  "HS%": 0.143,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 0.501,
+                  "ACS": 118,
+                  "K": 5,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": -5,
+                  "KAST": 0.5,
+                  "ADR": 65.7,
+                  "HS%": 0.75,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Clove",
+                  "R1.0": 0.494,
+                  "ACS": 105,
+                  "K": 3,
+                  "D": 11,
+                  "A": 6,
+                  "PlusMinus": -8,
+                  "KAST": 0.417,
+                  "ADR": 86.0,
+                  "HS%": 0.083,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "PRX",
+              "teamName": "Perfect RetaXe",
+              "players": [
+                {
+                  "Player": "MrCrocMan",
+                  "Agent": "Phoenix",
+                  "R1.0": 1.693,
+                  "ACS": 353,
+                  "K": 16,
+                  "D": 6,
+                  "A": 3,
+                  "PlusMinus": 10,
+                  "KAST": 0.75,
+                  "ADR": 236.9,
+                  "HS%": 0.353,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "ToastEmUp",
+                  "Agent": "Omen",
+                  "R1.0": 1.349,
+                  "ACS": 294,
+                  "K": 10,
+                  "D": 7,
+                  "A": 7,
+                  "PlusMinus": 3,
+                  "KAST": 0.75,
+                  "ADR": 193.2,
+                  "HS%": 0.22,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Jaden",
+                  "Agent": "Chamber",
+                  "R1.0": 1.2,
+                  "ACS": 228,
+                  "K": 11,
+                  "D": 6,
+                  "A": 0,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 153.8,
+                  "HS%": 0.185,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Hankyjanky",
+                  "Agent": "Neon",
+                  "R1.0": 0.732,
+                  "ACS": 129,
+                  "K": 4,
+                  "D": 9,
+                  "A": 5,
+                  "PlusMinus": -5,
+                  "KAST": 0.667,
+                  "ADR": 110.6,
+                  "HS%": 0.333,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Tawngay",
+                  "Agent": "Sova",
+                  "R1.0": 0.547,
+                  "ACS": 73,
+                  "K": 2,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": -5,
+                  "KAST": 0.583,
+                  "ADR": 54.4,
+                  "HS%": 0.188,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "streamLink": "https://www.youtube.com/live/SyTUGnibWYY"
   },
   {
     "id": "blg-vs-xlg-s4-group-d-2026-12-20",

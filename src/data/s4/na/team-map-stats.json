@@ -1595,13 +1595,13 @@
   "NBR": {
     "team": "NBR",
     "teamName": "Namebrand Ramyeon",
-    "overallAtkPct": 0.481,
-    "overallDefPct": 0.438,
+    "overallAtkPct": 0.487,
+    "overallDefPct": 0.417,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1628,14 +1628,14 @@
         "map": "Bind",
         "pick": 0,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 19,
-        "roundsWon": 6,
-        "roundPct": 0.316,
-        "atkPct": 0.25,
-        "defPct": 0.429
+        "rounds": 41,
+        "roundsWon": 15,
+        "roundPct": 0.366,
+        "atkPct": 0.364,
+        "defPct": 0.368
       },
       {
         "map": "Breeze",
@@ -1653,7 +1653,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 2,
+        "ban": 3,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -1678,16 +1678,16 @@
       },
       {
         "map": "Haven",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 24,
+        "roundsWon": 11,
+        "roundPct": 0.458,
+        "atkPct": 0.5,
+        "defPct": 0.417
       },
       {
         "map": "Icebox",
@@ -1949,8 +1949,8 @@
   "PRX": {
     "team": "PRX",
     "teamName": "Perfect RetaXe",
-    "overallAtkPct": 0.535,
-    "overallDefPct": 0.431,
+    "overallAtkPct": 0.558,
+    "overallDefPct": 0.45,
     "maps": [
       {
         "map": "Abyss",
@@ -1980,16 +1980,16 @@
       },
       {
         "map": "Bind",
-        "pick": 0,
+        "pick": 1,
         "ban": 1,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 19,
-        "roundsWon": 13,
-        "roundPct": 0.684,
-        "atkPct": 0.75,
-        "defPct": 0.571
+        "rounds": 41,
+        "roundsWon": 26,
+        "roundPct": 0.634,
+        "atkPct": 0.708,
+        "defPct": 0.529
       },
       {
         "map": "Breeze",
@@ -2034,14 +2034,14 @@
         "map": "Haven",
         "pick": 0,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 24,
+        "roundsWon": 13,
+        "roundPct": 0.542,
+        "atkPct": 0.583,
+        "defPct": 0.5
       },
       {
         "map": "Icebox",
@@ -2098,7 +2098,7 @@
       {
         "map": "Summit",
         "pick": 1,
-        "ban": 1,
+        "ban": 2,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -2111,7 +2111,7 @@
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 2,
         "won": 1,
         "winPct": 0.5,
