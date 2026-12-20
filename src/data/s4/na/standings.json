@@ -131,6 +131,19 @@
       "rndDiff": -3
     },
     {
+      "abbr": "BLG",
+      "name": "Bartho Lomew Gaming",
+      "matchW": 1,
+      "matchL": 1,
+      "mapW": 2,
+      "mapL": 3,
+      "rndW": 64,
+      "rndL": 62,
+      "rank": 11,
+      "mapDiff": -1,
+      "rndDiff": 2
+    },
+    {
       "abbr": "GENG",
       "name": "Generally Goofy",
       "matchW": 1,
@@ -139,7 +152,7 @@
       "mapL": 3,
       "rndW": 52,
       "rndL": 53,
-      "rank": 11,
+      "rank": 12,
       "mapDiff": -1,
       "rndDiff": -1
     },
@@ -147,27 +160,14 @@
       "abbr": "XLG",
       "name": "Xtremely Lacking Gamesense",
       "matchW": 0,
-      "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 27,
-      "rndL": 33,
-      "rank": 12,
-      "mapDiff": -1,
-      "rndDiff": -6
-    },
-    {
-      "abbr": "BLG",
-      "name": "Bartho Lomew Gaming",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 26,
-      "rndL": 31,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 4,
+      "rndW": 58,
+      "rndL": 71,
       "rank": 13,
       "mapDiff": -2,
-      "rndDiff": -5
+      "rndDiff": -13
     },
     {
       "abbr": "DRX",
@@ -386,6 +386,19 @@
       "rndDiff": 12
     },
     {
+      "abbr": "BLG",
+      "name": "Bartho Lomew Gaming",
+      "matchW": 1,
+      "matchL": 1,
+      "mapW": 2,
+      "mapL": 3,
+      "rndW": 64,
+      "rndL": 62,
+      "rank": 2,
+      "mapDiff": -1,
+      "rndDiff": 2
+    },
+    {
       "abbr": "GENG",
       "name": "Generally Goofy",
       "matchW": 1,
@@ -394,7 +407,7 @@
       "mapL": 3,
       "rndW": 52,
       "rndL": 53,
-      "rank": 2,
+      "rank": 3,
       "mapDiff": -1,
       "rndDiff": -1
     },
@@ -402,27 +415,14 @@
       "abbr": "XLG",
       "name": "Xtremely Lacking Gamesense",
       "matchW": 0,
-      "matchL": 1,
-      "mapW": 1,
-      "mapL": 2,
-      "rndW": 27,
-      "rndL": 33,
-      "rank": 3,
-      "mapDiff": -1,
-      "rndDiff": -6
-    },
-    {
-      "abbr": "BLG",
-      "name": "Bartho Lomew Gaming",
-      "matchW": 0,
-      "matchL": 1,
-      "mapW": 0,
-      "mapL": 2,
-      "rndW": 26,
-      "rndL": 31,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 4,
+      "rndW": 58,
+      "rndL": 71,
       "rank": 4,
       "mapDiff": -2,
-      "rndDiff": -5
+      "rndDiff": -13
     }
   ]
 }

@@ -4,10 +4,2262 @@
   "team2": "XLG",
   "team1Name": "Bartho Lomew Gaming",
   "team2Name": "Xtremely Lacking Gamesense",
-  "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score1": 2,
+  "score2": 1,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-20T03:00:00Z",
-  "stage": "Group D"
+  "stage": "Group D",
+  "veto": "XLG bans Bind, BLG bans Corrode, XLG picks Lotus, BLG picks Abyss, XLG bans Summit, BLG bans Haven, Sunset remains",
+  "maps": [
+    {
+      "name": "Lotus",
+      "score1": 12,
+      "score2": 14
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 7
+    },
+    {
+      "name": "Sunset",
+      "score1": 13,
+      "score2": 10
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "BLG",
+      "teamName": "Bartho Lomew Gaming",
+      "players": [
+        {
+          "Player": "Sting",
+          "R1.0": 1.457,
+          "ACS": 328,
+          "K": 80,
+          "D": 54,
+          "A": 17,
+          "PlusMinus": 26,
+          "KAST": 0.768,
+          "ADR": 227.8,
+          "HS%": 0.269,
+          "FK": 11,
+          "FD": 5,
+          "PlusMinus2": 6
+        },
+        {
+          "Player": "phuzzy",
+          "R1.0": 1.149,
+          "ACS": 242,
+          "K": 62,
+          "D": 41,
+          "A": 7,
+          "PlusMinus": 21,
+          "KAST": 0.696,
+          "ADR": 151.4,
+          "HS%": 0.345,
+          "FK": 18,
+          "FD": 5,
+          "PlusMinus2": 13
+        },
+        {
+          "Player": "amara",
+          "R1.0": 1.025,
+          "ACS": 192,
+          "K": 47,
+          "D": 45,
+          "A": 24,
+          "PlusMinus": 2,
+          "KAST": 0.768,
+          "ADR": 128.2,
+          "HS%": 0.111,
+          "FK": 9,
+          "FD": 5,
+          "PlusMinus2": 4
+        },
+        {
+          "Player": "asher",
+          "R1.0": 0.915,
+          "ACS": 159,
+          "K": 39,
+          "D": 43,
+          "A": 24,
+          "PlusMinus": -4,
+          "KAST": 0.725,
+          "ADR": 109.6,
+          "HS%": 0.294,
+          "FK": 3,
+          "FD": 5,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "caesparz",
+          "R1.0": 0.881,
+          "ACS": 159,
+          "K": 36,
+          "D": 46,
+          "A": 27,
+          "PlusMinus": -10,
+          "KAST": 0.739,
+          "ADR": 107.5,
+          "HS%": 0.116,
+          "FK": 3,
+          "FD": 5,
+          "PlusMinus2": -2
+        }
+      ]
+    },
+    {
+      "team": "XLG",
+      "teamName": "Xtremely Lacking Gamesense",
+      "players": [
+        {
+          "Player": "night",
+          "R1.0": 1.104,
+          "ACS": 238,
+          "K": 58,
+          "D": 53,
+          "A": 21,
+          "PlusMinus": 5,
+          "KAST": 0.696,
+          "ADR": 157.9,
+          "HS%": 0.258,
+          "FK": 8,
+          "FD": 5,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "hyypernova",
+          "R1.0": 0.918,
+          "ACS": 197,
+          "K": 45,
+          "D": 55,
+          "A": 22,
+          "PlusMinus": -10,
+          "KAST": 0.71,
+          "ADR": 126.7,
+          "HS%": 0.245,
+          "FK": 4,
+          "FD": 1,
+          "PlusMinus2": 3
+        },
+        {
+          "Player": "longclaw",
+          "R1.0": 0.911,
+          "ACS": 171,
+          "K": 43,
+          "D": 49,
+          "A": 23,
+          "PlusMinus": -6,
+          "KAST": 0.71,
+          "ADR": 113.6,
+          "HS%": 0.212,
+          "FK": 3,
+          "FD": 5,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "skye",
+          "R1.0": 0.902,
+          "ACS": 198,
+          "K": 49,
+          "D": 51,
+          "A": 11,
+          "PlusMinus": -2,
+          "KAST": 0.594,
+          "ADR": 126.6,
+          "HS%": 0.336,
+          "FK": 5,
+          "FD": 12,
+          "PlusMinus2": -7
+        },
+        {
+          "Player": "Ender",
+          "R1.0": 0.711,
+          "ACS": 153,
+          "K": 34,
+          "D": 56,
+          "A": 17,
+          "PlusMinus": -22,
+          "KAST": 0.594,
+          "ADR": 102.3,
+          "HS%": 0.177,
+          "FK": 5,
+          "FD": 21,
+          "PlusMinus2": -16
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Lotus",
+      "score1": 12,
+      "score2": 14,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 24,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 25,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 26,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        }
+      ],
+      "stats": [
+        {
+          "team": "BLG",
+          "teamName": "Bartho Lomew Gaming",
+          "players": [
+            {
+              "Player": "Sting",
+              "Agent": "Hush",
+              "R1.0": 1.334,
+              "ACS": 299,
+              "K": 27,
+              "D": 22,
+              "A": 7,
+              "PlusMinus": 5,
+              "KAST": 0.731,
+              "ADR": 218.7,
+              "HS%": 0.27,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "amara",
+              "Agent": "Raze",
+              "R1.0": 1.11,
+              "ACS": 234,
+              "K": 22,
+              "D": 19,
+              "A": 8,
+              "PlusMinus": 3,
+              "KAST": 0.731,
+              "ADR": 147.9,
+              "HS%": 0.071,
+              "FK": 5,
+              "FD": 3,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "asher",
+              "Agent": "Harbor",
+              "R1.0": 0.977,
+              "ACS": 173,
+              "K": 15,
+              "D": 16,
+              "A": 12,
+              "PlusMinus": -1,
+              "KAST": 0.731,
+              "ADR": 119.7,
+              "HS%": 0.296,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "phuzzy",
+              "Agent": "Chamber",
+              "R1.0": 0.943,
+              "ACS": 171,
+              "K": 18,
+              "D": 14,
+              "A": 4,
+              "PlusMinus": 4,
+              "KAST": 0.615,
+              "ADR": 110.0,
+              "HS%": 0.414,
+              "FK": 6,
+              "FD": 1,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "caesparz",
+              "Agent": "Fade",
+              "R1.0": 0.803,
+              "ACS": 142,
+              "K": 10,
+              "D": 19,
+              "A": 14,
+              "PlusMinus": -9,
+              "KAST": 0.692,
+              "ADR": 110.1,
+              "HS%": 0.145,
+              "FK": 0,
+              "FD": 3,
+              "PlusMinus2": -3
+            }
+          ]
+        },
+        {
+          "team": "XLG",
+          "teamName": "Xtremely Lacking Gamesense",
+          "players": [
+            {
+              "Player": "night",
+              "Agent": "Neon",
+              "R1.0": 1.15,
+              "ACS": 256,
+              "K": 21,
+              "D": 19,
+              "A": 9,
+              "PlusMinus": 2,
+              "KAST": 0.692,
+              "ADR": 173.8,
+              "HS%": 0.179,
+              "FK": 4,
+              "FD": 1,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "hyypernova",
+              "Agent": "Omen",
+              "R1.0": 1.019,
+              "ACS": 202,
+              "K": 17,
+              "D": 19,
+              "A": 10,
+              "PlusMinus": -2,
+              "KAST": 0.846,
+              "ADR": 132.3,
+              "HS%": 0.234,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "Ender",
+              "Agent": "Vyse",
+              "R1.0": 0.998,
+              "ACS": 221,
+              "K": 20,
+              "D": 19,
+              "A": 4,
+              "PlusMinus": 1,
+              "KAST": 0.654,
+              "ADR": 143.5,
+              "HS%": 0.188,
+              "FK": 4,
+              "FD": 6,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "longclaw",
+              "Agent": "Fade",
+              "R1.0": 0.963,
+              "ACS": 182,
+              "K": 16,
+              "D": 18,
+              "A": 9,
+              "PlusMinus": -2,
+              "KAST": 0.769,
+              "ADR": 124.8,
+              "HS%": 0.24,
+              "FK": 3,
+              "FD": 2,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "skye",
+              "Agent": "Yoru",
+              "R1.0": 0.831,
+              "ACS": 152,
+              "K": 16,
+              "D": 17,
+              "A": 4,
+              "PlusMinus": -1,
+              "KAST": 0.654,
+              "ADR": 97.0,
+              "HS%": 0.31,
+              "FK": 0,
+              "FD": 5,
+              "PlusMinus2": -5
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.568,
+                "ACS": 353,
+                "K": 18,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": 7,
+                "KAST": 0.769,
+                "ADR": 242.3,
+                "HS%": 0.308,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "amara",
+                "Agent": "Raze",
+                "R1.0": 1.259,
+                "ACS": 273,
+                "K": 14,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": 5,
+                "KAST": 0.692,
+                "ADR": 154.9,
+                "HS%": 0.114,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 13
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 1.165,
+                "ACS": 175,
+                "K": 7,
+                "D": 6,
+                "A": 9,
+                "PlusMinus": 1,
+                "KAST": 0.923,
+                "ADR": 131.2,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.104,
+                "ACS": 193,
+                "K": 10,
+                "D": 6,
+                "A": 3,
+                "PlusMinus": 4,
+                "KAST": 0.769,
+                "ADR": 117.8,
+                "HS%": 0.316,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 13
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.632,
+                "ACS": 106,
+                "K": 3,
+                "D": 9,
+                "A": 7,
+                "PlusMinus": -6,
+                "KAST": 0.615,
+                "ADR": 78.2,
+                "HS%": 0.045,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 13
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "longclaw",
+                "Agent": "Fade",
+                "R1.0": 1.276,
+                "ACS": 248,
+                "K": 11,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": 3,
+                "KAST": 0.846,
+                "ADR": 165.7,
+                "HS%": 0.296,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 13
+              },
+              {
+                "Player": "night",
+                "Agent": "Neon",
+                "R1.0": 1.239,
+                "ACS": 277,
+                "K": 11,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": 2,
+                "KAST": 0.769,
+                "ADR": 180.9,
+                "HS%": 0.176,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 13
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Vyse",
+                "R1.0": 1.19,
+                "ACS": 265,
+                "K": 12,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 4,
+                "KAST": 0.692,
+                "ADR": 161.8,
+                "HS%": 0.205,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 1.076,
+                "ACS": 186,
+                "K": 10,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.769,
+                "ADR": 119.9,
+                "HS%": 0.375,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 13
+              },
+              {
+                "Player": "hyypernova",
+                "Agent": "Omen",
+                "R1.0": 0.824,
+                "ACS": 113,
+                "K": 5,
+                "D": 8,
+                "A": 6,
+                "PlusMinus": -3,
+                "KAST": 0.846,
+                "ADR": 86.3,
+                "HS%": 0.208,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.099,
+                "ACS": 245,
+                "K": 9,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": -2,
+                "KAST": 0.692,
+                "ADR": 195.1,
+                "HS%": 0.229,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.974,
+                "ACS": 178,
+                "K": 7,
+                "D": 10,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.769,
+                "ADR": 141.9,
+                "HS%": 0.212,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 13
+              },
+              {
+                "Player": "amara",
+                "Agent": "Raze",
+                "R1.0": 0.961,
+                "ACS": 195,
+                "K": 8,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -2,
+                "KAST": 0.769,
+                "ADR": 140.8,
+                "HS%": 0.025,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 0.79,
+                "ACS": 170,
+                "K": 8,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.538,
+                "ADR": 108.2,
+                "HS%": 0.346,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 13
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 0.783,
+                "ACS": 150,
+                "K": 8,
+                "D": 8,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.462,
+                "ADR": 102.3,
+                "HS%": 0.6,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 13
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "hyypernova",
+                "Agent": "Omen",
+                "R1.0": 1.214,
+                "ACS": 290,
+                "K": 12,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": 1,
+                "KAST": 0.846,
+                "ADR": 178.2,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 13
+              },
+              {
+                "Player": "night",
+                "Agent": "Neon",
+                "R1.0": 1.062,
+                "ACS": 235,
+                "K": 10,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": 0,
+                "KAST": 0.615,
+                "ADR": 166.6,
+                "HS%": 0.182,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Vyse",
+                "R1.0": 0.805,
+                "ACS": 178,
+                "K": 8,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.615,
+                "ADR": 125.1,
+                "HS%": 0.167,
+                "FK": 2,
+                "FD": 4,
+                "PlusMinus2": -2,
+                "Rounds": 13
+              },
+              {
+                "Player": "longclaw",
+                "Agent": "Fade",
+                "R1.0": 0.651,
+                "ACS": 116,
+                "K": 5,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.692,
+                "ADR": 84.0,
+                "HS%": 0.174,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 13
+              },
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 0.585,
+                "ACS": 117,
+                "K": 6,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.538,
+                "ADR": 74.0,
+                "HS%": 0.222,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 13
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Abyss",
+      "score1": 13,
+      "score2": 7,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "BLG",
+          "teamName": "Bartho Lomew Gaming",
+          "players": [
+            {
+              "Player": "Sting",
+              "Agent": "Hush",
+              "R1.0": 1.537,
+              "ACS": 348,
+              "K": 25,
+              "D": 15,
+              "A": 4,
+              "PlusMinus": 10,
+              "KAST": 0.9,
+              "ADR": 222.2,
+              "HS%": 0.246,
+              "FK": 5,
+              "FD": 0,
+              "PlusMinus2": 5
+            },
+            {
+              "Player": "phuzzy",
+              "Agent": "Chamber",
+              "R1.0": 1.418,
+              "ACS": 311,
+              "K": 23,
+              "D": 11,
+              "A": 1,
+              "PlusMinus": 12,
+              "KAST": 0.8,
+              "ADR": 187.9,
+              "HS%": 0.286,
+              "FK": 8,
+              "FD": 1,
+              "PlusMinus2": 7
+            },
+            {
+              "Player": "asher",
+              "Agent": "Harbor",
+              "R1.0": 1.168,
+              "ACS": 194,
+              "K": 15,
+              "D": 10,
+              "A": 7,
+              "PlusMinus": 5,
+              "KAST": 0.85,
+              "ADR": 133.2,
+              "HS%": 0.343,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "amara",
+              "Agent": "Yoru",
+              "R1.0": 1.154,
+              "ACS": 184,
+              "K": 14,
+              "D": 9,
+              "A": 6,
+              "PlusMinus": 5,
+              "KAST": 0.9,
+              "ADR": 128.2,
+              "HS%": 0.143,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "caesparz",
+              "Agent": "Sova",
+              "R1.0": 0.724,
+              "ACS": 112,
+              "K": 7,
+              "D": 12,
+              "A": 6,
+              "PlusMinus": -5,
+              "KAST": 0.75,
+              "ADR": 77.6,
+              "HS%": 0.086,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            }
+          ]
+        },
+        {
+          "team": "XLG",
+          "teamName": "Xtremely Lacking Gamesense",
+          "players": [
+            {
+              "Player": "night",
+              "Agent": "Omen",
+              "R1.0": 1.099,
+              "ACS": 236,
+              "K": 17,
+              "D": 16,
+              "A": 7,
+              "PlusMinus": 1,
+              "KAST": 0.7,
+              "ADR": 154.6,
+              "HS%": 0.348,
+              "FK": 1,
+              "FD": 3,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "skye",
+              "Agent": "Yoru",
+              "R1.0": 0.767,
+              "ACS": 193,
+              "K": 14,
+              "D": 17,
+              "A": 1,
+              "PlusMinus": -3,
+              "KAST": 0.5,
+              "ADR": 115.6,
+              "HS%": 0.429,
+              "FK": 0,
+              "FD": 3,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "longclaw",
+              "Agent": "Harbor",
+              "R1.0": 0.712,
+              "ACS": 135,
+              "K": 10,
+              "D": 16,
+              "A": 7,
+              "PlusMinus": -6,
+              "KAST": 0.6,
+              "ADR": 89.1,
+              "HS%": 0.241,
+              "FK": 0,
+              "FD": 2,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "hyypernova",
+              "Agent": "Sova",
+              "R1.0": 0.648,
+              "ACS": 141,
+              "K": 10,
+              "D": 17,
+              "A": 3,
+              "PlusMinus": -7,
+              "KAST": 0.55,
+              "ADR": 96.7,
+              "HS%": 0.211,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Ender",
+              "Agent": "Waylay",
+              "R1.0": 0.439,
+              "ACS": 98,
+              "K": 6,
+              "D": 18,
+              "A": 4,
+              "PlusMinus": -12,
+              "KAST": 0.5,
+              "ADR": 67.3,
+              "HS%": 0.273,
+              "FK": 0,
+              "FD": 9,
+              "PlusMinus2": -9
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.794,
+                "ACS": 434,
+                "K": 12,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": 5,
+                "KAST": 1.0,
+                "ADR": 274.8,
+                "HS%": 0.176,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 8
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.168,
+                "ACS": 286,
+                "K": 8,
+                "D": 6,
+                "A": 0,
+                "PlusMinus": 2,
+                "KAST": 0.625,
+                "ADR": 181.9,
+                "HS%": 0.467,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3,
+                "Rounds": 8
+              },
+              {
+                "Player": "amara",
+                "Agent": "Yoru",
+                "R1.0": 1.16,
+                "ACS": 222,
+                "K": 7,
+                "D": 4,
+                "A": 0,
+                "PlusMinus": 3,
+                "KAST": 0.75,
+                "ADR": 147.2,
+                "HS%": 0.08,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 8
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 0.921,
+                "ACS": 136,
+                "K": 4,
+                "D": 5,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.875,
+                "ADR": 94.2,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 8
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Sova",
+                "R1.0": 0.3,
+                "ACS": 46,
+                "K": 1,
+                "D": 7,
+                "A": 1,
+                "PlusMinus": -6,
+                "KAST": 0.625,
+                "ADR": 37.0,
+                "HS%": 0.0,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 8
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "night",
+                "Agent": "Omen",
+                "R1.0": 0.967,
+                "ACS": 217,
+                "K": 9,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.583,
+                "ADR": 153.2,
+                "HS%": 0.286,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "longclaw",
+                "Agent": "Harbor",
+                "R1.0": 0.857,
+                "ACS": 163,
+                "K": 7,
+                "D": 9,
+                "A": 5,
+                "PlusMinus": -2,
+                "KAST": 0.667,
+                "ADR": 105.5,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "hyypernova",
+                "Agent": "Sova",
+                "R1.0": 0.485,
+                "ACS": 105,
+                "K": 4,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.583,
+                "ADR": 74.0,
+                "HS%": 0.176,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Waylay",
+                "R1.0": 0.414,
+                "ACS": 100,
+                "K": 4,
+                "D": 11,
+                "A": 2,
+                "PlusMinus": -7,
+                "KAST": 0.417,
+                "ADR": 66.2,
+                "HS%": 0.444,
+                "FK": 0,
+                "FD": 6,
+                "PlusMinus2": -6,
+                "Rounds": 12
+              },
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 0.357,
+                "ACS": 93,
+                "K": 4,
+                "D": 11,
+                "A": 0,
+                "PlusMinus": -7,
+                "KAST": 0.417,
+                "ADR": 58.8,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.585,
+                "ACS": 327,
+                "K": 15,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": 10,
+                "KAST": 0.917,
+                "ADR": 191.9,
+                "HS%": 0.185,
+                "FK": 4,
+                "FD": 0,
+                "PlusMinus2": 4,
+                "Rounds": 12
+              },
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.366,
+                "ACS": 291,
+                "K": 13,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 5,
+                "KAST": 0.833,
+                "ADR": 187.2,
+                "HS%": 0.348,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 1.332,
+                "ACS": 233,
+                "K": 11,
+                "D": 5,
+                "A": 3,
+                "PlusMinus": 6,
+                "KAST": 0.833,
+                "ADR": 159.1,
+                "HS%": 0.391,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "amara",
+                "Agent": "Yoru",
+                "R1.0": 1.15,
+                "ACS": 158,
+                "K": 7,
+                "D": 5,
+                "A": 6,
+                "PlusMinus": 2,
+                "KAST": 1.0,
+                "ADR": 115.6,
+                "HS%": 0.208,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Sova",
+                "R1.0": 1.006,
+                "ACS": 155,
+                "K": 6,
+                "D": 5,
+                "A": 5,
+                "PlusMinus": 1,
+                "KAST": 0.833,
+                "ADR": 104.7,
+                "HS%": 0.111,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 1.381,
+                "ACS": 343,
+                "K": 10,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": 4,
+                "KAST": 0.625,
+                "ADR": 200.9,
+                "HS%": 0.562,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 8
+              },
+              {
+                "Player": "night",
+                "Agent": "Omen",
+                "R1.0": 1.297,
+                "ACS": 264,
+                "K": 8,
+                "D": 6,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.875,
+                "ADR": 156.8,
+                "HS%": 0.444,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 8
+              },
+              {
+                "Player": "hyypernova",
+                "Agent": "Sova",
+                "R1.0": 0.892,
+                "ACS": 195,
+                "K": 6,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.5,
+                "ADR": 130.8,
+                "HS%": 0.238,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 8
+              },
+              {
+                "Player": "longclaw",
+                "Agent": "Harbor",
+                "R1.0": 0.495,
+                "ACS": 94,
+                "K": 3,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.5,
+                "ADR": 64.5,
+                "HS%": 0.222,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 8
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Waylay",
+                "R1.0": 0.477,
+                "ACS": 94,
+                "K": 2,
+                "D": 7,
+                "A": 2,
+                "PlusMinus": -5,
+                "KAST": 0.625,
+                "ADR": 69.0,
+                "HS%": 0.154,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 8
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Sunset",
+      "score1": 13,
+      "score2": 10,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 18,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 20,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 21,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "BLG",
+          "teamName": "Bartho Lomew Gaming",
+          "players": [
+            {
+              "Player": "Sting",
+              "Agent": "Hush",
+              "R1.0": 1.526,
+              "ACS": 343,
+              "K": 28,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": 11,
+              "KAST": 0.696,
+              "ADR": 242.9,
+              "HS%": 0.287,
+              "FK": 4,
+              "FD": 3,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "phuzzy",
+              "Agent": "Chamber",
+              "R1.0": 1.148,
+              "ACS": 261,
+              "K": 21,
+              "D": 16,
+              "A": 2,
+              "PlusMinus": 5,
+              "KAST": 0.696,
+              "ADR": 166.6,
+              "HS%": 0.319,
+              "FK": 4,
+              "FD": 3,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "caesparz",
+              "Agent": "Fade",
+              "R1.0": 1.106,
+              "ACS": 219,
+              "K": 19,
+              "D": 15,
+              "A": 7,
+              "PlusMinus": 4,
+              "KAST": 0.783,
+              "ADR": 130.6,
+              "HS%": 0.108,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "amara",
+              "Agent": "Sage",
+              "R1.0": 0.818,
+              "ACS": 151,
+              "K": 11,
+              "D": 17,
+              "A": 10,
+              "PlusMinus": -6,
+              "KAST": 0.696,
+              "ADR": 106.0,
+              "HS%": 0.127,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "asher",
+              "Agent": "Brimstone",
+              "R1.0": 0.623,
+              "ACS": 112,
+              "K": 9,
+              "D": 17,
+              "A": 5,
+              "PlusMinus": -8,
+              "KAST": 0.609,
+              "ADR": 77.8,
+              "HS%": 0.25,
+              "FK": 1,
+              "FD": 2,
+              "PlusMinus2": -1
+            }
+          ]
+        },
+        {
+          "team": "XLG",
+          "teamName": "Xtremely Lacking Gamesense",
+          "players": [
+            {
+              "Player": "skye",
+              "Agent": "Yoru",
+              "R1.0": 1.101,
+              "ACS": 254,
+              "K": 19,
+              "D": 17,
+              "A": 6,
+              "PlusMinus": 2,
+              "KAST": 0.609,
+              "ADR": 169.6,
+              "HS%": 0.286,
+              "FK": 5,
+              "FD": 4,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "night",
+              "Agent": "Neon",
+              "R1.0": 1.057,
+              "ACS": 219,
+              "K": 20,
+              "D": 18,
+              "A": 5,
+              "PlusMinus": 2,
+              "KAST": 0.696,
+              "ADR": 142.9,
+              "HS%": 0.268,
+              "FK": 3,
+              "FD": 1,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "hyypernova",
+              "Agent": "Sova",
+              "R1.0": 1.039,
+              "ACS": 240,
+              "K": 18,
+              "D": 19,
+              "A": 9,
+              "PlusMinus": -1,
+              "KAST": 0.696,
+              "ADR": 146.6,
+              "HS%": 0.286,
+              "FK": 2,
+              "FD": 0,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "longclaw",
+              "Agent": "Omen",
+              "R1.0": 1.023,
+              "ACS": 189,
+              "K": 17,
+              "D": 15,
+              "A": 7,
+              "PlusMinus": 2,
+              "KAST": 0.739,
+              "ADR": 122.3,
+              "HS%": 0.155,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "Ender",
+              "Agent": "Cypher",
+              "R1.0": 0.623,
+              "ACS": 124,
+              "K": 8,
+              "D": 19,
+              "A": 9,
+              "PlusMinus": -11,
+              "KAST": 0.609,
+              "ADR": 86.3,
+              "HS%": 0.082,
+              "FK": 1,
+              "FD": 6,
+              "PlusMinus2": -5
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.968,
+                "ACS": 454,
+                "K": 17,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": 9,
+                "KAST": 0.818,
+                "ADR": 312.8,
+                "HS%": 0.259,
+                "FK": 4,
+                "FD": 0,
+                "PlusMinus2": 4,
+                "Rounds": 11
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 1.33,
+                "ACS": 236,
+                "K": 11,
+                "D": 6,
+                "A": 5,
+                "PlusMinus": 5,
+                "KAST": 0.909,
+                "ADR": 134.4,
+                "HS%": 0.121,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 11
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.117,
+                "ACS": 212,
+                "K": 9,
+                "D": 6,
+                "A": 1,
+                "PlusMinus": 3,
+                "KAST": 0.727,
+                "ADR": 144.9,
+                "HS%": 0.278,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "amara",
+                "Agent": "Sage",
+                "R1.0": 0.914,
+                "ACS": 148,
+                "K": 5,
+                "D": 8,
+                "A": 8,
+                "PlusMinus": -3,
+                "KAST": 0.818,
+                "ADR": 105.6,
+                "HS%": 0.167,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "asher",
+                "Agent": "Brimstone",
+                "R1.0": 0.736,
+                "ACS": 123,
+                "K": 5,
+                "D": 8,
+                "A": 4,
+                "PlusMinus": -3,
+                "KAST": 0.636,
+                "ADR": 90.2,
+                "HS%": 0.308,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 11
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 1.277,
+                "ACS": 254,
+                "K": 10,
+                "D": 8,
+                "A": 5,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 183.4,
+                "HS%": 0.314,
+                "FK": 3,
+                "FD": 1,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "longclaw",
+                "Agent": "Omen",
+                "R1.0": 1.157,
+                "ACS": 193,
+                "K": 10,
+                "D": 6,
+                "A": 4,
+                "PlusMinus": 4,
+                "KAST": 0.75,
+                "ADR": 124.6,
+                "HS%": 0.231,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "night",
+                "Agent": "Neon",
+                "R1.0": 1.063,
+                "ACS": 211,
+                "K": 10,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.75,
+                "ADR": 145.8,
+                "HS%": 0.233,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "hyypernova",
+                "Agent": "Sova",
+                "R1.0": 1.06,
+                "ACS": 223,
+                "K": 10,
+                "D": 8,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.667,
+                "ADR": 140.3,
+                "HS%": 0.4,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Cypher",
+                "R1.0": 0.785,
+                "ACS": 168,
+                "K": 6,
+                "D": 10,
+                "A": 5,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 109.4,
+                "HS%": 0.103,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.175,
+                "ACS": 306,
+                "K": 12,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.667,
+                "ADR": 186.5,
+                "HS%": 0.345,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.12,
+                "ACS": 242,
+                "K": 11,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": 2,
+                "KAST": 0.583,
+                "ADR": 178.8,
+                "HS%": 0.346,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 12
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.899,
+                "ACS": 204,
+                "K": 8,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 127.1,
+                "HS%": 0.094,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "amara",
+                "Agent": "Sage",
+                "R1.0": 0.73,
+                "ACS": 154,
+                "K": 6,
+                "D": 9,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.583,
+                "ADR": 106.4,
+                "HS%": 0.091,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "asher",
+                "Agent": "Brimstone",
+                "R1.0": 0.52,
+                "ACS": 102,
+                "K": 4,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": -5,
+                "KAST": 0.583,
+                "ADR": 66.4,
+                "HS%": 0.182,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "XLG",
+            "teamName": "Xtremely Lacking Gamesense",
+            "players": [
+              {
+                "Player": "night",
+                "Agent": "Neon",
+                "R1.0": 1.049,
+                "ACS": 228,
+                "K": 10,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": 1,
+                "KAST": 0.636,
+                "ADR": 139.8,
+                "HS%": 0.308,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "hyypernova",
+                "Agent": "Sova",
+                "R1.0": 1.016,
+                "ACS": 259,
+                "K": 8,
+                "D": 11,
+                "A": 7,
+                "PlusMinus": -3,
+                "KAST": 0.727,
+                "ADR": 153.4,
+                "HS%": 0.222,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 11
+              },
+              {
+                "Player": "skye",
+                "Agent": "Yoru",
+                "R1.0": 0.909,
+                "ACS": 253,
+                "K": 9,
+                "D": 9,
+                "A": 1,
+                "PlusMinus": 0,
+                "KAST": 0.364,
+                "ADR": 154.5,
+                "HS%": 0.238,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "longclaw",
+                "Agent": "Omen",
+                "R1.0": 0.878,
+                "ACS": 184,
+                "K": 7,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.727,
+                "ADR": 119.7,
+                "HS%": 0.094,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 11
+              },
+              {
+                "Player": "Ender",
+                "Agent": "Cypher",
+                "R1.0": 0.446,
+                "ACS": 75,
+                "K": 2,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -7,
+                "KAST": 0.545,
+                "ADR": 61.1,
+                "HS%": 0.05,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3,
+                "Rounds": 11
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=Enz5H3FWAXQ"
 }

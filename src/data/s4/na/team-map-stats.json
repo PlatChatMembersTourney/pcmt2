@@ -2,21 +2,21 @@
   "BLG": {
     "team": "BLG",
     "teamName": "Bartho Lomew Gaming",
-    "overallAtkPct": 0.393,
-    "overallDefPct": 0.517,
+    "overallAtkPct": 0.517,
+    "overallDefPct": 0.5,
     "maps": [
       {
         "map": "Abyss",
-        "pick": 0,
+        "pick": 1,
         "ban": 1,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 20,
+        "roundsWon": 13,
+        "roundPct": 0.65,
+        "atkPct": 0.5,
+        "defPct": 0.75
       },
       {
         "map": "Ascent",
@@ -60,7 +60,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -86,7 +86,7 @@
       {
         "map": "Haven",
         "pick": 1,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -113,14 +113,14 @@
         "map": "Lotus",
         "pick": 0,
         "ban": 0,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 26,
+        "roundsWon": 12,
+        "roundPct": 0.462,
+        "atkPct": 0.615,
+        "defPct": 0.308
       },
       {
         "map": "Pearl",
@@ -165,14 +165,14 @@
         "map": "Sunset",
         "pick": 0,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 23,
+        "roundsWon": 13,
+        "roundPct": 0.565,
+        "atkPct": 0.727,
+        "defPct": 0.417
       }
     ]
   },
@@ -2657,21 +2657,21 @@
   "XLG": {
     "team": "XLG",
     "teamName": "Xtremely Lacking Gamesense",
-    "overallAtkPct": 0.469,
-    "overallDefPct": 0.429,
+    "overallAtkPct": 0.493,
+    "overallDefPct": 0.4,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
         "ban": 1,
-        "played": 0,
+        "played": 1,
         "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "winPct": 0.0,
+        "rounds": 20,
+        "roundsWon": 7,
+        "roundPct": 0.35,
+        "atkPct": 0.25,
+        "defPct": 0.5
       },
       {
         "map": "Ascent",
@@ -2689,7 +2689,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 1,
+        "ban": 2,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -2766,16 +2766,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 1,
+        "pick": 2,
         "ban": 0,
-        "played": 1,
-        "won": 1,
+        "played": 2,
+        "won": 2,
         "winPct": 1.0,
-        "rounds": 20,
-        "roundsWon": 13,
-        "roundPct": 0.65,
-        "atkPct": 0.75,
-        "defPct": 0.5
+        "rounds": 46,
+        "roundsWon": 27,
+        "roundPct": 0.587,
+        "atkPct": 0.72,
+        "defPct": 0.429
       },
       {
         "map": "Pearl",
@@ -2806,7 +2806,7 @@
       {
         "map": "Summit",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 1,
         "won": 0,
         "winPct": 0.0,
@@ -2820,14 +2820,14 @@
         "map": "Sunset",
         "pick": 0,
         "ban": 0,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 20,
-        "roundsWon": 7,
-        "roundPct": 0.35,
-        "atkPct": 0.375,
-        "defPct": 0.333
+        "rounds": 43,
+        "roundsWon": 17,
+        "roundPct": 0.395,
+        "atkPct": 0.5,
+        "defPct": 0.304
       }
     ]
   }
