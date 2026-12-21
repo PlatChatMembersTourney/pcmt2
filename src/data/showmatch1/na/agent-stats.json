@@ -11,12 +11,22 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Deadlock",
+        "agent": "Brimstone",
         "comps": 1,
         "pickPct": 0.5
       },
       {
         "agent": "Clove",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Cypher",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Deadlock",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -32,16 +42,6 @@
       },
       {
         "agent": "Tejo",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Brimstone",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Cypher",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -98,22 +98,22 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Killjoy",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Omen",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
         "agent": "Clove",
         "comps": 1,
         "pickPct": 0.5
       },
       {
         "agent": "Cypher",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Killjoy",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Omen",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -155,32 +155,17 @@
     "defPct": 0.45,
     "agents": [
       {
-        "agent": "Chamber",
-        "comps": 2,
-        "pickPct": 1.0
-      },
-      {
         "agent": "Astra",
         "comps": 2,
         "pickPct": 1.0
       },
       {
-        "agent": "Sova",
-        "comps": 1,
-        "pickPct": 0.5
+        "agent": "Chamber",
+        "comps": 2,
+        "pickPct": 1.0
       },
       {
         "agent": "Fade",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Yoru",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Tejo",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -191,6 +176,21 @@
       },
       {
         "agent": "Reyna",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Sova",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Tejo",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Yoru",
         "comps": 1,
         "pickPct": 0.5
       }

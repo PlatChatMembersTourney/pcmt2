@@ -11,12 +11,12 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Sova",
+        "agent": "Omen",
         "comps": 2,
         "pickPct": 1.0
       },
       {
-        "agent": "Omen",
+        "agent": "Sova",
         "comps": 2,
         "pickPct": 1.0
       },
@@ -83,6 +83,11 @@
         "pickPct": 1.0
       },
       {
+        "agent": "Astra",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
         "agent": "Chamber",
         "comps": 1,
         "pickPct": 0.5
@@ -93,22 +98,17 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Astra",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Viper",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
         "agent": "Phoenix",
         "comps": 1,
         "pickPct": 0.5
       },
       {
         "agent": "Sage",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Viper",
         "comps": 1,
         "pickPct": 0.5
       }
@@ -150,7 +150,7 @@
         "pickPct": 1.0
       },
       {
-        "agent": "Viper",
+        "agent": "Fade",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -160,7 +160,12 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Waylay",
+        "agent": "Phoenix",
+        "comps": 1,
+        "pickPct": 0.5
+      },
+      {
+        "agent": "Raze",
         "comps": 1,
         "pickPct": 0.5
       },
@@ -175,17 +180,12 @@
         "pickPct": 0.5
       },
       {
-        "agent": "Phoenix",
+        "agent": "Viper",
         "comps": 1,
         "pickPct": 0.5
       },
       {
-        "agent": "Fade",
-        "comps": 1,
-        "pickPct": 0.5
-      },
-      {
-        "agent": "Raze",
+        "agent": "Waylay",
         "comps": 1,
         "pickPct": 0.5
       }

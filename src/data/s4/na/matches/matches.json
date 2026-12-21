@@ -9921,13 +9921,13 @@
     "veto": "NBR bans Lotus, NRG bans Summit, NBR picks Sunset, NRG picks Bind, NBR bans Corrode, NRG bans Abyss, Haven remains",
     "maps": [
       {
-        "name": "Bind",
-        "score1": 6,
+        "name": "Sunset",
+        "score1": 7,
         "score2": 13
       },
       {
-        "name": "Sunset",
-        "score1": 7,
+        "name": "Bind",
+        "score1": 6,
         "score2": 13
       }
     ],
@@ -10096,671 +10096,6 @@
       }
     ],
     "mapDetails": [
-      {
-        "name": "Bind",
-        "score1": 6,
-        "score2": 13,
-        "rounds": [
-          {
-            "round": 1,
-            "winner": 2,
-            "side": "def",
-            "endType": "Bomb defused"
-          },
-          {
-            "round": 2,
-            "winner": 2,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 3,
-            "winner": 1,
-            "side": "atk",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 4,
-            "winner": 1,
-            "side": "atk",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 5,
-            "winner": 1,
-            "side": "atk",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 6,
-            "winner": 2,
-            "side": "def",
-            "endType": "Round timer expired"
-          },
-          {
-            "round": 7,
-            "winner": 2,
-            "side": "def",
-            "endType": "Bomb defused"
-          },
-          {
-            "round": 8,
-            "winner": 2,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 9,
-            "winner": 2,
-            "side": "def",
-            "endType": "Bomb defused"
-          },
-          {
-            "round": 10,
-            "winner": 2,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 11,
-            "winner": 2,
-            "side": "def",
-            "endType": "Round timer expired"
-          },
-          {
-            "round": 12,
-            "winner": 2,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 13,
-            "winner": 1,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 14,
-            "winner": 1,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 15,
-            "winner": 2,
-            "side": "atk",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 16,
-            "winner": 2,
-            "side": "atk",
-            "endType": "Bomb detonated"
-          },
-          {
-            "round": 17,
-            "winner": 2,
-            "side": "atk",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 18,
-            "winner": 1,
-            "side": "def",
-            "endType": "Eliminated"
-          },
-          {
-            "round": 19,
-            "winner": 2,
-            "side": "atk",
-            "endType": "Eliminated"
-          }
-        ],
-        "stats": [
-          {
-            "team": "NBR",
-            "teamName": "Namebrand Ramyeon",
-            "players": [
-              {
-                "Player": "Josh",
-                "Agent": "Skye",
-                "R1.0": 1.265,
-                "ACS": 251,
-                "K": 16,
-                "D": 12,
-                "A": 6,
-                "PlusMinus": 4,
-                "KAST": 0.842,
-                "ADR": 178.9,
-                "HS%": 0.233,
-                "FK": 0,
-                "FD": 0,
-                "PlusMinus2": 0
-              },
-              {
-                "Player": "platy",
-                "Agent": "Chamber",
-                "R1.0": 1.056,
-                "ACS": 241,
-                "K": 17,
-                "D": 15,
-                "A": 2,
-                "PlusMinus": 2,
-                "KAST": 0.684,
-                "ADR": 149.9,
-                "HS%": 0.188,
-                "FK": 4,
-                "FD": 2,
-                "PlusMinus2": 2
-              },
-              {
-                "Player": "lore",
-                "Agent": "Brimstone",
-                "R1.0": 1.009,
-                "ACS": 184,
-                "K": 12,
-                "D": 13,
-                "A": 10,
-                "PlusMinus": -1,
-                "KAST": 0.789,
-                "ADR": 119.3,
-                "HS%": 0.191,
-                "FK": 1,
-                "FD": 2,
-                "PlusMinus2": -1
-              },
-              {
-                "Player": "makya",
-                "Agent": "Hush",
-                "R1.0": 0.709,
-                "ACS": 139,
-                "K": 10,
-                "D": 16,
-                "A": 5,
-                "PlusMinus": -6,
-                "KAST": 0.684,
-                "ADR": 86.6,
-                "HS%": 0.182,
-                "FK": 1,
-                "FD": 1,
-                "PlusMinus2": 0
-              },
-              {
-                "Player": "art",
-                "Agent": "Jett",
-                "R1.0": 0.183,
-                "ACS": 47,
-                "K": 2,
-                "D": 15,
-                "A": 0,
-                "PlusMinus": -13,
-                "KAST": 0.263,
-                "ADR": 36.2,
-                "HS%": 0.059,
-                "FK": 1,
-                "FD": 7,
-                "PlusMinus2": -6
-              }
-            ]
-          },
-          {
-            "team": "NRG",
-            "teamName": "Not Really Good",
-            "players": [
-              {
-                "Player": "blitz",
-                "Agent": "Viper",
-                "R1.0": 1.413,
-                "ACS": 299,
-                "K": 20,
-                "D": 12,
-                "A": 9,
-                "PlusMinus": 8,
-                "KAST": 0.789,
-                "ADR": 184.3,
-                "HS%": 0.349,
-                "FK": 4,
-                "FD": 0,
-                "PlusMinus2": 4
-              },
-              {
-                "Player": "niboos",
-                "Agent": "Brimstone",
-                "R1.0": 1.251,
-                "ACS": 238,
-                "K": 16,
-                "D": 10,
-                "A": 7,
-                "PlusMinus": 6,
-                "KAST": 0.737,
-                "ADR": 163.2,
-                "HS%": 0.31,
-                "FK": 1,
-                "FD": 2,
-                "PlusMinus2": -1
-              },
-              {
-                "Player": "darshan",
-                "Agent": "Skye",
-                "R1.0": 1.233,
-                "ACS": 209,
-                "K": 16,
-                "D": 10,
-                "A": 8,
-                "PlusMinus": 6,
-                "KAST": 0.842,
-                "ADR": 138.2,
-                "HS%": 0.157,
-                "FK": 1,
-                "FD": 2,
-                "PlusMinus2": -1
-              },
-              {
-                "Player": "Dorito",
-                "Agent": "Raze",
-                "R1.0": 1.057,
-                "ACS": 198,
-                "K": 13,
-                "D": 12,
-                "A": 8,
-                "PlusMinus": 1,
-                "KAST": 0.737,
-                "ADR": 133.9,
-                "HS%": 0.26,
-                "FK": 5,
-                "FD": 1,
-                "PlusMinus2": 4
-              },
-              {
-                "Player": "VALENTIA",
-                "Agent": "Veto",
-                "R1.0": 0.546,
-                "ACS": 93,
-                "K": 6,
-                "D": 13,
-                "A": 1,
-                "PlusMinus": -7,
-                "KAST": 0.632,
-                "ADR": 65.9,
-                "HS%": 0.114,
-                "FK": 1,
-                "FD": 2,
-                "PlusMinus2": -1
-              }
-            ]
-          }
-        ],
-        "sides": {
-          "atk": [
-            {
-              "team": "NBR",
-              "teamName": "Namebrand Ramyeon",
-              "players": [
-                {
-                  "Player": "Josh",
-                  "Agent": "Skye",
-                  "R1.0": 1.365,
-                  "ACS": 303,
-                  "K": 12,
-                  "D": 9,
-                  "A": 4,
-                  "PlusMinus": 3,
-                  "KAST": 0.75,
-                  "ADR": 214.8,
-                  "HS%": 0.224,
-                  "FK": 0,
-                  "FD": 0,
-                  "PlusMinus2": 0,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "platy",
-                  "Agent": "Chamber",
-                  "R1.0": 0.86,
-                  "ACS": 201,
-                  "K": 9,
-                  "D": 9,
-                  "A": 1,
-                  "PlusMinus": 0,
-                  "KAST": 0.583,
-                  "ADR": 111.3,
-                  "HS%": 0.176,
-                  "FK": 2,
-                  "FD": 1,
-                  "PlusMinus2": 1,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "lore",
-                  "Agent": "Brimstone",
-                  "R1.0": 0.825,
-                  "ACS": 134,
-                  "K": 5,
-                  "D": 9,
-                  "A": 8,
-                  "PlusMinus": -4,
-                  "KAST": 0.833,
-                  "ADR": 85.9,
-                  "HS%": 0.136,
-                  "FK": 1,
-                  "FD": 2,
-                  "PlusMinus2": -1,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "makya",
-                  "Agent": "Hush",
-                  "R1.0": 0.789,
-                  "ACS": 160,
-                  "K": 7,
-                  "D": 10,
-                  "A": 4,
-                  "PlusMinus": -3,
-                  "KAST": 0.667,
-                  "ADR": 100.4,
-                  "HS%": 0.192,
-                  "FK": 1,
-                  "FD": 0,
-                  "PlusMinus2": 1,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "art",
-                  "Agent": "Jett",
-                  "R1.0": 0.124,
-                  "ACS": 42,
-                  "K": 1,
-                  "D": 10,
-                  "A": 0,
-                  "PlusMinus": -9,
-                  "KAST": 0.167,
-                  "ADR": 37.1,
-                  "HS%": 0.111,
-                  "FK": 0,
-                  "FD": 5,
-                  "PlusMinus2": -5,
-                  "Rounds": 12
-                }
-              ]
-            },
-            {
-              "team": "NRG",
-              "teamName": "Not Really Good",
-              "players": [
-                {
-                  "Player": "Dorito",
-                  "Agent": "Raze",
-                  "R1.0": 1.379,
-                  "ACS": 288,
-                  "K": 7,
-                  "D": 5,
-                  "A": 4,
-                  "PlusMinus": 2,
-                  "KAST": 0.714,
-                  "ADR": 196.9,
-                  "HS%": 0.24,
-                  "FK": 2,
-                  "FD": 1,
-                  "PlusMinus2": 1,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "darshan",
-                  "Agent": "Skye",
-                  "R1.0": 1.337,
-                  "ACS": 216,
-                  "K": 6,
-                  "D": 4,
-                  "A": 4,
-                  "PlusMinus": 2,
-                  "KAST": 1.0,
-                  "ADR": 150.9,
-                  "HS%": 0.158,
-                  "FK": 0,
-                  "FD": 1,
-                  "PlusMinus2": -1,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "blitz",
-                  "Agent": "Viper",
-                  "R1.0": 0.95,
-                  "ACS": 192,
-                  "K": 5,
-                  "D": 5,
-                  "A": 1,
-                  "PlusMinus": 0,
-                  "KAST": 0.857,
-                  "ADR": 109.0,
-                  "HS%": 0.273,
-                  "FK": 1,
-                  "FD": 0,
-                  "PlusMinus2": 1,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "niboos",
-                  "Agent": "Brimstone",
-                  "R1.0": 0.932,
-                  "ACS": 175,
-                  "K": 4,
-                  "D": 5,
-                  "A": 3,
-                  "PlusMinus": -1,
-                  "KAST": 0.714,
-                  "ADR": 125.1,
-                  "HS%": 0.556,
-                  "FK": 1,
-                  "FD": 1,
-                  "PlusMinus2": 0,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "VALENTIA",
-                  "Agent": "Veto",
-                  "R1.0": 0.466,
-                  "ACS": 69,
-                  "K": 2,
-                  "D": 4,
-                  "A": 0,
-                  "PlusMinus": -2,
-                  "KAST": 0.429,
-                  "ADR": 51.1,
-                  "HS%": 0.0,
-                  "FK": 0,
-                  "FD": 0,
-                  "PlusMinus2": 0,
-                  "Rounds": 7
-                }
-              ]
-            }
-          ],
-          "def": [
-            {
-              "team": "NBR",
-              "teamName": "Namebrand Ramyeon",
-              "players": [
-                {
-                  "Player": "platy",
-                  "Agent": "Chamber",
-                  "R1.0": 1.39,
-                  "ACS": 310,
-                  "K": 8,
-                  "D": 6,
-                  "A": 1,
-                  "PlusMinus": 2,
-                  "KAST": 0.857,
-                  "ADR": 216.0,
-                  "HS%": 0.2,
-                  "FK": 2,
-                  "FD": 1,
-                  "PlusMinus2": 1,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "lore",
-                  "Agent": "Brimstone",
-                  "R1.0": 1.325,
-                  "ACS": 269,
-                  "K": 7,
-                  "D": 4,
-                  "A": 2,
-                  "PlusMinus": 3,
-                  "KAST": 0.714,
-                  "ADR": 176.4,
-                  "HS%": 0.24,
-                  "FK": 0,
-                  "FD": 0,
-                  "PlusMinus2": 0,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "Josh",
-                  "Agent": "Skye",
-                  "R1.0": 1.094,
-                  "ACS": 161,
-                  "K": 4,
-                  "D": 3,
-                  "A": 2,
-                  "PlusMinus": 1,
-                  "KAST": 1.0,
-                  "ADR": 117.4,
-                  "HS%": 0.273,
-                  "FK": 0,
-                  "FD": 0,
-                  "PlusMinus2": 0,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "makya",
-                  "Agent": "Hush",
-                  "R1.0": 0.571,
-                  "ACS": 104,
-                  "K": 3,
-                  "D": 6,
-                  "A": 1,
-                  "PlusMinus": -3,
-                  "KAST": 0.714,
-                  "ADR": 62.9,
-                  "HS%": 0.143,
-                  "FK": 0,
-                  "FD": 1,
-                  "PlusMinus2": -1,
-                  "Rounds": 7
-                },
-                {
-                  "Player": "art",
-                  "Agent": "Jett",
-                  "R1.0": 0.284,
-                  "ACS": 56,
-                  "K": 1,
-                  "D": 5,
-                  "A": 0,
-                  "PlusMinus": -4,
-                  "KAST": 0.429,
-                  "ADR": 34.7,
-                  "HS%": 0.0,
-                  "FK": 1,
-                  "FD": 2,
-                  "PlusMinus2": -1,
-                  "Rounds": 7
-                }
-              ]
-            },
-            {
-              "team": "NRG",
-              "teamName": "Not Really Good",
-              "players": [
-                {
-                  "Player": "blitz",
-                  "Agent": "Viper",
-                  "R1.0": 1.684,
-                  "ACS": 362,
-                  "K": 15,
-                  "D": 7,
-                  "A": 8,
-                  "PlusMinus": 8,
-                  "KAST": 0.75,
-                  "ADR": 228.2,
-                  "HS%": 0.375,
-                  "FK": 3,
-                  "FD": 0,
-                  "PlusMinus2": 3,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "niboos",
-                  "Agent": "Brimstone",
-                  "R1.0": 1.436,
-                  "ACS": 275,
-                  "K": 12,
-                  "D": 5,
-                  "A": 4,
-                  "PlusMinus": 7,
-                  "KAST": 0.75,
-                  "ADR": 185.3,
-                  "HS%": 0.242,
-                  "FK": 0,
-                  "FD": 1,
-                  "PlusMinus2": -1,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "darshan",
-                  "Agent": "Skye",
-                  "R1.0": 1.172,
-                  "ACS": 205,
-                  "K": 10,
-                  "D": 6,
-                  "A": 4,
-                  "PlusMinus": 4,
-                  "KAST": 0.75,
-                  "ADR": 130.8,
-                  "HS%": 0.156,
-                  "FK": 1,
-                  "FD": 1,
-                  "PlusMinus2": 0,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "Dorito",
-                  "Agent": "Raze",
-                  "R1.0": 0.87,
-                  "ACS": 146,
-                  "K": 6,
-                  "D": 7,
-                  "A": 4,
-                  "PlusMinus": -1,
-                  "KAST": 0.75,
-                  "ADR": 97.2,
-                  "HS%": 0.28,
-                  "FK": 3,
-                  "FD": 0,
-                  "PlusMinus2": 3,
-                  "Rounds": 12
-                },
-                {
-                  "Player": "VALENTIA",
-                  "Agent": "Veto",
-                  "R1.0": 0.592,
-                  "ACS": 107,
-                  "K": 4,
-                  "D": 9,
-                  "A": 1,
-                  "PlusMinus": -5,
-                  "KAST": 0.75,
-                  "ADR": 74.6,
-                  "HS%": 0.16,
-                  "FK": 1,
-                  "FD": 2,
-                  "PlusMinus2": -1,
-                  "Rounds": 12
-                }
-              ]
-            }
-          ]
-        }
-      },
       {
         "name": "Sunset",
         "score1": 7,
@@ -11425,6 +10760,671 @@
                   "FK": 0,
                   "FD": 0,
                   "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Bind",
+        "score1": 6,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 2,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 7,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 8,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 18,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "NBR",
+            "teamName": "Namebrand Ramyeon",
+            "players": [
+              {
+                "Player": "Josh",
+                "Agent": "Skye",
+                "R1.0": 1.265,
+                "ACS": 251,
+                "K": 16,
+                "D": 12,
+                "A": 6,
+                "PlusMinus": 4,
+                "KAST": 0.842,
+                "ADR": 178.9,
+                "HS%": 0.233,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "platy",
+                "Agent": "Chamber",
+                "R1.0": 1.056,
+                "ACS": 241,
+                "K": 17,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": 2,
+                "KAST": 0.684,
+                "ADR": 149.9,
+                "HS%": 0.188,
+                "FK": 4,
+                "FD": 2,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "lore",
+                "Agent": "Brimstone",
+                "R1.0": 1.009,
+                "ACS": 184,
+                "K": 12,
+                "D": 13,
+                "A": 10,
+                "PlusMinus": -1,
+                "KAST": 0.789,
+                "ADR": 119.3,
+                "HS%": 0.191,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "makya",
+                "Agent": "Hush",
+                "R1.0": 0.709,
+                "ACS": 139,
+                "K": 10,
+                "D": 16,
+                "A": 5,
+                "PlusMinus": -6,
+                "KAST": 0.684,
+                "ADR": 86.6,
+                "HS%": 0.182,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "art",
+                "Agent": "Jett",
+                "R1.0": 0.183,
+                "ACS": 47,
+                "K": 2,
+                "D": 15,
+                "A": 0,
+                "PlusMinus": -13,
+                "KAST": 0.263,
+                "ADR": 36.2,
+                "HS%": 0.059,
+                "FK": 1,
+                "FD": 7,
+                "PlusMinus2": -6
+              }
+            ]
+          },
+          {
+            "team": "NRG",
+            "teamName": "Not Really Good",
+            "players": [
+              {
+                "Player": "blitz",
+                "Agent": "Viper",
+                "R1.0": 1.413,
+                "ACS": 299,
+                "K": 20,
+                "D": 12,
+                "A": 9,
+                "PlusMinus": 8,
+                "KAST": 0.789,
+                "ADR": 184.3,
+                "HS%": 0.349,
+                "FK": 4,
+                "FD": 0,
+                "PlusMinus2": 4
+              },
+              {
+                "Player": "niboos",
+                "Agent": "Brimstone",
+                "R1.0": 1.251,
+                "ACS": 238,
+                "K": 16,
+                "D": 10,
+                "A": 7,
+                "PlusMinus": 6,
+                "KAST": 0.737,
+                "ADR": 163.2,
+                "HS%": 0.31,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "darshan",
+                "Agent": "Skye",
+                "R1.0": 1.233,
+                "ACS": 209,
+                "K": 16,
+                "D": 10,
+                "A": 8,
+                "PlusMinus": 6,
+                "KAST": 0.842,
+                "ADR": 138.2,
+                "HS%": 0.157,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "Dorito",
+                "Agent": "Raze",
+                "R1.0": 1.057,
+                "ACS": 198,
+                "K": 13,
+                "D": 12,
+                "A": 8,
+                "PlusMinus": 1,
+                "KAST": 0.737,
+                "ADR": 133.9,
+                "HS%": 0.26,
+                "FK": 5,
+                "FD": 1,
+                "PlusMinus2": 4
+              },
+              {
+                "Player": "VALENTIA",
+                "Agent": "Veto",
+                "R1.0": 0.546,
+                "ACS": 93,
+                "K": 6,
+                "D": 13,
+                "A": 1,
+                "PlusMinus": -7,
+                "KAST": 0.632,
+                "ADR": 65.9,
+                "HS%": 0.114,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "Josh",
+                  "Agent": "Skye",
+                  "R1.0": 1.365,
+                  "ACS": 303,
+                  "K": 12,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": 3,
+                  "KAST": 0.75,
+                  "ADR": 214.8,
+                  "HS%": 0.224,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "platy",
+                  "Agent": "Chamber",
+                  "R1.0": 0.86,
+                  "ACS": 201,
+                  "K": 9,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": 0,
+                  "KAST": 0.583,
+                  "ADR": 111.3,
+                  "HS%": 0.176,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Brimstone",
+                  "R1.0": 0.825,
+                  "ACS": 134,
+                  "K": 5,
+                  "D": 9,
+                  "A": 8,
+                  "PlusMinus": -4,
+                  "KAST": 0.833,
+                  "ADR": 85.9,
+                  "HS%": 0.136,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 0.789,
+                  "ACS": 160,
+                  "K": 7,
+                  "D": 10,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 100.4,
+                  "HS%": 0.192,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Jett",
+                  "R1.0": 0.124,
+                  "ACS": 42,
+                  "K": 1,
+                  "D": 10,
+                  "A": 0,
+                  "PlusMinus": -9,
+                  "KAST": 0.167,
+                  "ADR": 37.1,
+                  "HS%": 0.111,
+                  "FK": 0,
+                  "FD": 5,
+                  "PlusMinus2": -5,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "NRG",
+              "teamName": "Not Really Good",
+              "players": [
+                {
+                  "Player": "Dorito",
+                  "Agent": "Raze",
+                  "R1.0": 1.379,
+                  "ACS": 288,
+                  "K": 7,
+                  "D": 5,
+                  "A": 4,
+                  "PlusMinus": 2,
+                  "KAST": 0.714,
+                  "ADR": 196.9,
+                  "HS%": 0.24,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "darshan",
+                  "Agent": "Skye",
+                  "R1.0": 1.337,
+                  "ACS": 216,
+                  "K": 6,
+                  "D": 4,
+                  "A": 4,
+                  "PlusMinus": 2,
+                  "KAST": 1.0,
+                  "ADR": 150.9,
+                  "HS%": 0.158,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "blitz",
+                  "Agent": "Viper",
+                  "R1.0": 0.95,
+                  "ACS": 192,
+                  "K": 5,
+                  "D": 5,
+                  "A": 1,
+                  "PlusMinus": 0,
+                  "KAST": 0.857,
+                  "ADR": 109.0,
+                  "HS%": 0.273,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "niboos",
+                  "Agent": "Brimstone",
+                  "R1.0": 0.932,
+                  "ACS": 175,
+                  "K": 4,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": -1,
+                  "KAST": 0.714,
+                  "ADR": 125.1,
+                  "HS%": 0.556,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "VALENTIA",
+                  "Agent": "Veto",
+                  "R1.0": 0.466,
+                  "ACS": 69,
+                  "K": 2,
+                  "D": 4,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.429,
+                  "ADR": 51.1,
+                  "HS%": 0.0,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 7
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "NBR",
+              "teamName": "Namebrand Ramyeon",
+              "players": [
+                {
+                  "Player": "platy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.39,
+                  "ACS": 310,
+                  "K": 8,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 2,
+                  "KAST": 0.857,
+                  "ADR": 216.0,
+                  "HS%": 0.2,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "lore",
+                  "Agent": "Brimstone",
+                  "R1.0": 1.325,
+                  "ACS": 269,
+                  "K": 7,
+                  "D": 4,
+                  "A": 2,
+                  "PlusMinus": 3,
+                  "KAST": 0.714,
+                  "ADR": 176.4,
+                  "HS%": 0.24,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "Josh",
+                  "Agent": "Skye",
+                  "R1.0": 1.094,
+                  "ACS": 161,
+                  "K": 4,
+                  "D": 3,
+                  "A": 2,
+                  "PlusMinus": 1,
+                  "KAST": 1.0,
+                  "ADR": 117.4,
+                  "HS%": 0.273,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "makya",
+                  "Agent": "Hush",
+                  "R1.0": 0.571,
+                  "ACS": 104,
+                  "K": 3,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": -3,
+                  "KAST": 0.714,
+                  "ADR": 62.9,
+                  "HS%": 0.143,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 7
+                },
+                {
+                  "Player": "art",
+                  "Agent": "Jett",
+                  "R1.0": 0.284,
+                  "ACS": 56,
+                  "K": 1,
+                  "D": 5,
+                  "A": 0,
+                  "PlusMinus": -4,
+                  "KAST": 0.429,
+                  "ADR": 34.7,
+                  "HS%": 0.0,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 7
+                }
+              ]
+            },
+            {
+              "team": "NRG",
+              "teamName": "Not Really Good",
+              "players": [
+                {
+                  "Player": "blitz",
+                  "Agent": "Viper",
+                  "R1.0": 1.684,
+                  "ACS": 362,
+                  "K": 15,
+                  "D": 7,
+                  "A": 8,
+                  "PlusMinus": 8,
+                  "KAST": 0.75,
+                  "ADR": 228.2,
+                  "HS%": 0.375,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "niboos",
+                  "Agent": "Brimstone",
+                  "R1.0": 1.436,
+                  "ACS": 275,
+                  "K": 12,
+                  "D": 5,
+                  "A": 4,
+                  "PlusMinus": 7,
+                  "KAST": 0.75,
+                  "ADR": 185.3,
+                  "HS%": 0.242,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "darshan",
+                  "Agent": "Skye",
+                  "R1.0": 1.172,
+                  "ACS": 205,
+                  "K": 10,
+                  "D": 6,
+                  "A": 4,
+                  "PlusMinus": 4,
+                  "KAST": 0.75,
+                  "ADR": 130.8,
+                  "HS%": 0.156,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Dorito",
+                  "Agent": "Raze",
+                  "R1.0": 0.87,
+                  "ACS": 146,
+                  "K": 6,
+                  "D": 7,
+                  "A": 4,
+                  "PlusMinus": -1,
+                  "KAST": 0.75,
+                  "ADR": 97.2,
+                  "HS%": 0.28,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "VALENTIA",
+                  "Agent": "Veto",
+                  "R1.0": 0.592,
+                  "ACS": 107,
+                  "K": 4,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": -5,
+                  "KAST": 0.75,
+                  "ADR": 74.6,
+                  "HS%": 0.16,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
                   "Rounds": 12
                 }
               ]
