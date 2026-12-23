@@ -5,16 +5,2228 @@
     "team2": "BLG",
     "team1Name": "Generally Goofy",
     "team2Name": "Bartho Lomew Gaming",
-    "score1": 0,
-    "score2": 0,
-    "completed": false,
+    "score1": 2,
+    "score2": 1,
+    "completed": true,
     "bestOf": 3,
     "date": "2026-12-23T02:00:00Z",
     "stage": "Group D",
-    "winChance": {
-      "team1": 0.48,
-      "team2": 0.52
-    }
+    "veto": "GENG bans Haven, BLG bans Corrode, GENG picks Sunset, BLG picks Abyss, GENG bans Bind, BLG bans Lotus, Summit remains",
+    "maps": [
+      {
+        "name": "Sunset",
+        "score1": 8,
+        "score2": 13
+      },
+      {
+        "name": "Abyss",
+        "score1": 13,
+        "score2": 8
+      },
+      {
+        "name": "Summit",
+        "score1": 13,
+        "score2": 8
+      }
+    ],
+    "combinedStats": [
+      {
+        "team": "GENG",
+        "teamName": "Generally Goofy",
+        "players": [
+          {
+            "Player": "derpid",
+            "R1.0": 1.178,
+            "ACS": 240,
+            "K": 57,
+            "D": 40,
+            "A": 11,
+            "PlusMinus": 17,
+            "KAST": 0.73,
+            "ADR": 157.7,
+            "HS%": 0.225,
+            "FK": 9,
+            "FD": 11,
+            "PlusMinus2": -2
+          },
+          {
+            "Player": "abstracq",
+            "R1.0": 1.12,
+            "ACS": 230,
+            "K": 50,
+            "D": 46,
+            "A": 25,
+            "PlusMinus": 4,
+            "KAST": 0.762,
+            "ADR": 151.1,
+            "HS%": 0.258,
+            "FK": 4,
+            "FD": 10,
+            "PlusMinus2": -6
+          },
+          {
+            "Player": "masao",
+            "R1.0": 1.108,
+            "ACS": 235,
+            "K": 50,
+            "D": 45,
+            "A": 24,
+            "PlusMinus": 5,
+            "KAST": 0.762,
+            "ADR": 144.9,
+            "HS%": 0.201,
+            "FK": 8,
+            "FD": 6,
+            "PlusMinus2": 2
+          },
+          {
+            "Player": "timothy",
+            "R1.0": 0.964,
+            "ACS": 177,
+            "K": 40,
+            "D": 43,
+            "A": 23,
+            "PlusMinus": -3,
+            "KAST": 0.794,
+            "ADR": 114.3,
+            "HS%": 0.135,
+            "FK": 3,
+            "FD": 3,
+            "PlusMinus2": 0
+          },
+          {
+            "Player": "Krspy",
+            "R1.0": 0.765,
+            "ACS": 155,
+            "K": 35,
+            "D": 48,
+            "A": 14,
+            "PlusMinus": -13,
+            "KAST": 0.619,
+            "ADR": 100.6,
+            "HS%": 0.416,
+            "FK": 4,
+            "FD": 5,
+            "PlusMinus2": -1
+          }
+        ]
+      },
+      {
+        "team": "BLG",
+        "teamName": "Bartho Lomew Gaming",
+        "players": [
+          {
+            "Player": "Sting",
+            "R1.0": 1.132,
+            "ACS": 246,
+            "K": 54,
+            "D": 48,
+            "A": 18,
+            "PlusMinus": 6,
+            "KAST": 0.683,
+            "ADR": 167.7,
+            "HS%": 0.253,
+            "FK": 8,
+            "FD": 9,
+            "PlusMinus2": -1
+          },
+          {
+            "Player": "phuzzy",
+            "R1.0": 1.061,
+            "ACS": 225,
+            "K": 51,
+            "D": 43,
+            "A": 5,
+            "PlusMinus": 8,
+            "KAST": 0.778,
+            "ADR": 142.7,
+            "HS%": 0.33,
+            "FK": 19,
+            "FD": 6,
+            "PlusMinus2": 13
+          },
+          {
+            "Player": "jooah",
+            "R1.0": 0.95,
+            "ACS": 196,
+            "K": 46,
+            "D": 45,
+            "A": 10,
+            "PlusMinus": 1,
+            "KAST": 0.651,
+            "ADR": 129.8,
+            "HS%": 0.269,
+            "FK": 3,
+            "FD": 5,
+            "PlusMinus2": -2
+          },
+          {
+            "Player": "asher",
+            "R1.0": 0.914,
+            "ACS": 176,
+            "K": 41,
+            "D": 44,
+            "A": 12,
+            "PlusMinus": -3,
+            "KAST": 0.699,
+            "ADR": 121.3,
+            "HS%": 0.245,
+            "FK": 4,
+            "FD": 4,
+            "PlusMinus2": 0
+          },
+          {
+            "Player": "caesparz",
+            "R1.0": 0.908,
+            "ACS": 187,
+            "K": 30,
+            "D": 52,
+            "A": 38,
+            "PlusMinus": -22,
+            "KAST": 0.698,
+            "ADR": 141.6,
+            "HS%": 0.135,
+            "FK": 1,
+            "FD": 4,
+            "PlusMinus2": -3
+          }
+        ]
+      }
+    ],
+    "mapDetails": [
+      {
+        "name": "Sunset",
+        "score1": 8,
+        "score2": 13,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 2,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 2,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 5,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 11,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 21,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "abstracq",
+                "Agent": "Neon",
+                "R1.0": 1.185,
+                "ACS": 271,
+                "K": 19,
+                "D": 17,
+                "A": 8,
+                "PlusMinus": 2,
+                "KAST": 0.762,
+                "ADR": 168.2,
+                "HS%": 0.239,
+                "FK": 2,
+                "FD": 4,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 1.001,
+                "ACS": 233,
+                "K": 17,
+                "D": 16,
+                "A": 2,
+                "PlusMinus": 1,
+                "KAST": 0.714,
+                "ADR": 139.2,
+                "HS%": 0.167,
+                "FK": 3,
+                "FD": 4,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Omen",
+                "R1.0": 0.827,
+                "ACS": 158,
+                "K": 11,
+                "D": 16,
+                "A": 8,
+                "PlusMinus": -5,
+                "KAST": 0.714,
+                "ADR": 106.1,
+                "HS%": 0.073,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "masao",
+                "Agent": "Sova",
+                "R1.0": 0.818,
+                "ACS": 189,
+                "K": 13,
+                "D": 17,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.619,
+                "ADR": 119.2,
+                "HS%": 0.273,
+                "FK": 2,
+                "FD": 4,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Sage",
+                "R1.0": 0.618,
+                "ACS": 125,
+                "K": 10,
+                "D": 17,
+                "A": 3,
+                "PlusMinus": -7,
+                "KAST": 0.524,
+                "ADR": 86.6,
+                "HS%": 0.529,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1
+              }
+            ]
+          },
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.349,
+                "ACS": 307,
+                "K": 23,
+                "D": 16,
+                "A": 6,
+                "PlusMinus": 7,
+                "KAST": 0.762,
+                "ADR": 192.3,
+                "HS%": 0.241,
+                "FK": 3,
+                "FD": 4,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Sage",
+                "R1.0": 1.183,
+                "ACS": 237,
+                "K": 19,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": 7,
+                "KAST": 0.714,
+                "ADR": 153.8,
+                "HS%": 0.367,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "asher",
+                "Agent": "Brimstone",
+                "R1.0": 1.042,
+                "ACS": 193,
+                "K": 15,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": 3,
+                "KAST": 0.762,
+                "ADR": 132.8,
+                "HS%": 0.233,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 0.968,
+                "ACS": 210,
+                "K": 16,
+                "D": 15,
+                "A": 0,
+                "PlusMinus": 1,
+                "KAST": 0.762,
+                "ADR": 130.8,
+                "HS%": 0.238,
+                "FK": 5,
+                "FD": 3,
+                "PlusMinus2": 2
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.923,
+                "ACS": 179,
+                "K": 10,
+                "D": 15,
+                "A": 12,
+                "PlusMinus": -5,
+                "KAST": 0.714,
+                "ADR": 129.2,
+                "HS%": 0.081,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "derpid",
+                  "Agent": "Chamber",
+                  "R1.0": 1.227,
+                  "ACS": 309,
+                  "K": 13,
+                  "D": 9,
+                  "A": 0,
+                  "PlusMinus": 4,
+                  "KAST": 0.667,
+                  "ADR": 182.1,
+                  "HS%": 0.217,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "abstracq",
+                  "Agent": "Neon",
+                  "R1.0": 0.879,
+                  "ACS": 197,
+                  "K": 7,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 144.2,
+                  "HS%": 0.286,
+                  "FK": 2,
+                  "FD": 3,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "timothy",
+                  "Agent": "Omen",
+                  "R1.0": 0.662,
+                  "ACS": 129,
+                  "K": 5,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -5,
+                  "KAST": 0.667,
+                  "ADR": 93.7,
+                  "HS%": 0.08,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "masao",
+                  "Agent": "Sova",
+                  "R1.0": 0.605,
+                  "ACS": 126,
+                  "K": 5,
+                  "D": 9,
+                  "A": 2,
+                  "PlusMinus": -4,
+                  "KAST": 0.5,
+                  "ADR": 85.1,
+                  "HS%": 0.286,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Sage",
+                  "R1.0": 0.588,
+                  "ACS": 135,
+                  "K": 6,
+                  "D": 10,
+                  "A": 1,
+                  "PlusMinus": -4,
+                  "KAST": 0.417,
+                  "ADR": 92.4,
+                  "HS%": 0.6,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 1.342,
+                  "ACS": 334,
+                  "K": 10,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": 2,
+                  "KAST": 0.778,
+                  "ADR": 201.6,
+                  "HS%": 0.381,
+                  "FK": 3,
+                  "FD": 2,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "caesparz",
+                  "Agent": "Fade",
+                  "R1.0": 1.265,
+                  "ACS": 246,
+                  "K": 7,
+                  "D": 6,
+                  "A": 6,
+                  "PlusMinus": 1,
+                  "KAST": 0.778,
+                  "ADR": 175.2,
+                  "HS%": 0.091,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Brimstone",
+                  "R1.0": 1.177,
+                  "ACS": 233,
+                  "K": 8,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 2,
+                  "KAST": 0.778,
+                  "ADR": 156.0,
+                  "HS%": 0.333,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "jooah",
+                  "Agent": "Sage",
+                  "R1.0": 0.883,
+                  "ACS": 157,
+                  "K": 6,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 0,
+                  "KAST": 0.667,
+                  "ADR": 101.1,
+                  "HS%": 0.222,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 0.649,
+                  "ACS": 132,
+                  "K": 4,
+                  "D": 8,
+                  "A": 0,
+                  "PlusMinus": -4,
+                  "KAST": 0.778,
+                  "ADR": 101.0,
+                  "HS%": 0.375,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "abstracq",
+                  "Agent": "Neon",
+                  "R1.0": 1.594,
+                  "ACS": 370,
+                  "K": 12,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": 5,
+                  "KAST": 0.889,
+                  "ADR": 200.2,
+                  "HS%": 0.209,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "masao",
+                  "Agent": "Sova",
+                  "R1.0": 1.102,
+                  "ACS": 273,
+                  "K": 8,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": 0,
+                  "KAST": 0.778,
+                  "ADR": 164.7,
+                  "HS%": 0.263,
+                  "FK": 2,
+                  "FD": 2,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "timothy",
+                  "Agent": "Omen",
+                  "R1.0": 1.048,
+                  "ACS": 195,
+                  "K": 6,
+                  "D": 6,
+                  "A": 5,
+                  "PlusMinus": 0,
+                  "KAST": 0.778,
+                  "ADR": 122.7,
+                  "HS%": 0.067,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "derpid",
+                  "Agent": "Chamber",
+                  "R1.0": 0.7,
+                  "ACS": 133,
+                  "K": 4,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -3,
+                  "KAST": 0.778,
+                  "ADR": 82.1,
+                  "HS%": 0.0,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Sage",
+                  "R1.0": 0.658,
+                  "ACS": 112,
+                  "K": 4,
+                  "D": 7,
+                  "A": 2,
+                  "PlusMinus": -3,
+                  "KAST": 0.667,
+                  "ADR": 78.9,
+                  "HS%": 0.429,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "jooah",
+                  "Agent": "Sage",
+                  "R1.0": 1.408,
+                  "ACS": 297,
+                  "K": 13,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 7,
+                  "KAST": 0.75,
+                  "ADR": 193.2,
+                  "HS%": 0.452,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 1.355,
+                  "ACS": 286,
+                  "K": 13,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 185.4,
+                  "HS%": 0.162,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.208,
+                  "ACS": 269,
+                  "K": 12,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 153.2,
+                  "HS%": 0.154,
+                  "FK": 5,
+                  "FD": 2,
+                  "PlusMinus2": 3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Brimstone",
+                  "R1.0": 0.94,
+                  "ACS": 164,
+                  "K": 7,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 1,
+                  "KAST": 0.75,
+                  "ADR": 115.3,
+                  "HS%": 0.136,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "caesparz",
+                  "Agent": "Fade",
+                  "R1.0": 0.666,
+                  "ACS": 129,
+                  "K": 3,
+                  "D": 9,
+                  "A": 6,
+                  "PlusMinus": -6,
+                  "KAST": 0.667,
+                  "ADR": 94.8,
+                  "HS%": 0.069,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Abyss",
+        "score1": 13,
+        "score2": 8,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 2,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 4,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 6,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 10,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 11,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 14,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 17,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 18,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 21,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "derpid",
+                "Agent": "Yoru",
+                "R1.0": 1.405,
+                "ACS": 279,
+                "K": 23,
+                "D": 12,
+                "A": 6,
+                "PlusMinus": 11,
+                "KAST": 0.762,
+                "ADR": 181.8,
+                "HS%": 0.244,
+                "FK": 4,
+                "FD": 4,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Astra",
+                "R1.0": 1.267,
+                "ACS": 226,
+                "K": 18,
+                "D": 11,
+                "A": 8,
+                "PlusMinus": 7,
+                "KAST": 0.857,
+                "ADR": 149.8,
+                "HS%": 0.169,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "masao",
+                "Agent": "Sova",
+                "R1.0": 1.236,
+                "ACS": 243,
+                "K": 18,
+                "D": 14,
+                "A": 9,
+                "PlusMinus": 4,
+                "KAST": 0.905,
+                "ADR": 151.9,
+                "HS%": 0.149,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Vyse",
+                "R1.0": 1.022,
+                "ACS": 226,
+                "K": 17,
+                "D": 18,
+                "A": 5,
+                "PlusMinus": -1,
+                "KAST": 0.762,
+                "ADR": 144.9,
+                "HS%": 0.319,
+                "FK": 3,
+                "FD": 3,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "abstracq",
+                "Agent": "Waylay",
+                "R1.0": 0.947,
+                "ACS": 164,
+                "K": 11,
+                "D": 14,
+                "A": 10,
+                "PlusMinus": -3,
+                "KAST": 0.81,
+                "ADR": 117.0,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              }
+            ]
+          },
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.198,
+                "ACS": 254,
+                "K": 20,
+                "D": 16,
+                "A": 4,
+                "PlusMinus": 4,
+                "KAST": 0.81,
+                "ADR": 166.0,
+                "HS%": 0.448,
+                "FK": 7,
+                "FD": 1,
+                "PlusMinus2": 6
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Sova",
+                "R1.0": 0.968,
+                "ACS": 208,
+                "K": 12,
+                "D": 19,
+                "A": 11,
+                "PlusMinus": -7,
+                "KAST": 0.714,
+                "ADR": 163.8,
+                "HS%": 0.179,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              },
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 0.814,
+                "ACS": 161,
+                "K": 12,
+                "D": 17,
+                "A": 5,
+                "PlusMinus": -5,
+                "KAST": 0.619,
+                "ADR": 123.5,
+                "HS%": 0.209,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 0.81,
+                "ACS": 159,
+                "K": 12,
+                "D": 17,
+                "A": 7,
+                "PlusMinus": -5,
+                "KAST": 0.667,
+                "ADR": 107.4,
+                "HS%": 0.275,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Omen",
+                "R1.0": 0.797,
+                "ACS": 186,
+                "K": 13,
+                "D": 18,
+                "A": 3,
+                "PlusMinus": -5,
+                "KAST": 0.619,
+                "ADR": 123.4,
+                "HS%": 0.178,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "derpid",
+                  "Agent": "Yoru",
+                  "R1.0": 1.678,
+                  "ACS": 334,
+                  "K": 16,
+                  "D": 6,
+                  "A": 4,
+                  "PlusMinus": 10,
+                  "KAST": 0.833,
+                  "ADR": 213.1,
+                  "HS%": 0.226,
+                  "FK": 3,
+                  "FD": 2,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "masao",
+                  "Agent": "Sova",
+                  "R1.0": 1.476,
+                  "ACS": 294,
+                  "K": 13,
+                  "D": 8,
+                  "A": 7,
+                  "PlusMinus": 5,
+                  "KAST": 1.0,
+                  "ADR": 172.4,
+                  "HS%": 0.172,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "timothy",
+                  "Agent": "Astra",
+                  "R1.0": 1.114,
+                  "ACS": 174,
+                  "K": 8,
+                  "D": 7,
+                  "A": 7,
+                  "PlusMinus": 1,
+                  "KAST": 0.917,
+                  "ADR": 114.7,
+                  "HS%": 0.103,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Vyse",
+                  "R1.0": 1.088,
+                  "ACS": 227,
+                  "K": 10,
+                  "D": 9,
+                  "A": 4,
+                  "PlusMinus": 1,
+                  "KAST": 0.75,
+                  "ADR": 140.6,
+                  "HS%": 0.304,
+                  "FK": 3,
+                  "FD": 2,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "abstracq",
+                  "Agent": "Waylay",
+                  "R1.0": 0.869,
+                  "ACS": 141,
+                  "K": 5,
+                  "D": 9,
+                  "A": 7,
+                  "PlusMinus": -4,
+                  "KAST": 0.833,
+                  "ADR": 110.9,
+                  "HS%": 0.3,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.406,
+                  "ACS": 303,
+                  "K": 10,
+                  "D": 6,
+                  "A": 1,
+                  "PlusMinus": 4,
+                  "KAST": 1.0,
+                  "ADR": 181.3,
+                  "HS%": 0.438,
+                  "FK": 5,
+                  "FD": 0,
+                  "PlusMinus2": 5,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 0.988,
+                  "ACS": 201,
+                  "K": 7,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 1,
+                  "KAST": 0.667,
+                  "ADR": 118.6,
+                  "HS%": 0.08,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Harbor",
+                  "R1.0": 0.774,
+                  "ACS": 135,
+                  "K": 3,
+                  "D": 7,
+                  "A": 5,
+                  "PlusMinus": -4,
+                  "KAST": 0.778,
+                  "ADR": 105.4,
+                  "HS%": 0.286,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "caesparz",
+                  "Agent": "Sova",
+                  "R1.0": 0.766,
+                  "ACS": 163,
+                  "K": 5,
+                  "D": 8,
+                  "A": 3,
+                  "PlusMinus": -3,
+                  "KAST": 0.556,
+                  "ADR": 120.9,
+                  "HS%": 0.15,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "jooah",
+                  "Agent": "Omen",
+                  "R1.0": 0.67,
+                  "ACS": 160,
+                  "K": 5,
+                  "D": 8,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.556,
+                  "ADR": 113.0,
+                  "HS%": 0.294,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "timothy",
+                  "Agent": "Astra",
+                  "R1.0": 1.471,
+                  "ACS": 296,
+                  "K": 10,
+                  "D": 4,
+                  "A": 1,
+                  "PlusMinus": 6,
+                  "KAST": 0.778,
+                  "ADR": 196.6,
+                  "HS%": 0.233,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "abstracq",
+                  "Agent": "Waylay",
+                  "R1.0": 1.051,
+                  "ACS": 196,
+                  "K": 6,
+                  "D": 5,
+                  "A": 3,
+                  "PlusMinus": 1,
+                  "KAST": 0.778,
+                  "ADR": 125.1,
+                  "HS%": 0.2,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "derpid",
+                  "Agent": "Yoru",
+                  "R1.0": 1.041,
+                  "ACS": 205,
+                  "K": 7,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": 1,
+                  "KAST": 0.667,
+                  "ADR": 140.0,
+                  "HS%": 0.286,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Vyse",
+                  "R1.0": 0.933,
+                  "ACS": 224,
+                  "K": 7,
+                  "D": 9,
+                  "A": 1,
+                  "PlusMinus": -2,
+                  "KAST": 0.778,
+                  "ADR": 150.7,
+                  "HS%": 0.333,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "masao",
+                  "Agent": "Sova",
+                  "R1.0": 0.915,
+                  "ACS": 175,
+                  "K": 5,
+                  "D": 6,
+                  "A": 2,
+                  "PlusMinus": -1,
+                  "KAST": 0.778,
+                  "ADR": 124.4,
+                  "HS%": 0.111,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "caesparz",
+                  "Agent": "Sova",
+                  "R1.0": 1.119,
+                  "ACS": 241,
+                  "K": 7,
+                  "D": 11,
+                  "A": 8,
+                  "PlusMinus": -4,
+                  "KAST": 0.833,
+                  "ADR": 195.9,
+                  "HS%": 0.194,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.042,
+                  "ACS": 218,
+                  "K": 10,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": 0,
+                  "KAST": 0.667,
+                  "ADR": 154.4,
+                  "HS%": 0.462,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jooah",
+                  "Agent": "Omen",
+                  "R1.0": 0.892,
+                  "ACS": 206,
+                  "K": 8,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -2,
+                  "KAST": 0.667,
+                  "ADR": 131.2,
+                  "HS%": 0.107,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Harbor",
+                  "R1.0": 0.837,
+                  "ACS": 177,
+                  "K": 9,
+                  "D": 10,
+                  "A": 2,
+                  "PlusMinus": -1,
+                  "KAST": 0.583,
+                  "ADR": 108.9,
+                  "HS%": 0.269,
+                  "FK": 1,
+                  "FD": 2,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 0.683,
+                  "ACS": 131,
+                  "K": 5,
+                  "D": 11,
+                  "A": 3,
+                  "PlusMinus": -6,
+                  "KAST": 0.583,
+                  "ADR": 127.2,
+                  "HS%": 0.389,
+                  "FK": 2,
+                  "FD": 2,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "name": "Summit",
+        "score1": 13,
+        "score2": 8,
+        "rounds": [
+          {
+            "round": 1,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 2,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 3,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 4,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 5,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 6,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 7,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 8,
+            "winner": 1,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 9,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 10,
+            "winner": 2,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 11,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 12,
+            "winner": 2,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 13,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 14,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 15,
+            "winner": 1,
+            "side": "def",
+            "endType": "Round timer expired"
+          },
+          {
+            "round": 16,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 17,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Bomb detonated"
+          },
+          {
+            "round": 18,
+            "winner": 2,
+            "side": "atk",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 19,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          },
+          {
+            "round": 20,
+            "winner": 1,
+            "side": "def",
+            "endType": "Bomb defused"
+          },
+          {
+            "round": 21,
+            "winner": 1,
+            "side": "def",
+            "endType": "Eliminated"
+          }
+        ],
+        "stats": [
+          {
+            "team": "GENG",
+            "teamName": "Generally Goofy",
+            "players": [
+              {
+                "Player": "masao",
+                "Agent": "Fade",
+                "R1.0": 1.268,
+                "ACS": 273,
+                "K": 19,
+                "D": 14,
+                "A": 11,
+                "PlusMinus": 5,
+                "KAST": 0.762,
+                "ADR": 163.5,
+                "HS%": 0.181,
+                "FK": 4,
+                "FD": 1,
+                "PlusMinus2": 3
+              },
+              {
+                "Player": "abstracq",
+                "Agent": "Neon",
+                "R1.0": 1.227,
+                "ACS": 256,
+                "K": 20,
+                "D": 15,
+                "A": 7,
+                "PlusMinus": 5,
+                "KAST": 0.714,
+                "ADR": 168.1,
+                "HS%": 0.286,
+                "FK": 1,
+                "FD": 4,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "derpid",
+                "Agent": "Chamber",
+                "R1.0": 1.127,
+                "ACS": 208,
+                "K": 17,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": 5,
+                "KAST": 0.714,
+                "ADR": 152.0,
+                "HS%": 0.265,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1
+              },
+              {
+                "Player": "timothy",
+                "Agent": "Omen",
+                "R1.0": 0.798,
+                "ACS": 147,
+                "K": 11,
+                "D": 16,
+                "A": 7,
+                "PlusMinus": -5,
+                "KAST": 0.81,
+                "ADR": 87.0,
+                "HS%": 0.162,
+                "FK": 2,
+                "FD": 2,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "Krspy",
+                "Agent": "Sage",
+                "R1.0": 0.654,
+                "ACS": 115,
+                "K": 8,
+                "D": 13,
+                "A": 6,
+                "PlusMinus": -5,
+                "KAST": 0.571,
+                "ADR": 70.2,
+                "HS%": 0.4,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2
+              }
+            ]
+          },
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.234,
+                "ACS": 269,
+                "K": 19,
+                "D": 15,
+                "A": 7,
+                "PlusMinus": 4,
+                "KAST": 0.667,
+                "ADR": 187.3,
+                "HS%": 0.31,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.016,
+                "ACS": 211,
+                "K": 15,
+                "D": 12,
+                "A": 1,
+                "PlusMinus": 3,
+                "KAST": 0.762,
+                "ADR": 131.4,
+                "HS%": 0.304,
+                "FK": 7,
+                "FD": 2,
+                "PlusMinus2": 5
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 0.89,
+                "ACS": 177,
+                "K": 14,
+                "D": 15,
+                "A": 2,
+                "PlusMinus": -1,
+                "KAST": 0.667,
+                "ADR": 123.6,
+                "HS%": 0.227,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Sage",
+                "R1.0": 0.868,
+                "ACS": 166,
+                "K": 14,
+                "D": 15,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.619,
+                "ADR": 112.1,
+                "HS%": 0.263,
+                "FK": 0,
+                "FD": 3,
+                "PlusMinus2": -3
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.833,
+                "ACS": 173,
+                "K": 8,
+                "D": 18,
+                "A": 15,
+                "PlusMinus": -10,
+                "KAST": 0.667,
+                "ADR": 131.8,
+                "HS%": 0.145,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0
+              }
+            ]
+          }
+        ],
+        "sides": {
+          "atk": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "masao",
+                  "Agent": "Fade",
+                  "R1.0": 1.164,
+                  "ACS": 263,
+                  "K": 11,
+                  "D": 9,
+                  "A": 5,
+                  "PlusMinus": 2,
+                  "KAST": 0.667,
+                  "ADR": 155.2,
+                  "HS%": 0.2,
+                  "FK": 3,
+                  "FD": 1,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "derpid",
+                  "Agent": "Chamber",
+                  "R1.0": 1.133,
+                  "ACS": 224,
+                  "K": 10,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": 1,
+                  "KAST": 0.667,
+                  "ADR": 176.5,
+                  "HS%": 0.24,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "timothy",
+                  "Agent": "Omen",
+                  "R1.0": 0.827,
+                  "ACS": 181,
+                  "K": 8,
+                  "D": 10,
+                  "A": 3,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 94.5,
+                  "HS%": 0.167,
+                  "FK": 2,
+                  "FD": 0,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "abstracq",
+                  "Agent": "Neon",
+                  "R1.0": 0.793,
+                  "ACS": 179,
+                  "K": 7,
+                  "D": 11,
+                  "A": 4,
+                  "PlusMinus": -4,
+                  "KAST": 0.667,
+                  "ADR": 116.7,
+                  "HS%": 0.167,
+                  "FK": 0,
+                  "FD": 3,
+                  "PlusMinus2": -3,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Sage",
+                  "R1.0": 0.363,
+                  "ACS": 63,
+                  "K": 2,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -7,
+                  "KAST": 0.417,
+                  "ADR": 45.8,
+                  "HS%": 0.571,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 1.0,
+                  "ACS": 255,
+                  "K": 7,
+                  "D": 7,
+                  "A": 1,
+                  "PlusMinus": 0,
+                  "KAST": 0.556,
+                  "ADR": 166.7,
+                  "HS%": 0.4,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 0.78,
+                  "ACS": 174,
+                  "K": 5,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.778,
+                  "ADR": 109.8,
+                  "HS%": 0.4,
+                  "FK": 3,
+                  "FD": 0,
+                  "PlusMinus2": 3,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "jooah",
+                  "Agent": "Sage",
+                  "R1.0": 0.631,
+                  "ACS": 142,
+                  "K": 5,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -2,
+                  "KAST": 0.444,
+                  "ADR": 92.0,
+                  "HS%": 0.364,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Harbor",
+                  "R1.0": 0.611,
+                  "ACS": 121,
+                  "K": 4,
+                  "D": 7,
+                  "A": 0,
+                  "PlusMinus": -3,
+                  "KAST": 0.556,
+                  "ADR": 94.2,
+                  "HS%": 0.2,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "caesparz",
+                  "Agent": "Fade",
+                  "R1.0": 0.363,
+                  "ACS": 92,
+                  "K": 1,
+                  "D": 9,
+                  "A": 3,
+                  "PlusMinus": -8,
+                  "KAST": 0.556,
+                  "ADR": 76.3,
+                  "HS%": 0.056,
+                  "FK": 0,
+                  "FD": 0,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                }
+              ]
+            }
+          ],
+          "def": [
+            {
+              "team": "GENG",
+              "teamName": "Generally Goofy",
+              "players": [
+                {
+                  "Player": "abstracq",
+                  "Agent": "Neon",
+                  "R1.0": 1.805,
+                  "ACS": 359,
+                  "K": 13,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": 9,
+                  "KAST": 0.778,
+                  "ADR": 236.7,
+                  "HS%": 0.423,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "masao",
+                  "Agent": "Fade",
+                  "R1.0": 1.408,
+                  "ACS": 287,
+                  "K": 8,
+                  "D": 5,
+                  "A": 6,
+                  "PlusMinus": 3,
+                  "KAST": 0.889,
+                  "ADR": 174.6,
+                  "HS%": 0.162,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "derpid",
+                  "Agent": "Chamber",
+                  "R1.0": 1.118,
+                  "ACS": 188,
+                  "K": 7,
+                  "D": 3,
+                  "A": 0,
+                  "PlusMinus": 4,
+                  "KAST": 0.778,
+                  "ADR": 119.2,
+                  "HS%": 0.333,
+                  "FK": 2,
+                  "FD": 1,
+                  "PlusMinus2": 1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "Krspy",
+                  "Agent": "Sage",
+                  "R1.0": 1.044,
+                  "ACS": 184,
+                  "K": 6,
+                  "D": 4,
+                  "A": 3,
+                  "PlusMinus": 2,
+                  "KAST": 0.778,
+                  "ADR": 102.8,
+                  "HS%": 0.308,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 9
+                },
+                {
+                  "Player": "timothy",
+                  "Agent": "Omen",
+                  "R1.0": 0.76,
+                  "ACS": 101,
+                  "K": 3,
+                  "D": 6,
+                  "A": 4,
+                  "PlusMinus": -3,
+                  "KAST": 0.889,
+                  "ADR": 77.0,
+                  "HS%": 0.154,
+                  "FK": 0,
+                  "FD": 2,
+                  "PlusMinus2": -2,
+                  "Rounds": 9
+                }
+              ]
+            },
+            {
+              "team": "BLG",
+              "teamName": "Bartho Lomew Gaming",
+              "players": [
+                {
+                  "Player": "Sting",
+                  "Agent": "Hush",
+                  "R1.0": 1.409,
+                  "ACS": 279,
+                  "K": 12,
+                  "D": 8,
+                  "A": 6,
+                  "PlusMinus": 4,
+                  "KAST": 0.75,
+                  "ADR": 202.8,
+                  "HS%": 0.263,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "phuzzy",
+                  "Agent": "Chamber",
+                  "R1.0": 1.194,
+                  "ACS": 238,
+                  "K": 10,
+                  "D": 5,
+                  "A": 1,
+                  "PlusMinus": 5,
+                  "KAST": 0.75,
+                  "ADR": 147.6,
+                  "HS%": 0.231,
+                  "FK": 4,
+                  "FD": 2,
+                  "PlusMinus2": 2,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "caesparz",
+                  "Agent": "Fade",
+                  "R1.0": 1.185,
+                  "ACS": 234,
+                  "K": 7,
+                  "D": 9,
+                  "A": 12,
+                  "PlusMinus": -2,
+                  "KAST": 0.75,
+                  "ADR": 173.3,
+                  "HS%": 0.189,
+                  "FK": 1,
+                  "FD": 1,
+                  "PlusMinus2": 0,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "asher",
+                  "Agent": "Harbor",
+                  "R1.0": 1.099,
+                  "ACS": 220,
+                  "K": 10,
+                  "D": 8,
+                  "A": 2,
+                  "PlusMinus": 2,
+                  "KAST": 0.75,
+                  "ADR": 145.6,
+                  "HS%": 0.241,
+                  "FK": 1,
+                  "FD": 0,
+                  "PlusMinus2": 1,
+                  "Rounds": 12
+                },
+                {
+                  "Player": "jooah",
+                  "Agent": "Sage",
+                  "R1.0": 1.045,
+                  "ACS": 185,
+                  "K": 9,
+                  "D": 8,
+                  "A": 4,
+                  "PlusMinus": 1,
+                  "KAST": 0.75,
+                  "ADR": 127.2,
+                  "HS%": 0.222,
+                  "FK": 0,
+                  "FD": 1,
+                  "PlusMinus2": -1,
+                  "Rounds": 12
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "streamLink": "https://www.youtube.com/watch?v=IaXSEx7MTBg"
   },
   {
     "id": "nbr-vs-prx-s4-group-c-2026-12-20",

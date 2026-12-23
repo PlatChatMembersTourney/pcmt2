@@ -79,6 +79,19 @@
       "rndDiff": -5
     },
     {
+      "abbr": "GENG",
+      "name": "Generally Goofy",
+      "matchW": 2,
+      "matchL": 1,
+      "mapW": 4,
+      "mapL": 4,
+      "rndW": 86,
+      "rndL": 82,
+      "rank": 7,
+      "mapDiff": 0,
+      "rndDiff": 4
+    },
+    {
       "abbr": "FNC",
       "name": "Freaks Need Caesparz",
       "matchW": 1,
@@ -87,7 +100,7 @@
       "mapL": 2,
       "rndW": 57,
       "rndL": 51,
-      "rank": 7,
+      "rank": 8,
       "mapDiff": 1,
       "rndDiff": 6
     },
@@ -100,7 +113,7 @@
       "mapL": 4,
       "rndW": 94,
       "rndL": 83,
-      "rank": 8,
+      "rank": 9,
       "mapDiff": 0,
       "rndDiff": 11
     },
@@ -113,7 +126,7 @@
       "mapL": 2,
       "rndW": 38,
       "rndL": 39,
-      "rank": 9,
+      "rank": 10,
       "mapDiff": 0,
       "rndDiff": -1
     },
@@ -121,27 +134,14 @@
       "abbr": "BLG",
       "name": "Bartho Lomew Gaming",
       "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 3,
-      "rndW": 64,
-      "rndL": 62,
-      "rank": 10,
-      "mapDiff": -1,
-      "rndDiff": 2
-    },
-    {
-      "abbr": "GENG",
-      "name": "Generally Goofy",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 3,
-      "rndW": 52,
-      "rndL": 53,
+      "matchL": 2,
+      "mapW": 3,
+      "mapL": 5,
+      "rndW": 93,
+      "rndL": 96,
       "rank": 11,
-      "mapDiff": -1,
-      "rndDiff": -1
+      "mapDiff": -2,
+      "rndDiff": -3
     },
     {
       "abbr": "NBR",
@@ -386,30 +386,30 @@
       "rndDiff": 12
     },
     {
+      "abbr": "GENG",
+      "name": "Generally Goofy",
+      "matchW": 2,
+      "matchL": 1,
+      "mapW": 4,
+      "mapL": 4,
+      "rndW": 86,
+      "rndL": 82,
+      "rank": 2,
+      "mapDiff": 0,
+      "rndDiff": 4
+    },
+    {
       "abbr": "BLG",
       "name": "Bartho Lomew Gaming",
       "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 3,
-      "rndW": 64,
-      "rndL": 62,
-      "rank": 2,
-      "mapDiff": -1,
-      "rndDiff": 2
-    },
-    {
-      "abbr": "GENG",
-      "name": "Generally Goofy",
-      "matchW": 1,
-      "matchL": 1,
-      "mapW": 2,
-      "mapL": 3,
-      "rndW": 52,
-      "rndL": 53,
+      "matchL": 2,
+      "mapW": 3,
+      "mapL": 5,
+      "rndW": 93,
+      "rndL": 96,
       "rank": 3,
-      "mapDiff": -1,
-      "rndDiff": -1
+      "mapDiff": -2,
+      "rndDiff": -3
     },
     {
       "abbr": "XLG",
