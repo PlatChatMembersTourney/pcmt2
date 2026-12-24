@@ -1,6 +1,6 @@
 ---
 title: TANK bolt through GENG to make Swiss 2-0
-Date: 2026-12-23
+date: 2026-12-23
 author: haych
 summary: TANKERS push Generally Goofy to their limits, getting through 2-0 with a slight stumble.
 event: s4-na
