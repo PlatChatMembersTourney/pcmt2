@@ -66,6 +66,21 @@
 		max-width: 100%;
 	}
 
+	/* videos, from src/utils/youtubeEmbeds.ts */
+	.youtube {
+		aspect-ratio: 16 / 9;
+		margin: 20px 0;
+		width: 100%;
+	}
+	.youtube:has(+ .caption) {
+		margin-bottom: 4px;
+	}
+	.caption {
+		font-style: italic;
+		margin: 4px 0 20px;
+		text-align: center;
+	}
+
 	hr {
 		border-color: var(--line);
 		margin: 18px 0;

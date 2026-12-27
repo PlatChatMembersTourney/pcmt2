@@ -31,9 +31,9 @@ const dateText = articleDate(date, { month: 'short', day: 'numeric', year: 'nume
 		<div class="m-4 grid grid-cols-1 gap-6 sm:m-6 xl:grid-cols-[auto_1fr]">
 			<div class="flex max-w-185 min-w-0 flex-col gap-6 md:w-185">
 				<!-- Like vlr's article page -->
-				<article class="vlr-box-shadow bg-shade-100 px-5 py-5 sm:px-6">
+				<article class="vlr-box-shadow bg-shade-100 p-6">
 					<h1 class="text-main text-xl leading-6 font-black">{title}</h1>
-					<div class="mt-1.5 flex flex-col gap-0.5 text-[11px]">
+					<div class="mt-1.5 flex flex-col text-[11px] leading-3.5">
 						<span class="text-pb">{author}</span>
 						<time class="text-vlr-text-gray" datetime={date.toISOString()}>
 							{dateText}
