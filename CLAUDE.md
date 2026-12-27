@@ -44,11 +44,8 @@ Stats site for the PCMT (Plat Chat Members Tournament), a community Valorant tou
 
 ### Checks
 
-- `npx astro check` should report 0 errors. It needs TypeScript 6, which is pinned in `package.json` (`^6.0.3`) - don't update TypeScript to 7 yet:
-    - `@astrojs/check` (0.9.12 as of November 2026) only supports TypeScript `^5 || ^6`. With TypeScript 7.0 installed, `astro check` refuses to run: "astro check does not currently support TypeScript 7.0. To continue using astro check, install TypeScript 6 instead."
-    - Astro plans to deprecate `astro check`. Its replacement, `@astrojs/ts-content-mapper` (experimental), type-checks `.astro` files with **TypeScript 7.1 or later**: https://github.com/withastro/astro/tree/main/packages/language-tools/ts-content-mapper#usage
-    - Once TypeScript 7.1+ is out (7.0.2 was still the latest in November 2026), check whether `@astrojs/check` supports it or switch to `ts-content-mapper`, then update TypeScript and change this note (and the `astro check` mentions here).
-- `pnpm-workspace.yaml` pins `@emnapi/runtime` to 1.x (an `overrides` entry): pnpm otherwise picks a 2.0 beta that crashes `astro check`. Check the comment there before removing it.
+- `pnpm check` type-checks everything, `.astro` files included, and should report no errors. It runs TypeScript 7 with Astro's `@astrojs/ts-content-mapper` (set up in `tsconfig.json`), which replaced `astro check`. In a fresh clone, run `npx astro sync` first to generate `.astro/types.d.ts`.
+- Two TypeScript versions are installed side by side: `@typescript/native` is TypeScript 7 (the `tsc` command), and `typescript` is TypeScript 6 (`@typescript/typescript6`), only there because `typescript-eslint` doesn't support 7 yet (https://github.com/typescript-eslint/typescript-eslint/issues/10940). Once it does, remove `@typescript/native` and make `typescript` the normal package again.
 - `pnpm lint` runs ESLint (`eslint.config.js`: recommended JS/TypeScript/Astro rules plus the React hooks rules).
 - `npx prettier --write src` formats the code. Data JSON is excluded via `.prettierignore`, and line endings are LF (`.gitattributes`).
 
