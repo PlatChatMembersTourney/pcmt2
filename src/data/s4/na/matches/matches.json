@@ -1,5 +1,90 @@
 [
   {
+    "id": "tank-vs-edg-s4-swiss-stage-2027-01-04",
+    "team1": "TANK",
+    "team2": "EDG",
+    "team1Name": "TANKERS",
+    "team2Name": "EggheaD Gaming",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2027-01-04T01:00:00Z",
+    "stage": "Swiss Stage",
+    "winChance": {
+      "team1": 0.553,
+      "team2": 0.447
+    }
+  },
+  {
+    "id": "fnc-vs-wbg-s4-group-a-2027-01-03",
+    "team1": "FNC",
+    "team2": "WBG",
+    "team1Name": "Freaks Need Caesparz",
+    "team2Name": "We Been Gaming",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2027-01-03T03:00:00Z",
+    "stage": "Group A",
+    "winChance": {
+      "team1": 0.527,
+      "team2": 0.473
+    }
+  },
+  {
+    "id": "dei-vs-loud-s4-swiss-stage-2027-01-03",
+    "team1": "DEI",
+    "team2": "LOUD",
+    "team1Name": "Doofenshmirtz Evil Inc.",
+    "team2Name": "Leading Ourselves Under Delusion",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2027-01-03T02:00:00Z",
+    "stage": "Swiss Stage",
+    "winChance": {
+      "team1": 0.59,
+      "team2": 0.41
+    }
+  },
+  {
+    "id": "edm-vs-geng-s4-swiss-stage-2027-01-03",
+    "team1": "EDM",
+    "team2": "GENG",
+    "team1Name": "Everybody Dance Meow",
+    "team2Name": "Generally Goofy",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2027-01-03T00:00:00Z",
+    "stage": "Swiss Stage",
+    "winChance": {
+      "team1": 0.556,
+      "team2": 0.444
+    }
+  },
+  {
+    "id": "blg-vs-cr-s4-swiss-stage-2026-12-30",
+    "team1": "BLG",
+    "team2": "CR",
+    "team1Name": "Bartho Lomew Gaming",
+    "team2Name": "CRazy Zigzagoon",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-30T03:00:00Z",
+    "stage": "Swiss Stage",
+    "winChance": {
+      "team1": 0.555,
+      "team2": 0.445
+    }
+  },
+  {
     "id": "geng-vs-blg-s4-group-d-2026-12-23",
     "team1": "GENG",
     "team2": "BLG",

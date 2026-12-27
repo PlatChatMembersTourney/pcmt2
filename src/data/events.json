@@ -294,9 +294,15 @@
 			},
 			{
 				"name": "Swiss Stage",
-				"dates": "TBD",
+				"dates": "Dec 29 - TBD",
 				"format": {
-					"type": "swiss"
+					"type": "swiss",
+					"pairings": [
+						["NRG", "Group A 2-1"],
+						["SRG", "PRX"],
+						["DRX", "Group A 1-2"],
+						["NBR", "XLG"]
+					]
 				}
 			},
 			{

@@ -11,77 +11,124 @@ type WinLoss = { w: number; l: number };
 const recordText = ({ w, l }: WinLoss) => `${w}-${l}`;
 const byRecord = (a: WinLoss, b: WinLoss) => b.w - a.w || a.l - b.l;
 
-// Each team's starting record, from the GSL groups before this stage: 2 group wins (2-0 or 2-1) start 1-0,
-// the rest start 0-1
+// The GSL groups before this stage
+const groupsOf = (event: Event) => event.stages.find((stage) => stage.format?.type === 'gsl')?.format?.groupNames ?? [];
+
+// Each team's starting record, from its group: 2 wins (2-0 or 2-1) start 1-0, 2 losses start 0-1, and null while
+// the group is still undecided for them
 const startRecords = (event: Event) => {
-	const groups = event.stages.find((stage) => stage.format?.type === 'gsl')?.format?.groupNames ?? [];
-	const start: { [abbr: string]: WinLoss } = {};
-	for (const group of groups) {
+	const start: { [abbr: string]: WinLoss | null } = {};
+	for (const group of groupsOf(event)) {
 		for (const row of allStandings[event.id][group] ?? []) {
-			start[row.abbr] = row.matchW >= 2 ? { w: 1, l: 0 } : { w: 0, l: 1 };
+			start[row.abbr] = row.matchW >= 2 ? { w: 1, l: 0 } : row.matchL >= 2 ? { w: 0, l: 1 } : null;
 		}
 	}
 	return start;
 };
 
-// Plays the stage's matches in date order: each match's round (the teams' n-th Swiss match) and the teams' records
-// going into it, then everyone's record now. Swiss pairings are made round by round, so there's no layout file
-const playSwiss = (matches: Match[], start: { [abbr: string]: WinLoss }) => {
+// One side of a game: a team, or a group finish nobody has yet (abbr null, e.g. label "Group A 2-1")
+type Side = { abbr: string | null; label: string; before: WinLoss };
+type Game = { round: number; sides: [Side, Side]; match?: Match }; // no match: a confirmed pairing, not scheduled
+
+// A pairing's side (see Format.pairings) -> its team, once known
+const resolveSide = (event: Event, side: string) => {
+	const ref = side.match(/^(.+) ([0-2])-([0-2])$/);
+	if (!ref) return { abbr: side, label: side };
+	const row = allStandings[event.id][ref[1]]?.find((r) => r.matchW === +ref[2] && r.matchL === +ref[3]);
+	return {
+		abbr: row?.abbr ?? null,
+		label: row?.abbr ?? side,
+		start: ref[2] === '2' ? { w: 1, l: 0 } : { w: 0, l: 1 },
+	};
+};
+
+// Plays the stage's matches in date order, then the pairings without a match: each game's round (the teams' n-th
+// Swiss game) and the teams' records going into it, then everyone's record now
+const playSwiss = (event: Event, matches: Match[], pairings: string[][]) => {
+	const start = startRecords(event);
 	const records: { [abbr: string]: WinLoss } = {};
 	const played: { [abbr: string]: number } = {};
 	const record = (abbr: string) => (records[abbr] ??= { ...(start[abbr] ?? { w: 0, l: 0 }) });
 
-	const games = [...matches]
+	const games: Game[] = [...matches]
 		.sort((a, b) => a.date.localeCompare(b.date))
 		.map((match) => {
-			const round = Math.max(played[match.team1] ?? 0, played[match.team2] ?? 0) + 1;
-			played[match.team1] = played[match.team2] = round;
-			const before = [{ ...record(match.team1) }, { ...record(match.team2) }];
+			const { team1, team2 } = match;
+			const round = Math.max(played[team1] ?? 0, played[team2] ?? 0) + 1;
+			played[team1] = played[team2] = round;
+			const sides: Game['sides'] = [
+				{ abbr: team1, label: team1, before: { ...record(team1) } },
+				{ abbr: team2, label: team2, before: { ...record(team2) } },
+			];
 			if (match.completed) {
 				const team1Won = match.score1 > match.score2;
-				record(match.team1)[team1Won ? 'w' : 'l']++;
-				record(match.team2)[team1Won ? 'l' : 'w']++;
+				record(team1)[team1Won ? 'w' : 'l']++;
+				record(team2)[team1Won ? 'l' : 'w']++;
 			}
-			return { match, round, before };
+			return { match, round, sides };
 		});
-	for (const abbr of Object.keys(start)) record(abbr);
-	return { games, records };
+
+	for (const pairing of pairings) {
+		const [a, b] = pairing.map((side) => resolveSide(event, side));
+		if (matches.some((m) => [m.team1, m.team2].every((abbr) => abbr === a.abbr || abbr === b.abbr))) continue;
+		const round = Math.max(...[a, b].map(({ abbr }) => (abbr && played[abbr]) || 0)) + 1;
+		const side = ({ abbr, label, start }: ReturnType<typeof resolveSide>): Side => {
+			if (abbr) played[abbr] = round;
+			return { abbr, label, before: abbr ? { ...record(abbr) } : (start ?? { w: 0, l: 0 }) };
+		};
+		games.push({ round, sides: [side(a), side(b)] });
+	}
+
+	for (const abbr of Object.keys(start)) if (start[abbr]) record(abbr);
+	const undecided = Object.keys(start).filter((abbr) => !start[abbr] && !records[abbr]);
+	return { games, records, start, undecided };
 };
 
-type Game = ReturnType<typeof playSwiss>['games'][number];
+// A game's pool: the record both teams share, or both records for a game between different records (e.g. "3-2 vs 2-3")
+const poolName = ({ sides }: Game) => {
+	const [a, b] = sides
+		.map((side) => side.before)
+		.sort(byRecord)
+		.map(recordText);
+	return a === b ? a : `${a} vs ${b}`;
+};
 
-// A match's pool: the record both teams share, or both records for a match between different records (e.g. "3-2 vs 2-3")
-const poolName = ({ before: [a, b] }: Game) =>
-	recordText(a) === recordText(b) ? recordText(a) : [a, b].sort(byRecord).map(recordText).join(' vs ');
-
-// A small match box, like the bracket's: both teams and the score once played
-const SwissMatch: React.FC<{ event: Event; match: Match; teams: { [abbr: string]: TeamInfo } }> = ({
+// A small match box, like the bracket's: both teams and the score once played. Links to the match, if there is one
+const SwissMatch: React.FC<{ event: Event; game: Game; teams: { [abbr: string]: TeamInfo } }> = ({
 	event,
-	match,
+	game: { match, sides },
 	teams,
-}) => (
-	<a
-		href={`/events/${event.id}/${slugify(match.id)}`}
-		className="border-line hover:bg-vlr-gray-150 dark:hover:bg-vlr-gray-500 flex w-40 flex-col border-t first:border-t-0"
-	>
-		{[
-			[match.team1, match.score1],
-			[match.team2, match.score2],
-		].map(([abbr, score], idx) => {
-			const won = match.completed && score === Math.max(match.score1, match.score2);
-			return (
-				<div className="flex h-7 items-center gap-2 px-2 text-xs" key={idx}>
-					<img src={teams[abbr]?.logo} alt="" className="h-4 w-4 object-contain" />
-					<span className={cx('flex-1 truncate', won ? 'text-main font-bold' : 'text-muted')}>{abbr}</span>
-					<span className={cx(won && 'text-main font-bold')}>{match.completed ? score : '-'}</span>
-				</div>
-			);
-		})}
-	</a>
-);
+}) => {
+	const className = 'border-line flex w-40 flex-col border-t first:border-t-0';
+	const rows = sides.map(({ abbr, label }, idx) => {
+		const scores = match?.completed ? [match.score1, match.score2] : null;
+		const won = scores !== null && scores[idx] > scores[1 - idx];
+		return (
+			<div className="flex h-7 items-center gap-2 px-2 text-xs" key={idx}>
+				<img
+					src={(abbr && teams[abbr]?.logo) || '/icons/vlr_team.png'}
+					alt=""
+					className="h-4 w-4 object-contain"
+				/>
+				<span className={cx('flex-1 truncate', won ? 'text-main font-bold' : 'text-muted')}>{label}</span>
+				<span className={cx(won && 'text-main font-bold')}>{scores ? scores[idx] : '-'}</span>
+			</div>
+		);
+	});
+	return match ? (
+		<a
+			href={`/events/${event.id}/${slugify(match.id)}`}
+			className={cx(className, 'hover:bg-vlr-gray-150 dark:hover:bg-vlr-gray-500')}
+		>
+			{rows}
+		</a>
+	) : (
+		<div className={className}>{rows}</div>
+	);
+};
 
-// The whole stage before any Swiss matches exist: each round's pools as [record, matches, extra matches only played
-// sometimes]. 16 teams starting 1-0 or 0-1, to 4 wins or losses - round 5 has five teams on 3-2 and five on 2-3, so
+// The whole stage: each round's pools as [record, matches, extra matches only played sometimes]. Slots without a
+// known game are drawn blank. 16 teams starting 1-0 or 0-1, to 4 wins or losses - round 5 has five teams on 3-2 and five on 2-3, so
 // one 3-2 team plays a 2-3 team. If the 2-3 team wins, both end on 3-3 and round 6 needs a third 3-3 match
 const SKELETON: [string, number, number?][][] = [
 	[
@@ -134,22 +181,41 @@ const PlaceholderMatch: React.FC<{ sides: string[]; faded?: boolean }> = ({ side
 // with every team's results round by round. Records start from the GSL groups
 const SwissStage: React.FC<{ event: Event; stageName: string }> = ({ event, stageName }) => {
 	const teams = allTeams[event.id];
-	const start = startRecords(event);
-	const { games, records } = playSwiss(
+	const { games, records, start, undecided } = playSwiss(
+		event,
 		allMatches[event.id].filter((match) => match.stage === stageName),
-		start
+		event.stages.find((stage) => stage.name === stageName)?.format?.pairings ?? []
 	);
-	const roundCount = games.length > 0 ? Math.max(...games.map((game) => game.round)) : 0;
-	const rounds = Array.from({ length: roundCount }, (_, idx) => {
-		const pools = new Map<string, Game[]>();
-		for (const game of games.filter((game) => game.round === idx + 1)) {
-			pools.set(poolName(game), [...(pools.get(poolName(game)) ?? []), game]);
-		}
-		// best record first
-		return [...pools].sort(([, [a]], [, [b]]) => byRecord(a.before[0], b.before[0]));
+
+	// Round 6's third match: null until round 5's 3-2 vs 2-3 is played, then whether the 2-3 team won it
+	const crossMatch = games.find((game) => poolName(game) === '3-2 vs 2-3');
+	const upset = crossMatch?.match?.completed
+		? crossMatch.sides[0].before.w < crossMatch.sides[1].before.w ===
+			crossMatch.match.score1 > crossMatch.match.score2
+		: null;
+
+	const rounds = SKELETON.map((pools, idx) => {
+		const roundGames = games.filter((game) => game.round === idx + 1);
+		const slots = pools.map(([name, count, ifNeeded = 0]) => ({
+			name,
+			games: roundGames.filter((game) => poolName(game) === name),
+			count: count + (upset === false ? 0 : ifNeeded),
+			sure: upset ? count + ifNeeded : count, // slots past this one are faded: maybe not played
+		}));
+		// games in a pool the skeleton doesn't have (e.g. an unusual pairing) still show
+		const extra = [...new Set(roundGames.map(poolName))].filter((name) => !pools.some(([pool]) => pool === name));
+		return [
+			...slots,
+			...extra.map((name) => {
+				const poolGames = roundGames.filter((game) => poolName(game) === name);
+				return { name, games: poolGames, count: poolGames.length, sure: poolGames.length };
+			}),
+		];
 	});
+	const shownRounds = Math.max(0, ...games.map((game) => game.round)); // columns in the standings
 
 	const standings = Object.entries(records).sort(([, a], [, b]) => byRecord(a, b));
+	const rows: [string, WinLoss | null][] = [...standings, ...undecided.map((abbr): [string, null] => [abbr, null])];
 	const finished = (status: 'w' | 'l') => standings.filter(([, record]) => record[status] >= TARGET);
 	const teamLink = (abbr: string) =>
 		`/events/${event.id}/teams/${slugify(teams[abbr]?.name ?? abbr, { lower: true })}`;
@@ -159,42 +225,34 @@ const SwissStage: React.FC<{ event: Event; stageName: string }> = ({ event, stag
 			<h2 className="section-label mb-3 ml-3">Swiss</h2>
 			<div className="bg-vlr-gray-200 dark:bg-vlr-gray-600 overflow-x-auto p-4">
 				<div className="flex w-max gap-6">
-					{games.length === 0 &&
-						SKELETON.map((pools, idx) => (
-							<div className="flex flex-col gap-3" key={idx}>
-								<p className="text-center text-xs font-bold">Round {idx + 1}</p>
-								{pools.map(([name, count, ifNeeded = 0]) => (
-									<div className="vlr-box-shadow bg-shade-100" key={name}>
-										<p className="border-line text-subtle border-b px-2 py-1 text-center text-[11px] font-bold">
-											{name}
-										</p>
-										{Array.from({ length: count + ifNeeded }, (_, n) => (
-											<PlaceholderMatch
-												sides={OPENING_SIDES[name] ?? ['', '']}
-												faded={n >= count}
-												key={n}
-											/>
-										))}
-										{ifNeeded > 0 && (
-											<p className="border-line text-muted w-40 border-t px-2 py-1 text-[10px] leading-tight">
-												The last match is only played if the 2-3 team wins round 5's 3-2 vs 2-3
-											</p>
-										)}
-									</div>
-								))}
-							</div>
-						))}
 					{rounds.map((pools, idx) => (
 						<div className="flex flex-col gap-3" key={idx}>
 							<p className="text-center text-xs font-bold">Round {idx + 1}</p>
-							{pools.map(([name, poolGames]) => (
+							{pools.map(({ name, games: poolGames, count, sure }) => (
 								<div className="vlr-box-shadow bg-shade-100" key={name}>
 									<p className="border-line text-subtle border-b px-2 py-1 text-center text-[11px] font-bold">
 										{name}
 									</p>
-									{poolGames.map(({ match }) => (
-										<SwissMatch event={event} match={match} teams={teams} key={match.id} />
+									{poolGames.map((game) => (
+										<SwissMatch
+											event={event}
+											game={game}
+											teams={teams}
+											key={game.match?.id ?? game.sides.map((side) => side.label).join()}
+										/>
 									))}
+									{Array.from({ length: Math.max(0, count - poolGames.length) }, (_, n) => (
+										<PlaceholderMatch
+											sides={(idx === 0 && OPENING_SIDES[name]) || ['', '']}
+											faded={poolGames.length + n >= sure}
+											key={n}
+										/>
+									))}
+									{count > sure && (
+										<p className="border-line text-muted w-40 border-t px-2 py-1 text-[10px] leading-tight">
+											The last match is only played if the 2-3 team wins round 5's 3-2 vs 2-3
+										</p>
+									)}
 								</div>
 							))}
 						</div>
@@ -222,12 +280,10 @@ const SwissStage: React.FC<{ event: Event; stageName: string }> = ({ event, stag
 										<span className="text-muted">{recordText(record)}</span>
 									</a>
 								))}
-								{/* before any matches, an empty row for each of the 8 places */}
-								{games.length === 0
-									? Array.from({ length: 8 }, (_, n) => <PlaceholderMatch sides={['']} key={n} />)
-									: finished(status).length === 0 && (
-											<p className="text-muted px-2 py-1.5 text-xs">-</p>
-										)}
+								{/* an empty row for each of the 8 places still open */}
+								{Array.from({ length: Math.max(0, 8 - finished(status).length) }, (_, n) => (
+									<PlaceholderMatch sides={['']} key={n} />
+								))}
 							</div>
 						</div>
 					))}
@@ -238,85 +294,101 @@ const SwissStage: React.FC<{ event: Event; stageName: string }> = ({ event, stag
 				{TARGET} wins and you make the playoffs, {TARGET} losses and you're eliminated.
 			</p>
 
-			{/* the standings, once there are results to show */}
+			{/* the standings, once there are games to show - styled like GroupStandingsBox */}
 			{games.length > 0 && (
 				<>
 					<h2 className="section-label mt-6 mb-3 ml-3">Standings</h2>
 					<div className="vlr-box-shadow max-w-full self-start overflow-x-auto">
-						<table className="[&_td]:border-line [&_th]:border-line border-hidden text-xs [&_td]:border [&_th]:border">
-							<thead className="text-subtle dark:bg-vlr-gray-700 h-9 bg-neutral-200 text-[10px] uppercase">
+						<table className="[&_th]:border-line [&_td]:border-line border-hidden [&_td]:border [&_th]:border">
+							<thead className="dark:bg-vlr-gray-700 text-subtle h-9 bg-neutral-200 text-[10px]">
 								<tr>
-									<th className="px-3">#</th>
-									<th className="px-3 text-left">Team</th>
-									<th className="px-3 font-normal">Start</th>
-									{rounds.map((_, idx) => (
-										<th className="px-2 font-normal" key={idx}>
+									<th className="h-9 px-3 text-left text-[11px] font-bold">{stageName}</th>
+									<th className="px-3 font-normal uppercase">REC</th>
+									<th className="px-3 font-normal uppercase">Start</th>
+									{Array.from({ length: shownRounds }, (_, idx) => (
+										<th className="px-3 font-normal uppercase" key={idx}>
 											R{idx + 1}
 										</th>
 									))}
-									<th className="px-3 font-normal">Record</th>
 								</tr>
 							</thead>
-							<tbody className="bg-shade-100 text-subtle">
-								{standings.map(([abbr, record], rank) => (
-									<tr key={abbr} className="h-11">
-										<td
-											className={cx(
-												'border-l-3 px-3 text-center',
-												record.w >= TARGET && 'border-l-green-400!',
-												record.l >= TARGET && 'border-l-red-400!'
-											)}
-										>
-											{rank + 1}
-										</td>
-										<td className="px-3">
-											<a
-												href={teamLink(abbr)}
-												className="flex items-center gap-2 whitespace-nowrap"
+							<tbody className="bg-shade-100 text-subtle text-[11px]">
+								{rows.map(([abbr, record]) => (
+									<tr key={abbr}>
+										<td className="h-13">
+											<div
+												className={cx(
+													'flex h-full items-center gap-3 border-l-3 px-3',
+													record && record.w >= TARGET
+														? 'border-green-400'
+														: record && record.l >= TARGET
+															? 'border-red-400'
+															: 'border-transparent'
+												)}
 											>
 												<img
+													className="h-6.25 w-6.25 object-contain"
 													src={teams[abbr]?.logo}
 													alt=""
-													className="h-6 w-6 object-contain"
 												/>
-												<span className="text-pb font-bold">{teams[abbr]?.name ?? abbr}</span>
-											</a>
+												<div className="whitespace-nowrap">
+													<a href={teamLink(abbr)} className="text-pb text-xs font-bold">
+														{teams[abbr]?.name ?? abbr}
+													</a>
+													<p className="text-[10px] uppercase">{event.region}</p>
+												</div>
+											</div>
 										</td>
-										<td className="px-3 text-center">
-											{recordText(start[abbr] ?? { w: 0, l: 0 })}
+										<td className="px-3 text-center whitespace-nowrap">
+											{record ? (
+												<>
+													<span className="text-main font-bold">{record.w}</span> -{' '}
+													<span className="text-main font-bold">{record.l}</span>
+												</>
+											) : (
+												'TBD'
+											)}
+										</td>
+										<td className="px-3 text-center whitespace-nowrap">
+											{start[abbr] ? `${start[abbr].w} - ${start[abbr].l}` : 'TBD'}
 										</td>
 										{/* each round: the opponent, green for a win and red for a loss */}
-										{rounds.map((_, idx) => {
+										{Array.from({ length: shownRounds }, (_, idx) => {
 											const game = games.find(
-												({ match, round }) =>
-													round === idx + 1 && (match.team1 === abbr || match.team2 === abbr)
+												({ round, sides }) =>
+													round === idx + 1 && sides.some((side) => side.abbr === abbr)
 											);
 											if (!game) return <td key={idx} />;
-											const { match } = game;
-											const opponent = match.team1 === abbr ? match.team2 : match.team1;
-											const won = (match.team1 === abbr) === match.score1 > match.score2;
+											const { match, sides } = game;
+											const opponent = sides[sides[0].abbr === abbr ? 1 : 0];
+											const won = match && (match.team1 === abbr) === match.score1 > match.score2;
+											const logo = (
+												<img
+													src={
+														(opponent.abbr && teams[opponent.abbr]?.logo) ||
+														'/icons/vlr_team.png'
+													}
+													alt={opponent.label}
+													title={`vs ${opponent.label}`}
+													className="mx-auto h-5 w-5 object-contain"
+												/>
+											);
 											return (
 												<td
 													key={idx}
 													className={cx(
 														'px-2 text-center',
-														match.completed && (won ? 'bg-green-500/20' : 'bg-red-500/20')
+														match?.completed && (won ? 'bg-green-500/20' : 'bg-red-500/20')
 													)}
 												>
-													<a
-														href={`/events/${event.id}/${slugify(match.id)}`}
-														title={`vs ${opponent}`}
-													>
-														<img
-															src={teams[opponent]?.logo}
-															alt={opponent}
-															className="mx-auto h-5 w-5 object-contain"
-														/>
-													</a>
+													{match ? (
+														<a href={`/events/${event.id}/${slugify(match.id)}`}>{logo}</a>
+													) : (
+														logo
+													)}
 												</td>
 											);
 										})}
-										<td className="text-main px-3 text-center font-bold">{recordText(record)}</td>
 									</tr>
 								))}
 							</tbody>

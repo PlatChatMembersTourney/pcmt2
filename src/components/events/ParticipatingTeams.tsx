@@ -60,6 +60,8 @@ const ParticipatingTeams: React.FC<{ event: Event; stageIdx: number }> = ({ even
 	}
 	for (const m of stageMatches) abbrs.add(m.team1).add(m.team2);
 	for (const team of Object.values(teams)) if (team.group && names.includes(team.group)) abbrs.add(team.abbr);
+	// Every group team goes on to a Swiss stage, scheduled or not
+	if (stage.format?.type === 'swiss') for (const team of Object.values(teams)) if (team.group) abbrs.add(team.abbr);
 	// Teams not drawn into a group yet (no teams.json group, no games anywhere) - shown as "Group TBD"
 	const grouped = (stage.format?.type === 'round-robin' || stage.format?.type === 'gsl') && names.length > 1;
 	const undrawn = (abbr: string) => !teams[abbr]?.group && !matches.some((m) => m.team1 === abbr || m.team2 === abbr);
@@ -83,7 +85,10 @@ const ParticipatingTeams: React.FC<{ event: Event; stageIdx: number }> = ({ even
 			const earlier = matchStages(event, i);
 			const group = earlier.find((name) => playedIn([name], abbr));
 			if (!group) continue;
-			const rank = standings[group]?.find((s) => s.abbr === abbr)?.rank;
+			const row = standings[group]?.find((s) => s.abbr === abbr);
+			// a GSL finish isn't settled until the team has 2 wins or 2 losses
+			const settled = event.stages[i].format?.type !== 'gsl' || (row && Math.max(row.matchW, row.matchL) >= 2);
+			const rank = settled ? row?.rank : undefined;
 			return [
 				rank ? `${group} #${rank}` : group,
 				(event.stages.length - i) * 100 + earlier.indexOf(group) * 10 + (rank ?? 9),

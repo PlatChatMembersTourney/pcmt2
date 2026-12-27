@@ -140,6 +140,9 @@ export interface Format {
 	groups?: number;
 	groupNames?: string[];
 	teamsPerGroup?: number;
+	// swiss: confirmed pairings with no scheduled match yet, each side a team abbr or a group finish by record, e.g.
+	// "Group A 2-1". Hidden once their match is in the data
+	pairings?: string[][];
 	teamColors?: {
 		number: number;
 		color: string;
