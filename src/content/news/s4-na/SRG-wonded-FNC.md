@@ -1,11 +1,11 @@
 ---
-title: SaRG weathers the “calaps storm” and secures 2-0 in Swiss.
+title: SRG weathers the “claps storm” and secures 2-0 in Swiss.
 date: 2026-12-27
 author: caleb
-summary: FaNC gets caught off guard by All-Mighty Paaul and Puampkin, SaRG push to Swiss.
+summary: FNC gets caught off guard by All-Mighty Paul and Pumpkin, SRG push to Swiss.
 event: s4-na
 matches:
-    - fanc-vs-srag-s4-group-a-2026-12-11
+    - fnc-vs-srg-s4-group-a-2026-12-11
 ---
 ## Group A, Winners: Freaks Need Caesparz vs Shaymins Really Good
 > **[FNC](https://pcmt.gg/events/s4-na/teams/freaks-need-caesparz) & [SRG](https://pcmt.gg/events/s4-na/teams/shaymins-really-good):** 1-0 \
