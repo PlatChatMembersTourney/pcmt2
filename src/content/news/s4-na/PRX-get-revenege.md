@@ -1,5 +1,5 @@
 ---
-title: MrCarocMan finally picks Phoenix and decimates NBR
+title: MrCrocMan finally picks Phoenix and decimates NBR
 date: 2026-12-27
 author: haych
 summary: The fire and flames course through PRX as they get their revenge on NBaR
