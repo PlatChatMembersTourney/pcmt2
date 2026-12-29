@@ -68,6 +68,23 @@
     }
   },
   {
+    "id": "blg-vs-cr-s4-swiss-stage-2026-12-31",
+    "team1": "BLG",
+    "team2": "CR",
+    "team1Name": "Bartho Lomew Gaming",
+    "team2Name": "CRazy Zigzagoon",
+    "score1": 0,
+    "score2": 0,
+    "completed": false,
+    "bestOf": 3,
+    "date": "2026-12-31T03:00:00Z",
+    "stage": "Swiss Stage",
+    "winChance": {
+      "team1": 0.555,
+      "team2": 0.445
+    }
+  },
+  {
     "id": "geng-vs-blg-s4-group-d-2026-12-23",
     "team1": "GENG",
     "team2": "BLG",
