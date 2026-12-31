@@ -1,8 +1,8 @@
 ---
 title: Izz & Ethan take their turn to stomp on DEI
-date: 2026-12-30
+date: 2026-12-31
 author: haych
-Summary: DEI gets shut down by another iconic duo, as EDG advances to Swiss with a winning record
+summary: DEI gets shut down by another iconic duo, as EDG advances to Swiss with a winning record
 event: s4-na
 matches:
     - dei-vs-edg-s4-group-b-2026-12-20
