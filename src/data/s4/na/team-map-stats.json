@@ -2,8 +2,8 @@
   "BLG": {
     "team": "BLG",
     "teamName": "Bartho Lomew Gaming",
-    "overallAtkPct": 0.471,
-    "overallDefPct": 0.51,
+    "overallAtkPct": 0.49,
+    "overallDefPct": 0.452,
     "maps": [
       {
         "map": "Abyss",
@@ -34,7 +34,7 @@
       {
         "map": "Bind",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -60,7 +60,7 @@
       {
         "map": "Corrode",
         "pick": 0,
-        "ban": 3,
+        "ban": 4,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -87,14 +87,14 @@
         "map": "Haven",
         "pick": 1,
         "ban": 1,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 34,
-        "roundsWon": 16,
-        "roundPct": 0.471,
-        "atkPct": 0.529,
-        "defPct": 0.412
+        "rounds": 51,
+        "roundsWon": 20,
+        "roundPct": 0.392,
+        "atkPct": 0.409,
+        "defPct": 0.379
       },
       {
         "map": "Icebox",
@@ -111,16 +111,16 @@
       },
       {
         "map": "Lotus",
-        "pick": 0,
+        "pick": 1,
         "ban": 1,
-        "played": 1,
+        "played": 2,
         "won": 0,
         "winPct": 0.0,
-        "rounds": 26,
-        "roundsWon": 12,
-        "roundPct": 0.462,
-        "atkPct": 0.615,
-        "defPct": 0.308
+        "rounds": 50,
+        "roundsWon": 23,
+        "roundPct": 0.46,
+        "atkPct": 0.72,
+        "defPct": 0.2
       },
       {
         "map": "Pearl",
@@ -179,13 +179,13 @@
   "CR": {
     "team": "CR",
     "teamName": "CRazy Zigzagoon",
-    "overallAtkPct": 0.353,
-    "overallDefPct": 0.405,
+    "overallAtkPct": 0.493,
+    "overallDefPct": 0.407,
     "maps": [
       {
         "map": "Abyss",
         "pick": 0,
-        "ban": 0,
+        "ban": 1,
         "played": 0,
         "won": 0,
         "winPct": 0,
@@ -262,16 +262,16 @@
       },
       {
         "map": "Haven",
-        "pick": 0,
+        "pick": 1,
         "ban": 0,
-        "played": 0,
-        "won": 0,
-        "winPct": 0,
-        "rounds": 0,
-        "roundsWon": 0,
-        "roundPct": 0,
-        "atkPct": 0,
-        "defPct": 0
+        "played": 1,
+        "won": 1,
+        "winPct": 1.0,
+        "rounds": 17,
+        "roundsWon": 13,
+        "roundPct": 0.765,
+        "atkPct": 0.667,
+        "defPct": 1.0
       },
       {
         "map": "Icebox",
@@ -290,14 +290,14 @@
         "map": "Lotus",
         "pick": 0,
         "ban": 0,
-        "played": 2,
-        "won": 0,
-        "winPct": 0.0,
-        "rounds": 36,
-        "roundsWon": 10,
-        "roundPct": 0.278,
-        "atkPct": 0.375,
-        "defPct": 0.083
+        "played": 3,
+        "won": 1,
+        "winPct": 0.333,
+        "rounds": 60,
+        "roundsWon": 23,
+        "roundPct": 0.383,
+        "atkPct": 0.556,
+        "defPct": 0.125
       },
       {
         "map": "Pearl",
@@ -341,7 +341,7 @@
       {
         "map": "Sunset",
         "pick": 0,
-        "ban": 2,
+        "ban": 3,
         "played": 0,
         "won": 0,
         "winPct": 0,

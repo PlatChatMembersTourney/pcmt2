@@ -5,9 +5,1537 @@
   "team1Name": "Bartho Lomew Gaming",
   "team2Name": "CRazy Zigzagoon",
   "score1": 0,
-  "score2": 0,
-  "completed": false,
+  "score2": 2,
+  "completed": true,
   "bestOf": 3,
   "date": "2026-12-31T03:00:00Z",
-  "stage": "Swiss Stage"
+  "stage": "Swiss Stage",
+  "veto": "CR bans Abyss, BLG bans Corrode, CR picks Haven, BLG picks Lotus, CR bans Sunset, BLG bans Bind, Summit remains",
+  "maps": [
+    {
+      "name": "Haven",
+      "score1": 4,
+      "score2": 13
+    },
+    {
+      "name": "Lotus",
+      "score1": 11,
+      "score2": 13
+    }
+  ],
+  "combinedStats": [
+    {
+      "team": "BLG",
+      "teamName": "Bartho Lomew Gaming",
+      "players": [
+        {
+          "Player": "Sting",
+          "R1.0": 1.036,
+          "ACS": 231,
+          "K": 33,
+          "D": 37,
+          "A": 9,
+          "PlusMinus": -4,
+          "KAST": 0.756,
+          "ADR": 162.1,
+          "HS%": 0.259,
+          "FK": 5,
+          "FD": 5,
+          "PlusMinus2": 0
+        },
+        {
+          "Player": "phuzzy",
+          "R1.0": 0.813,
+          "ACS": 185,
+          "K": 24,
+          "D": 31,
+          "A": 10,
+          "PlusMinus": -7,
+          "KAST": 0.561,
+          "ADR": 117.6,
+          "HS%": 0.234,
+          "FK": 8,
+          "FD": 10,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "asher",
+          "R1.0": 0.812,
+          "ACS": 167,
+          "K": 24,
+          "D": 33,
+          "A": 13,
+          "PlusMinus": -9,
+          "KAST": 0.561,
+          "ADR": 119.0,
+          "HS%": 0.193,
+          "FK": 2,
+          "FD": 5,
+          "PlusMinus2": -3
+        },
+        {
+          "Player": "caesparz",
+          "R1.0": 0.692,
+          "ACS": 148,
+          "K": 19,
+          "D": 33,
+          "A": 10,
+          "PlusMinus": -14,
+          "KAST": 0.61,
+          "ADR": 98.2,
+          "HS%": 0.136,
+          "FK": 2,
+          "FD": 1,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "amara",
+          "R1.0": 0.687,
+          "ACS": 146,
+          "K": 21,
+          "D": 33,
+          "A": 9,
+          "PlusMinus": -12,
+          "KAST": 0.61,
+          "ADR": 87.8,
+          "HS%": 0.061,
+          "FK": 2,
+          "FD": 1,
+          "PlusMinus2": 1
+        }
+      ]
+    },
+    {
+      "team": "CR",
+      "teamName": "CRazy Zigzagoon",
+      "players": [
+        {
+          "Player": "jooah",
+          "R1.0": 1.434,
+          "ACS": 271,
+          "K": 39,
+          "D": 23,
+          "A": 25,
+          "PlusMinus": 16,
+          "KAST": 0.853,
+          "ADR": 182.2,
+          "HS%": 0.202,
+          "FK": 3,
+          "FD": 2,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "apple",
+          "R1.0": 1.362,
+          "ACS": 261,
+          "K": 40,
+          "D": 22,
+          "A": 14,
+          "PlusMinus": 18,
+          "KAST": 0.829,
+          "ADR": 171.2,
+          "HS%": 0.217,
+          "FK": 5,
+          "FD": 4,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "linus",
+          "R1.0": 1.139,
+          "ACS": 187,
+          "K": 28,
+          "D": 21,
+          "A": 23,
+          "PlusMinus": 7,
+          "KAST": 0.854,
+          "ADR": 118.9,
+          "HS%": 0.205,
+          "FK": 2,
+          "FD": 1,
+          "PlusMinus2": 1
+        },
+        {
+          "Player": "nolan",
+          "R1.0": 1.122,
+          "ACS": 229,
+          "K": 31,
+          "D": 28,
+          "A": 16,
+          "PlusMinus": 3,
+          "KAST": 0.756,
+          "ADR": 153.3,
+          "HS%": 0.194,
+          "FK": 6,
+          "FD": 8,
+          "PlusMinus2": -2
+        },
+        {
+          "Player": "Nut",
+          "R1.0": 1.067,
+          "ACS": 192,
+          "K": 29,
+          "D": 27,
+          "A": 10,
+          "PlusMinus": 2,
+          "KAST": 0.829,
+          "ADR": 142.1,
+          "HS%": 0.228,
+          "FK": 6,
+          "FD": 4,
+          "PlusMinus2": 2
+        }
+      ]
+    }
+  ],
+  "mapDetails": [
+    {
+      "name": "Haven",
+      "score1": 4,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 4,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "def",
+          "endType": "Round timer expired"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 9,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "BLG",
+          "teamName": "Bartho Lomew Gaming",
+          "players": [
+            {
+              "Player": "Sting",
+              "Agent": "Jett",
+              "R1.0": 0.993,
+              "ACS": 208,
+              "K": 14,
+              "D": 15,
+              "A": 1,
+              "PlusMinus": -1,
+              "KAST": 0.824,
+              "ADR": 143.5,
+              "HS%": 0.237,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "phuzzy",
+              "Agent": "Chamber",
+              "R1.0": 0.807,
+              "ACS": 199,
+              "K": 10,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": -4,
+              "KAST": 0.588,
+              "ADR": 118.3,
+              "HS%": 0.294,
+              "FK": 5,
+              "FD": 5,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "asher",
+              "Agent": "Phoenix",
+              "R1.0": 0.754,
+              "ACS": 170,
+              "K": 9,
+              "D": 14,
+              "A": 5,
+              "PlusMinus": -5,
+              "KAST": 0.471,
+              "ADR": 124.9,
+              "HS%": 0.158,
+              "FK": 0,
+              "FD": 3,
+              "PlusMinus2": -3
+            },
+            {
+              "Player": "amara",
+              "Agent": "Omen",
+              "R1.0": 0.671,
+              "ACS": 148,
+              "K": 8,
+              "D": 16,
+              "A": 9,
+              "PlusMinus": -8,
+              "KAST": 0.706,
+              "ADR": 74.1,
+              "HS%": 0.025,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "caesparz",
+              "Agent": "Sova",
+              "R1.0": 0.486,
+              "ACS": 113,
+              "K": 4,
+              "D": 16,
+              "A": 7,
+              "PlusMinus": -12,
+              "KAST": 0.471,
+              "ADR": 91.5,
+              "HS%": 0.088,
+              "FK": 0,
+              "FD": 1,
+              "PlusMinus2": -1
+            }
+          ]
+        },
+        {
+          "team": "CR",
+          "teamName": "CRazy Zigzagoon",
+          "players": [
+            {
+              "Player": "jooah",
+              "Agent": "Sova",
+              "R1.0": 1.701,
+              "ACS": 323,
+              "K": 20,
+              "D": 8,
+              "A": 11,
+              "PlusMinus": 12,
+              "KAST": 0.882,
+              "ADR": 216.8,
+              "HS%": 0.128,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "apple",
+              "Agent": "Cypher",
+              "R1.0": 1.481,
+              "ACS": 263,
+              "K": 18,
+              "D": 5,
+              "A": 3,
+              "PlusMinus": 13,
+              "KAST": 0.824,
+              "ADR": 174.3,
+              "HS%": 0.217,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Nut",
+              "Agent": "Jett",
+              "R1.0": 1.357,
+              "ACS": 270,
+              "K": 16,
+              "D": 11,
+              "A": 4,
+              "PlusMinus": 5,
+              "KAST": 0.882,
+              "ADR": 198.8,
+              "HS%": 0.239,
+              "FK": 4,
+              "FD": 1,
+              "PlusMinus2": 3
+            },
+            {
+              "Player": "linus",
+              "Agent": "Omen",
+              "R1.0": 1.165,
+              "ACS": 183,
+              "K": 11,
+              "D": 9,
+              "A": 12,
+              "PlusMinus": 2,
+              "KAST": 0.941,
+              "ADR": 115.7,
+              "HS%": 0.256,
+              "FK": 1,
+              "FD": 0,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "nolan",
+              "Agent": "Phoenix",
+              "R1.0": 1.081,
+              "ACS": 207,
+              "K": 10,
+              "D": 12,
+              "A": 13,
+              "PlusMinus": -2,
+              "KAST": 0.765,
+              "ADR": 142.4,
+              "HS%": 0.148,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Jett",
+                "R1.0": 1.035,
+                "ACS": 242,
+                "K": 5,
+                "D": 5,
+                "A": 0,
+                "PlusMinus": 0,
+                "KAST": 0.8,
+                "ADR": 150.4,
+                "HS%": 0.4,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              },
+              {
+                "Player": "amara",
+                "Agent": "Omen",
+                "R1.0": 0.795,
+                "ACS": 193,
+                "K": 4,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.8,
+                "ADR": 80.0,
+                "HS%": 0.083,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 0.583,
+                "ACS": 121,
+                "K": 2,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": -3,
+                "KAST": 0.6,
+                "ADR": 89.6,
+                "HS%": 0.5,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 5
+              },
+              {
+                "Player": "asher",
+                "Agent": "Phoenix",
+                "R1.0": 0.378,
+                "ACS": 118,
+                "K": 1,
+                "D": 5,
+                "A": 1,
+                "PlusMinus": -4,
+                "KAST": 0.4,
+                "ADR": 94.6,
+                "HS%": 0.1,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 5
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Sova",
+                "R1.0": 0.295,
+                "ACS": 87,
+                "K": 0,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": -5,
+                "KAST": 0.4,
+                "ADR": 87.0,
+                "HS%": 0.071,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 5
+              }
+            ]
+          },
+          {
+            "team": "CR",
+            "teamName": "CRazy Zigzagoon",
+            "players": [
+              {
+                "Player": "apple",
+                "Agent": "Cypher",
+                "R1.0": 1.587,
+                "ACS": 300,
+                "K": 13,
+                "D": 4,
+                "A": 3,
+                "PlusMinus": 9,
+                "KAST": 0.833,
+                "ADR": 210.3,
+                "HS%": 0.231,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "Nut",
+                "Agent": "Jett",
+                "R1.0": 1.381,
+                "ACS": 266,
+                "K": 11,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 207.8,
+                "HS%": 0.229,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 1.323,
+                "ACS": 212,
+                "K": 10,
+                "D": 5,
+                "A": 6,
+                "PlusMinus": 5,
+                "KAST": 1.0,
+                "ADR": 130.1,
+                "HS%": 0.286,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Sova",
+                "R1.0": 1.314,
+                "ACS": 243,
+                "K": 9,
+                "D": 7,
+                "A": 9,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 171.9,
+                "HS%": 0.111,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "nolan",
+                "Agent": "Phoenix",
+                "R1.0": 0.779,
+                "ACS": 174,
+                "K": 7,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -3,
+                "KAST": 0.667,
+                "ADR": 104.2,
+                "HS%": 0.083,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Jett",
+                "R1.0": 0.976,
+                "ACS": 194,
+                "K": 9,
+                "D": 10,
+                "A": 1,
+                "PlusMinus": -1,
+                "KAST": 0.833,
+                "ADR": 140.6,
+                "HS%": 0.179,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "asher",
+                "Agent": "Phoenix",
+                "R1.0": 0.911,
+                "ACS": 191,
+                "K": 8,
+                "D": 9,
+                "A": 4,
+                "PlusMinus": -1,
+                "KAST": 0.5,
+                "ADR": 137.6,
+                "HS%": 0.179,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 0.9,
+                "ACS": 232,
+                "K": 8,
+                "D": 9,
+                "A": 3,
+                "PlusMinus": -1,
+                "KAST": 0.583,
+                "ADR": 130.2,
+                "HS%": 0.231,
+                "FK": 5,
+                "FD": 4,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "amara",
+                "Agent": "Omen",
+                "R1.0": 0.62,
+                "ACS": 130,
+                "K": 4,
+                "D": 11,
+                "A": 8,
+                "PlusMinus": -7,
+                "KAST": 0.667,
+                "ADR": 71.7,
+                "HS%": 0.0,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Sova",
+                "R1.0": 0.565,
+                "ACS": 124,
+                "K": 4,
+                "D": 11,
+                "A": 5,
+                "PlusMinus": -7,
+                "KAST": 0.5,
+                "ADR": 93.3,
+                "HS%": 0.1,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "CR",
+            "teamName": "CRazy Zigzagoon",
+            "players": [
+              {
+                "Player": "jooah",
+                "Agent": "Sova",
+                "R1.0": 2.629,
+                "ACS": 516,
+                "K": 11,
+                "D": 1,
+                "A": 2,
+                "PlusMinus": 10,
+                "KAST": 1.0,
+                "ADR": 324.4,
+                "HS%": 0.15,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              },
+              {
+                "Player": "nolan",
+                "Agent": "Phoenix",
+                "R1.0": 1.805,
+                "ACS": 287,
+                "K": 3,
+                "D": 2,
+                "A": 10,
+                "PlusMinus": 1,
+                "KAST": 1.0,
+                "ADR": 234.2,
+                "HS%": 0.2,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              },
+              {
+                "Player": "Nut",
+                "Agent": "Jett",
+                "R1.0": 1.297,
+                "ACS": 280,
+                "K": 5,
+                "D": 4,
+                "A": 1,
+                "PlusMinus": 1,
+                "KAST": 1.0,
+                "ADR": 177.2,
+                "HS%": 0.273,
+                "FK": 3,
+                "FD": 0,
+                "PlusMinus2": 3,
+                "Rounds": 5
+              },
+              {
+                "Player": "apple",
+                "Agent": "Cypher",
+                "R1.0": 1.226,
+                "ACS": 175,
+                "K": 5,
+                "D": 1,
+                "A": 0,
+                "PlusMinus": 4,
+                "KAST": 0.8,
+                "ADR": 87.8,
+                "HS%": 0.143,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              },
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 0.784,
+                "ACS": 113,
+                "K": 1,
+                "D": 4,
+                "A": 6,
+                "PlusMinus": -3,
+                "KAST": 0.8,
+                "ADR": 81.2,
+                "HS%": 0.182,
+                "FK": 0,
+                "FD": 0,
+                "PlusMinus2": 0,
+                "Rounds": 5
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Lotus",
+      "score1": 11,
+      "score2": 13,
+      "rounds": [
+        {
+          "round": 1,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 2,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 3,
+          "winner": 2,
+          "side": "def",
+          "endType": "Round timer expired"
+        },
+        {
+          "round": 4,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 5,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 6,
+          "winner": 2,
+          "side": "def",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 7,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 8,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 9,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 10,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 11,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 12,
+          "winner": 1,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 13,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 14,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 15,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 16,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 17,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 18,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 19,
+          "winner": 1,
+          "side": "def",
+          "endType": "Bomb defused"
+        },
+        {
+          "round": 20,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Bomb detonated"
+        },
+        {
+          "round": 21,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 22,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 23,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        },
+        {
+          "round": 24,
+          "winner": 2,
+          "side": "atk",
+          "endType": "Eliminated"
+        }
+      ],
+      "stats": [
+        {
+          "team": "BLG",
+          "teamName": "Bartho Lomew Gaming",
+          "players": [
+            {
+              "Player": "Sting",
+              "Agent": "Hush",
+              "R1.0": 1.067,
+              "ACS": 248,
+              "K": 19,
+              "D": 22,
+              "A": 8,
+              "PlusMinus": -3,
+              "KAST": 0.708,
+              "ADR": 175.3,
+              "HS%": 0.274,
+              "FK": 4,
+              "FD": 4,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "asher",
+              "Agent": "Harbor",
+              "R1.0": 0.853,
+              "ACS": 165,
+              "K": 15,
+              "D": 19,
+              "A": 8,
+              "PlusMinus": -4,
+              "KAST": 0.625,
+              "ADR": 114.8,
+              "HS%": 0.217,
+              "FK": 2,
+              "FD": 2,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "caesparz",
+              "Agent": "Fade",
+              "R1.0": 0.838,
+              "ACS": 173,
+              "K": 15,
+              "D": 17,
+              "A": 3,
+              "PlusMinus": -2,
+              "KAST": 0.708,
+              "ADR": 103.0,
+              "HS%": 0.17,
+              "FK": 2,
+              "FD": 0,
+              "PlusMinus2": 2
+            },
+            {
+              "Player": "phuzzy",
+              "Agent": "Chamber",
+              "R1.0": 0.817,
+              "ACS": 175,
+              "K": 14,
+              "D": 17,
+              "A": 5,
+              "PlusMinus": -3,
+              "KAST": 0.542,
+              "ADR": 117.1,
+              "HS%": 0.192,
+              "FK": 3,
+              "FD": 5,
+              "PlusMinus2": -2
+            },
+            {
+              "Player": "amara",
+              "Agent": "Raze",
+              "R1.0": 0.698,
+              "ACS": 144,
+              "K": 13,
+              "D": 17,
+              "A": 0,
+              "PlusMinus": -4,
+              "KAST": 0.542,
+              "ADR": 97.5,
+              "HS%": 0.087,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            }
+          ]
+        },
+        {
+          "team": "CR",
+          "teamName": "CRazy Zigzagoon",
+          "players": [
+            {
+              "Player": "apple",
+              "Agent": "Viper",
+              "R1.0": 1.278,
+              "ACS": 259,
+              "K": 22,
+              "D": 17,
+              "A": 11,
+              "PlusMinus": 5,
+              "KAST": 0.833,
+              "ADR": 169.0,
+              "HS%": 0.217,
+              "FK": 4,
+              "FD": 3,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "jooah",
+              "Agent": "Fade",
+              "R1.0": 1.246,
+              "ACS": 235,
+              "K": 19,
+              "D": 15,
+              "A": 14,
+              "PlusMinus": 4,
+              "KAST": 0.833,
+              "ADR": 157.7,
+              "HS%": 0.254,
+              "FK": 2,
+              "FD": 1,
+              "PlusMinus2": 1
+            },
+            {
+              "Player": "nolan",
+              "Agent": "Chamber",
+              "R1.0": 1.151,
+              "ACS": 245,
+              "K": 21,
+              "D": 16,
+              "A": 3,
+              "PlusMinus": 5,
+              "KAST": 0.75,
+              "ADR": 161.0,
+              "HS%": 0.227,
+              "FK": 3,
+              "FD": 4,
+              "PlusMinus2": -1
+            },
+            {
+              "Player": "linus",
+              "Agent": "Omen",
+              "R1.0": 1.121,
+              "ACS": 190,
+              "K": 17,
+              "D": 12,
+              "A": 11,
+              "PlusMinus": 5,
+              "KAST": 0.792,
+              "ADR": 121.1,
+              "HS%": 0.169,
+              "FK": 1,
+              "FD": 1,
+              "PlusMinus2": 0
+            },
+            {
+              "Player": "Nut",
+              "Agent": "Raze",
+              "R1.0": 0.862,
+              "ACS": 137,
+              "K": 13,
+              "D": 16,
+              "A": 6,
+              "PlusMinus": -3,
+              "KAST": 0.792,
+              "ADR": 101.9,
+              "HS%": 0.22,
+              "FK": 2,
+              "FD": 3,
+              "PlusMinus2": -1
+            }
+          ]
+        }
+      ],
+      "sides": {
+        "atk": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 1.439,
+                "ACS": 291,
+                "K": 12,
+                "D": 7,
+                "A": 5,
+                "PlusMinus": 5,
+                "KAST": 0.833,
+                "ADR": 197.3,
+                "HS%": 0.19,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 1.422,
+                "ACS": 324,
+                "K": 13,
+                "D": 10,
+                "A": 5,
+                "PlusMinus": 3,
+                "KAST": 0.75,
+                "ADR": 226.2,
+                "HS%": 0.282,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 1.187,
+                "ACS": 197,
+                "K": 10,
+                "D": 8,
+                "A": 7,
+                "PlusMinus": 2,
+                "KAST": 0.833,
+                "ADR": 132.4,
+                "HS%": 0.138,
+                "FK": 2,
+                "FD": 0,
+                "PlusMinus2": 2,
+                "Rounds": 12
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 1.069,
+                "ACS": 209,
+                "K": 9,
+                "D": 7,
+                "A": 3,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 129.7,
+                "HS%": 0.161,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "amara",
+                "Agent": "Raze",
+                "R1.0": 1.01,
+                "ACS": 182,
+                "K": 10,
+                "D": 7,
+                "A": 0,
+                "PlusMinus": 3,
+                "KAST": 0.667,
+                "ADR": 121.2,
+                "HS%": 0.125,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "CR",
+            "teamName": "CRazy Zigzagoon",
+            "players": [
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 1.568,
+                "ACS": 243,
+                "K": 11,
+                "D": 2,
+                "A": 7,
+                "PlusMinus": 9,
+                "KAST": 0.917,
+                "ADR": 169.2,
+                "HS%": 0.14,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Fade",
+                "R1.0": 1.56,
+                "ACS": 266,
+                "K": 11,
+                "D": 5,
+                "A": 11,
+                "PlusMinus": 6,
+                "KAST": 0.917,
+                "ADR": 179.1,
+                "HS%": 0.214,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "nolan",
+                "Agent": "Chamber",
+                "R1.0": 1.466,
+                "ACS": 284,
+                "K": 13,
+                "D": 4,
+                "A": 1,
+                "PlusMinus": 9,
+                "KAST": 0.833,
+                "ADR": 177.0,
+                "HS%": 0.211,
+                "FK": 2,
+                "FD": 1,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "apple",
+                "Agent": "Viper",
+                "R1.0": 1.267,
+                "ACS": 211,
+                "K": 9,
+                "D": 6,
+                "A": 7,
+                "PlusMinus": 3,
+                "KAST": 0.917,
+                "ADR": 143.2,
+                "HS%": 0.172,
+                "FK": 3,
+                "FD": 2,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Nut",
+                "Agent": "Raze",
+                "R1.0": 1.117,
+                "ACS": 154,
+                "K": 9,
+                "D": 5,
+                "A": 2,
+                "PlusMinus": 4,
+                "KAST": 0.833,
+                "ADR": 117.2,
+                "HS%": 0.3,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              }
+            ]
+          }
+        ],
+        "def": [
+          {
+            "team": "BLG",
+            "teamName": "Bartho Lomew Gaming",
+            "players": [
+              {
+                "Player": "Sting",
+                "Agent": "Hush",
+                "R1.0": 0.712,
+                "ACS": 173,
+                "K": 6,
+                "D": 12,
+                "A": 3,
+                "PlusMinus": -6,
+                "KAST": 0.667,
+                "ADR": 124.5,
+                "HS%": 0.261,
+                "FK": 2,
+                "FD": 3,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "caesparz",
+                "Agent": "Fade",
+                "R1.0": 0.607,
+                "ACS": 137,
+                "K": 6,
+                "D": 10,
+                "A": 0,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 76.4,
+                "HS%": 0.188,
+                "FK": 1,
+                "FD": 0,
+                "PlusMinus2": 1,
+                "Rounds": 12
+              },
+              {
+                "Player": "asher",
+                "Agent": "Harbor",
+                "R1.0": 0.518,
+                "ACS": 133,
+                "K": 5,
+                "D": 11,
+                "A": 1,
+                "PlusMinus": -6,
+                "KAST": 0.417,
+                "ADR": 97.2,
+                "HS%": 0.353,
+                "FK": 0,
+                "FD": 2,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "amara",
+                "Agent": "Raze",
+                "R1.0": 0.385,
+                "ACS": 106,
+                "K": 3,
+                "D": 10,
+                "A": 0,
+                "PlusMinus": -7,
+                "KAST": 0.417,
+                "ADR": 73.8,
+                "HS%": 0.045,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "phuzzy",
+                "Agent": "Chamber",
+                "R1.0": 0.195,
+                "ACS": 59,
+                "K": 2,
+                "D": 10,
+                "A": 0,
+                "PlusMinus": -8,
+                "KAST": 0.25,
+                "ADR": 36.8,
+                "HS%": 0.2,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          },
+          {
+            "team": "CR",
+            "teamName": "CRazy Zigzagoon",
+            "players": [
+              {
+                "Player": "apple",
+                "Agent": "Viper",
+                "R1.0": 1.289,
+                "ACS": 306,
+                "K": 13,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": 2,
+                "KAST": 0.75,
+                "ADR": 194.9,
+                "HS%": 0.25,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "jooah",
+                "Agent": "Fade",
+                "R1.0": 0.931,
+                "ACS": 205,
+                "K": 8,
+                "D": 10,
+                "A": 3,
+                "PlusMinus": -2,
+                "KAST": 0.75,
+                "ADR": 136.2,
+                "HS%": 0.333,
+                "FK": 1,
+                "FD": 1,
+                "PlusMinus2": 0,
+                "Rounds": 12
+              },
+              {
+                "Player": "nolan",
+                "Agent": "Chamber",
+                "R1.0": 0.835,
+                "ACS": 205,
+                "K": 8,
+                "D": 12,
+                "A": 2,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 144.9,
+                "HS%": 0.24,
+                "FK": 1,
+                "FD": 3,
+                "PlusMinus2": -2,
+                "Rounds": 12
+              },
+              {
+                "Player": "linus",
+                "Agent": "Omen",
+                "R1.0": 0.675,
+                "ACS": 137,
+                "K": 6,
+                "D": 10,
+                "A": 4,
+                "PlusMinus": -4,
+                "KAST": 0.667,
+                "ADR": 73.0,
+                "HS%": 0.25,
+                "FK": 0,
+                "FD": 1,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              },
+              {
+                "Player": "Nut",
+                "Agent": "Raze",
+                "R1.0": 0.607,
+                "ACS": 119,
+                "K": 4,
+                "D": 11,
+                "A": 4,
+                "PlusMinus": -7,
+                "KAST": 0.75,
+                "ADR": 86.7,
+                "HS%": 0.143,
+                "FK": 1,
+                "FD": 2,
+                "PlusMinus2": -1,
+                "Rounds": 12
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "streamLink": "https://www.youtube.com/watch?v=LqnFxnDihuk"
 }

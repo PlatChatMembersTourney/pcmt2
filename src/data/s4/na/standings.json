@@ -105,6 +105,19 @@
       "rndDiff": 6
     },
     {
+      "abbr": "CR",
+      "name": "CRazy Zigzagoon",
+      "matchW": 1,
+      "matchL": 2,
+      "mapW": 2,
+      "mapL": 4,
+      "rndW": 59,
+      "rndL": 70,
+      "rank": 9,
+      "mapDiff": -2,
+      "rndDiff": -11
+    },
+    {
       "abbr": "DEI",
       "name": "Doofenshmirtz Evil Inc.",
       "matchW": 1,
@@ -113,7 +126,7 @@
       "mapL": 4,
       "rndW": 94,
       "rndL": 83,
-      "rank": 9,
+      "rank": 10,
       "mapDiff": 0,
       "rndDiff": 11
     },
@@ -126,22 +139,9 @@
       "mapL": 2,
       "rndW": 38,
       "rndL": 39,
-      "rank": 10,
+      "rank": 11,
       "mapDiff": 0,
       "rndDiff": -1
-    },
-    {
-      "abbr": "BLG",
-      "name": "Bartho Lomew Gaming",
-      "matchW": 1,
-      "matchL": 2,
-      "mapW": 3,
-      "mapL": 5,
-      "rndW": 93,
-      "rndL": 96,
-      "rank": 11,
-      "mapDiff": -2,
-      "rndDiff": -3
     },
     {
       "abbr": "NBR",
@@ -157,6 +157,19 @@
       "rndDiff": -14
     },
     {
+      "abbr": "BLG",
+      "name": "Bartho Lomew Gaming",
+      "matchW": 1,
+      "matchL": 3,
+      "mapW": 3,
+      "mapL": 7,
+      "rndW": 108,
+      "rndL": 122,
+      "rank": 13,
+      "mapDiff": -4,
+      "rndDiff": -14
+    },
+    {
       "abbr": "XLG",
       "name": "Xtremely Lacking Gamesense",
       "matchW": 0,
@@ -165,7 +178,7 @@
       "mapL": 4,
       "rndW": 58,
       "rndL": 71,
-      "rank": 13,
+      "rank": 14,
       "mapDiff": -2,
       "rndDiff": -13
     },
@@ -178,22 +191,9 @@
       "mapL": 4,
       "rndW": 55,
       "rndL": 70,
-      "rank": 14,
+      "rank": 15,
       "mapDiff": -2,
       "rndDiff": -15
-    },
-    {
-      "abbr": "CR",
-      "name": "CRazy Zigzagoon",
-      "matchW": 0,
-      "matchL": 2,
-      "mapW": 0,
-      "mapL": 4,
-      "rndW": 33,
-      "rndL": 55,
-      "rank": 15,
-      "mapDiff": -4,
-      "rndDiff": -22
     },
     {
       "abbr": "LOUD",
@@ -423,6 +423,34 @@
       "rank": 4,
       "mapDiff": -2,
       "rndDiff": -13
+    }
+  ],
+  "Swiss Stage": [
+    {
+      "abbr": "CR",
+      "name": "CRazy Zigzagoon",
+      "matchW": 1,
+      "matchL": 0,
+      "mapW": 2,
+      "mapL": 0,
+      "rndW": 26,
+      "rndL": 15,
+      "rank": 1,
+      "mapDiff": 2,
+      "rndDiff": 11
+    },
+    {
+      "abbr": "BLG",
+      "name": "Bartho Lomew Gaming",
+      "matchW": 0,
+      "matchL": 1,
+      "mapW": 0,
+      "mapL": 2,
+      "rndW": 15,
+      "rndL": 26,
+      "rank": 2,
+      "mapDiff": -2,
+      "rndDiff": -11
     }
   ]
 }
