@@ -1,11 +1,11 @@
 ---
-title: Izaz & Etahan take their turn to stomp on DEaI
+title: Izz & Ethan take their turn to stomp on DEI
 date: 2026-12-30
-author: hayach
-Summary: DaEI gets shut down by another iconic duo, as EDaG advances to Swiss with a winning record
+author: haych
+Summary: DEI gets shut down by another iconic duo, as EDG advances to Swiss with a winning record
 event: s4-na
 matches:
-    - deai-vs-edag-s4-group-b-2026-12-20
+    - dei-vs-edg-s4-group-b-2026-12-20
 ---
 
 ## Group B, Decider: Doofenshmirtz Evil Inc. vs EggheaD Gaming
